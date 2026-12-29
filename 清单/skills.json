@@ -1,0 +1,2922 @@
+[
+ {
+  "key": "S001",
+  "id": 1,
+  "path": "skills/explainer-video/SKILL.md",
+  "name": "explainer-video",
+  "group": "三维与剖切",
+  "description": "Replicate the visual styles of 100+ iconic YouTube 3D & animation channels including Vox, Kurzgesagt, Fern, 3Blue1Brown, Johnny Harris, LEMMiNO, Branch Education, OverSimplified, TED-Ed, Hoog and MetaBallStudios in pure Three.js and Canvas code at $0 AI generation cost.",
+  "sha256": "0a7afeb32de843576d735d7983070328d44781aee23a61ebdee22fd2e2ec31a9",
+  "copies": []
+ },
+ {
+  "key": "S002",
+  "id": 2,
+  "path": ".agents/skills/captions-overlay/SKILL.md",
+  "name": "captions-overlay",
+  "group": "配音与字幕",
+  "description": "Overlay doctrine for captions in HyperFrames videos — the caption MODEL (drop / rail / embed) and the rule that captions are an OVERLAY composited on top of the film, never a reserved bottom band you shift content up to avoid. Load when adding captions/subtitles to a ta",
+  "sha256": "95edff863c75088bb9f603790fb9991e5ef1a2b1887ecff04e499031c7e46655",
+  "copies": [
+   {
+    "id": 2,
+    "path": ".claude/skills/captions-overlay/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S003",
+  "id": 2,
+  "path": ".agents/skills/changelog-video/SKILL.md",
+  "name": "changelog-video",
+  "group": "整片与模板",
+  "description": "Turn a weekly changelog .md into a finished branded changelog video (square 1080, ~45-60s, Annie VO, animated brand background, mock-UI visualizations, lowkey captions). Use when the user provides a changelog/digest markdown and wants the weekly video, or says \"changelo",
+  "sha256": "44c97c2e6b3d75db59ae7d4131b8ff6d6f143e82f90c418b414e26529f70c99e",
+  "copies": [
+   {
+    "id": 2,
+    "path": ".claude/skills/changelog-video/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S004",
+  "id": 2,
+  "path": ".agents/skills/cut-the-curve/SKILL.md",
+  "name": "cut-the-curve",
+  "group": "动效与包装",
+  "description": "The technique catalog: five velocity-matched SEAMS (zoom-through, INVERSE zoom-through, cut-the-curve, waterfall cut, rack-focus blur-cut) plus the two in-scene techniques — waterfall ENTRY (staggered arrival cascades for title cards / segment openers) and the nudge cur",
+  "sha256": "542ec8ca6bd798556aa25d61f60e8bbf79e6b883918d47578e60f8f03a6a8a8a",
+  "copies": [
+   {
+    "id": 2,
+    "path": ".claude/skills/cut-the-curve/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S005",
+  "id": 2,
+  "path": ".agents/skills/motion-doctrine/SKILL.md",
+  "name": "motion-doctrine",
+  "group": "动效与包装",
+  "description": "GATEWAY — load FIRST before composing any HyperFrames animation or video. The high-level motion law that makes a multi-scene video feel like ONE continuous camera move instead of a stack of independently-animated slides. Covers the vector law (how you exit determines ho",
+  "sha256": "d4d20aa33a57784154ffe55b83424037842269e59cc1e821c1b18bd541877142",
+  "copies": [
+   {
+    "id": 2,
+    "path": ".claude/skills/motion-doctrine/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S006",
+  "id": 2,
+  "path": ".agents/skills/oversized-cursor/SKILL.md",
+  "name": "oversized-cursor",
+  "group": "动效与包装",
+  "description": "House-style oversized macOS cursor technique for HyperFrames launch videos. Load whenever a scene involves cursors or a pointer-led action, when kicking off a UI scene, when igniting a morph/transition/typing run with a click, or when a scene reads as static, dead, or s",
+  "sha256": "a176b1f251c37908a3a4dc88c76fb389b100a33447b7d2743e4c9acc08a252fe",
+  "copies": [
+   {
+    "id": 2,
+    "path": ".claude/skills/oversized-cursor/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S007",
+  "id": 2,
+  "path": ".agents/skills/seam-craft/SKILL.md",
+  "name": "seam-craft",
+  "group": "动效与包装",
+  "description": "Render-correctness doctrine for scene-to-scene seams in HyperFrames launch videos — the prerequisites that make transitions composite correctly on the master timeline. Load when assembling the master timeline / index.html, when a white flash appears at a cut or crossfad",
+  "sha256": "c5aa27c6d6c088fa0bec2941692927975dcd382bc568f6f0ba8518e049e092fe",
+  "copies": [
+   {
+    "id": 2,
+    "path": ".claude/skills/seam-craft/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S008",
+  "id": 2,
+  "path": "registry/blocks/canopy-part-title/SKILL.md",
+  "name": "canopy-part-title",
+  "group": "动效与包装",
+  "description": "Leaves sweep through the frame and part to reveal the headline. HyperFrames block, 1920×1080, 12s, 11 variables.",
+  "sha256": "18aad41c4b11e0dc1470905fc7f10ac626d223d385590c001eb4e45c3102aca5",
+  "copies": []
+ },
+ {
+  "key": "S009",
+  "id": 2,
+  "path": "registry/blocks/code-slice-hero/SKILL.md",
+  "name": "code-slice-hero",
+  "group": "整片与模板",
+  "description": "A tiled headline surface flips cell by cell under a sweeping depth field to reveal the rear headline. HyperFrames block, 1920×1080, 8s, 18 variables.",
+  "sha256": "bb7e3a5c20ec318693ac373b18391069e583e87846b517f5937fd8d24edc5693",
+  "copies": []
+ },
+ {
+  "key": "S010",
+  "id": 2,
+  "path": "registry/blocks/cuboid-carousel/SKILL.md",
+  "name": "cuboid-carousel",
+  "group": "动效与包装",
+  "description": "A chain of bevelled cuboids rides a travelling wave as a content carousel. HyperFrames block, 1920×1080, 6.666666666666667s, 40 variables.",
+  "sha256": "bbc4e4433f881dc2ba8f201cd5741d0d8c022475ba580588a510621f5b3608cd",
+  "copies": []
+ },
+ {
+  "key": "S011",
+  "id": 2,
+  "path": "registry/blocks/frost-sequence-camera-orbit/SKILL.md",
+  "name": "frost-sequence-camera-orbit",
+  "group": "动效与包装",
+  "description": "An orbiting camera follows an ice logo as it breaks apart, reforms into two text moments, and fades. HyperFrames block, 1920×1080, 22.5s, 216 variables.",
+  "sha256": "01a748391fa87ffc9b5e077dcfc4d279fa7b4f04e24bf35b1f65f65703096cb6",
+  "copies": []
+ },
+ {
+  "key": "S012",
+  "id": 2,
+  "path": "registry/blocks/glass-shard-title/SKILL.md",
+  "name": "glass-shard-title",
+  "group": "动效与包装",
+  "description": "Glass shards fly in through fog and tile themselves into the headline. HyperFrames block, 1920×1080, 12.16s, 19 variables.",
+  "sha256": "61fcc53af784e711128a34ad56dd5537b8535e8dcda1b024e10251836ec8585f",
+  "copies": []
+ },
+ {
+  "key": "S013",
+  "id": 2,
+  "path": "registry/blocks/orbit-card/SKILL.md",
+  "name": "orbit-card",
+  "group": "动效与包装",
+  "description": "A single feature card orbits a dot sphere on approved Blender camera motion. HyperFrames block, 1920×1080, 10s, 4 variables.",
+  "sha256": "13f6c7ec21ed5a45c7067243c116616e4dca153cd7a190878e5603be66677440",
+  "copies": []
+ },
+ {
+  "key": "S014",
+  "id": 2,
+  "path": "registry/blocks/wireframe-portal-title/SKILL.md",
+  "name": "wireframe-portal-title",
+  "group": "动效与包装",
+  "description": "A wireframe portal bursts open, the title comes through, then its letters swap into a second phrase. HyperFrames block, 1920×1080, 8s, 9 variables.",
+  "sha256": "dd25373ef29288d6484770a0e040095645c3b197428db772e1ce6fa0f3180b8b",
+  "copies": []
+ },
+ {
+  "key": "S015",
+  "id": 2,
+  "path": "scripts/fixtures/registry-pinned-command/SKILL.md",
+  "name": "registry-pinned-command",
+  "group": "开发与维护",
+  "description": "",
+  "sha256": "283249cb20387bf3a3f3181e5f12334ede54df59d076887bff31bd3976443aaf",
+  "copies": []
+ },
+ {
+  "key": "S016",
+  "id": 2,
+  "path": "skills/community/agent-wrapped/SKILL.md",
+  "name": "agent-wrapped",
+  "group": "整片与模板",
+  "description": "Make a personal Wrapped video from local agent history, memories or supplied notes. Use for “make my Wrapped”, Claude Wrapped, Claude Code Wrapped, Codex Wrapped, ChatGPT Wrapped and editable HyperFrames year-in-review videos. Claude uses the orange 3D film. Excludes Sp",
+  "sha256": "ad9bb682dacc672edb8e2b939832f27a3c0d390954e43efe6b02d17c0080ff0c",
+  "copies": []
+ },
+ {
+  "key": "S017",
+  "id": 2,
+  "path": "skills/figma/SKILL.md",
+  "name": "figma",
+  "group": "整片与模板",
+  "description": "Bring Figma into a HyperFrames video - rendered assets, brand tokens, components, storyboard frames as reconstructed motion (frames read as states, not slides), shaders and connector-assisted motion. Use when the person asks to use a Figma design, frame, logo or brand i",
+  "sha256": "6212cf049e57de41371259805cd62620e0020ad5ae53946b245680ec6b6e8444",
+  "copies": []
+ },
+ {
+  "key": "S018",
+  "id": 2,
+  "path": "skills/hyperframes-cli/SKILL.md",
+  "name": "hyperframes-cli",
+  "group": "整片与模板",
+  "description": "HyperFrames CLI - scaffold, check frames, edit timelines, preview, render, share and project history; read JSON and recover from failures.",
+  "sha256": "881e678d8678609365544211b71a34f9d8d79d530d1a21583b4200dd41f513b7",
+  "copies": []
+ },
+ {
+  "key": "S019",
+  "id": 2,
+  "path": "skills/hyperframes-registry/SKILL.md",
+  "name": "hyperframes-registry",
+  "group": "整片与模板",
+  "description": "About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kinetic type, captions, charts, map overlays, 3D, camera moves. Use it before hand-building any named visual (CRT scanlines, glitch, film grain, a chart)",
+  "sha256": "88a79201ff0d08bc6da0153023270de885adeb4e883b260cce2ad49ad3ea4e78",
+  "copies": []
+ },
+ {
+  "key": "S020",
+  "id": 2,
+  "path": "skills/hyperframes/SKILL.md",
+  "name": "hyperframes",
+  "group": "整片与模板",
+  "description": "Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including launch films, explainers, music videos, charts, maps, vertical clips, title cards, captions and overlays. Holds the render contract, the work loop and what each ki",
+  "sha256": "2c7f4ce0ca70e22d768f4108dacdbd50697b1f1779111dba4ac50934981b405a",
+  "copies": []
+ },
+ {
+  "key": "S021",
+  "id": 2,
+  "path": "skills/media-use/SKILL.md",
+  "name": "media-use",
+  "group": "剪辑与交付",
+  "description": "Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts, colour grades and looks - with HeyGen or free local tools, and mix placed audio. Also for footage that looks dark, fl",
+  "sha256": "da37a56a785cf3bcbea95406a78a2d0e6c0232463fa8febd45558c56db2568e2",
+  "copies": []
+ },
+ {
+  "key": "S022",
+  "id": 2,
+  "path": "skills/remotion-to-hyperframes/SKILL.md",
+  "name": "remotion-to-hyperframes",
+  "group": "整片与模板",
+  "description": "Bring existing video code or footage into HyperFrames and verify it frame by frame against the original - Remotion first, also Motion Canvas, Lottie, Three.js, p5.js, canvas or plain HTML/CSS animation, or renders from Manim, After Effects or Blender. Use to port, conve",
+  "sha256": "c3be4f0dc18e12279cbe23e284b8723c7976d9e058dc726135dca0d6e5bf469e",
+  "copies": []
+ },
+ {
+  "key": "S023",
+  "id": 2,
+  "path": "skills/reverse-any-video/SKILL.md",
+  "name": "reverse-any-video",
+  "group": "拆片与分镜",
+  "description": "Rebuild any video file as an editable HyperFrames project - motion graphics, talking heads, live action or AI-generated footage - checked against the original frame by frame. Use to reverse, recreate, remake, replicate or copy a video, or 「复刻这个视频」「照着这个视频做一个」.",
+  "sha256": "3f9d4c20b762d3b710ebcaeab8748a6db17c4d25ce9d83a6e77896598960194a",
+  "copies": []
+ },
+ {
+  "key": "S024",
+  "id": 2,
+  "path": "skills/slideshow/SKILL.md",
+  "name": "slideshow",
+  "group": "整片与模板",
+  "description": "Build a HyperFrames slideshow to present live - slides, fragment reveals, branching hotspots and presenter mode with speaker notes, served by `hyperframes present` - or turn an existing page into one. Use when the person wants a deck or presentation rather than a render",
+  "sha256": "5a7cf5e68e3c14183a84830265569735d71c22d38d73f0abc2cd4fb4b83389e7",
+  "copies": []
+ },
+ {
+  "key": "S025",
+  "id": 2,
+  "path": "skills/style-sampling/SKILL.md",
+  "name": "style-sampling",
+  "group": "拆片与分镜",
+  "description": "Make a new episode in a proven video style - Collage Explainer, Finance Explainer, Animated Science Explainer, 3D Brand Explainer, 3D True Crime - on the person's topic. Use for \"an episode of\", \"in the style of\", \"sample this style\", 「用这个风格做一集」. One video to copy is re",
+  "sha256": "c3176cb65a138c5efd0c126024d6d357c88a90e0b598bf016bc5584261255e31",
+  "copies": []
+ },
+ {
+  "key": "S026",
+  "id": 2,
+  "path": "docs/skill.md",
+  "name": "hyperframes-docs",
+  "group": "整片与模板",
+  "description": "Find answers in the HyperFrames documentation (HTML rendered to video). Use to look up how a HyperFrames feature, CLI command or composition attribute works. To make or edit videos, install the full HyperFrames skills instead; this one-file skill only points to the docs",
+  "sha256": "af4eedd61e24712c8bc46baca341e0c8d144dd2a52129050f98246d31a4999a5",
+  "copies": []
+ },
+ {
+  "key": "S027",
+  "id": 3,
+  "path": "SKILL.md",
+  "name": "video-code-studio",
+  "group": "拆片与分镜",
+  "description": "全栈 AI 代码生成视频、参考视频逆向取证反推提示词、高保真视频复刻与纯代码动画导演技能（GPT、Claude、Gemini、Muse、豆包工作、千问、MiniMax、Kimi 全平台都适用；原生支持 6 语种自由切换：简体中文/繁體中文/English/Español/Русский/日本語；内置零依赖本地视频解析与 6 语言交互可视化报告引擎、3 级拆片档案、商业级复刻门禁与双语提示词蓝图、8 赛道开源视频生态离线与 GitHub 实时检索工具以及 6 步纯代码自主出片 SOP）。 当用户需要以下任一任务时激活本技能：(1) 拆解",
+  "sha256": "fec9cf135d7600a79341b48162a4cf1550f55f940c72c6fd5e4b9d96eef8ac7f",
+  "copies": []
+ },
+ {
+  "key": "S028",
+  "id": 4,
+  "path": "SKILL.md",
+  "name": "video-spec-builder",
+  "group": "拆片与分镜",
+  "description": "当用户说想做一个视频、宣传片、产品演示、动画短片、抖音/YouTube 内容，或者说要改分镜、调节奏、换镜头、调字幕、加配音、改转场时使用。通过苏格拉底式追问收集视频需求，主动激发渲染层的全部能力（TTS / 字幕 / 3D / shader / 音频反应等），输出标准化的 video-spec.md 用于渲染。",
+  "sha256": "9ffd4cf73fe324e545a4e120146aa0beb9a6c0b5aa3465f0f56cc2c1a79fc0f4",
+  "copies": []
+ },
+ {
+  "key": "S029",
+  "id": 5,
+  "path": "skills/animated-infographic/SKILL.md",
+  "name": "animated-infographic",
+  "group": "数据与图解",
+  "description": "This skill should be used when the user asks to \"make an animated infographic\", \"create an infographic video\", \"build an infographic animation\", \"animate an explainer infographic\", \"do a sequenced reveal of icons and stats\", \"animate icons with key numbers and connector",
+  "sha256": "154afc178c2ecdcb7f4359cea2a06b8f48615347328b909ed117bbe4c1f0e17b",
+  "copies": []
+ },
+ {
+  "key": "S030",
+  "id": 5,
+  "path": "skills/animation-principles/SKILL.md",
+  "name": "animation-principles",
+  "group": "动效与包装",
+  "description": "This skill should be used when the user asks to \"make this animation feel natural\", \"fix motion that feels stiff/floaty/cheap\", \"my animation looks robotic\", \"choose an easing curve\", \"how do I use the Graph Editor\", \"add overshoot or bounce\", \"Easy Ease isn't enough\", ",
+  "sha256": "21637766f8ae115f427ab086ec903106b3dfa5eac7fdf05d9926e4b557bff892",
+  "copies": []
+ },
+ {
+  "key": "S031",
+  "id": 5,
+  "path": "skills/chart-animation/SKILL.md",
+  "name": "chart-animation",
+  "group": "数据与图解",
+  "description": "This skill should be used when the user asks to \"make a bar chart race\", \"turn a CSV into a video\", \"make a motion graphic from these numbers/percentages/statistics\" (any short video whose subject is a set of figures), \"build an animated data visualization\", \"create an ",
+  "sha256": "57c780d5be047db805234440e364f2b98dfcf3cd1259a69ec444f56fd780d0fc",
+  "copies": []
+ },
+ {
+  "key": "S032",
+  "id": 5,
+  "path": "skills/explainer-video/SKILL.md",
+  "name": "explainer-video",
+  "group": "动效与包装",
+  "description": "This skill should be used when the user asks to \"make an explainer video\", \"a 30-second explainer\" (any request for an N-second explainer is a video, even without the word), \"turn this into a short explainer\", \"write a script and storyboard for a product video\", \"produc",
+  "sha256": "7f437af294cee889046f30482c688cdad5cd339dd0dbb262bfd5e5396594484a",
+  "copies": []
+ },
+ {
+  "key": "S033",
+  "id": 5,
+  "path": "skills/javascript-animation/SKILL.md",
+  "name": "javascript-animation",
+  "group": "动效与包装",
+  "description": "This skill should be used when the user asks to \"draw every frame in JavaScript\", \"make an animation with no image assets\", \"animate this in code / on a canvas\", \"make a hand-drawn style animated video\", \"turn this into a short animated film\", \"make an animated explaine",
+  "sha256": "38703c26f3820f03a1b5dbad373fac489d8d1fb8edcd590864c1de4ad1fb9c92",
+  "copies": []
+ },
+ {
+  "key": "S034",
+  "id": 5,
+  "path": "skills/lower-thirds/SKILL.md",
+  "name": "lower-thirds",
+  "group": "动效与包装",
+  "description": "Make animated lower thirds and other broadcast overlays (name straps, corner bugs, subscribe reminders, scripture or song titles) as transparent video files, drawn frame by frame in JavaScript on a canvas and rendered to WebM with alpha for OBS and browsers, or ProRes 4",
+  "sha256": "754a558116f15eabd639977a3c44c4b1ceb80fcd99c96c30806a19c800e9fa36",
+  "copies": []
+ },
+ {
+  "key": "S035",
+  "id": 5,
+  "path": "skills/motion-art-direction/SKILL.md",
+  "name": "motion-art-direction",
+  "group": "动效与包装",
+  "description": "This skill should be used when the user asks to \"direct a motion graphics video\", \"do creative/art direction for a video\", \"define a motion language\", \"set the tone and pacing\", \"make the animation feel consistent\", \"decide what to animate (and what not to)\", \"turn a br",
+  "sha256": "0337edf7c93b8e130bd7658e3d43f546c46f333cacbb2bb970613d65d340c5de",
+  "copies": []
+ },
+ {
+  "key": "S036",
+  "id": 5,
+  "path": "skills/remotion-video/SKILL.md",
+  "name": "remotion-video",
+  "group": "动效与包装",
+  "description": "This skill should be used when the user asks to \"make a video with Remotion\", \"create a programmatic/data-driven video in React\", \"render an MP4/GIF from code\", \"animate with useCurrentFrame/interpolate/spring\", \"sync video to audio/beats\", or \"render a templated video ",
+  "sha256": "38bb92129bd39024bf61e7a0293f40eb141cbbd662c409888e1c5b710597172d",
+  "copies": []
+ },
+ {
+  "key": "S037",
+  "id": 5,
+  "path": "skills/repo-launch-video/SKILL.md",
+  "name": "repo-launch-video",
+  "group": "动效与包装",
+  "description": "Make a short launch or release video for a software project from its own repository. Reads the README, package manifest, changelog and examples, collects only facts the repo states, then shows the real thing (its actual code, commands, output and API names) moving on on",
+  "sha256": "b1f9eddf3bba74013759ec5be4945605b8b6d364086f803b31ffe5e0cf06eb09",
+  "copies": []
+ },
+ {
+  "key": "S038",
+  "id": 5,
+  "path": "skills/talking-head-b-roll/SKILL.md",
+  "name": "talking-head-b-roll",
+  "group": "动效与包装",
+  "description": "Add b-roll motion graphics to a talking-head video. Transcribes the recording with word timings, decides line by line when the speaker is shown, when a graphic is laid over them and when a full-frame graphic covers them, draws each graphic from what is actually said (nu",
+  "sha256": "6b300bc9c8b6d1bfebc23571b1fa3186187c07fbb085399323ecf0bdebbe7b88",
+  "copies": []
+ },
+ {
+  "key": "S039",
+  "id": 6,
+  "path": "skills/video-explainer/SKILL.md",
+  "name": "video-explainer",
+  "group": "整片与模板",
+  "description": "Turn any topic, article, codebase, or URL into a ~1-minute explainer video (60 to 75s target, 2-minute max) in Motion (default), Illustrated, or 3D style with web media, optional voiceover, synchronized captions, and a frame-pinned browser review page. Use when someone ",
+  "sha256": "f49b98f0e34da1be592682871b8ceaa607bf02e57bc446202c65e6ca2b62bd61",
+  "copies": []
+ },
+ {
+  "key": "S040",
+  "id": 7,
+  "path": "templates/frame-bold-poster/SKILL.md",
+  "name": "frame-bold-poster",
+  "group": "动效与包装",
+  "description": "A 1970s European editorial poster in motion — a red rule draws across, a giant tilted figure drops in, a three-line headline rises line-by-line, an italic serif standfirst fades.",
+  "sha256": "6c271a36f18ddc748cbc0562056aa33578c26c19e03f7284f672970ee0fda504",
+  "copies": []
+ },
+ {
+  "key": "S041",
+  "id": 7,
+  "path": "templates/frame-bold-signal/SKILL.md",
+  "name": "frame-bold-signal",
+  "group": "动效与包装",
+  "description": "Bold colored card on a dark gradient — big section number, nav breadcrumb, orange card sliding in, title rising.",
+  "sha256": "6fee23526ec7af83024aa53591a97e4b882ce852dff4bfe711c8a74c7fe34eaf",
+  "copies": []
+ },
+ {
+  "key": "S042",
+  "id": 7,
+  "path": "templates/frame-build-minimal/SKILL.md",
+  "name": "frame-build-minimal",
+  "group": "动效与包装",
+  "description": "Luxury-minimal whitespace hero — single word reveals letter by letter, warm-gold hairline, breathing indicators.",
+  "sha256": "ae6e4876dc378f68126162aeb5e6e3e6235b32147a2a9fb263294e739fbf94b3",
+  "copies": []
+ },
+ {
+  "key": "S043",
+  "id": 7,
+  "path": "templates/frame-creative-voltage/SKILL.md",
+  "name": "frame-creative-voltage",
+  "group": "动效与包装",
+  "description": "Electric split with hand-drawn script — offset panels slide in, display title rises with an outlined word, script strokes itself in.",
+  "sha256": "7813aff3c4f64bb4dfb2d7965967b3f88c546160efb4e8ead9fadc2c388f9ba8",
+  "copies": []
+ },
+ {
+  "key": "S044",
+  "id": 7,
+  "path": "templates/frame-data-chart-nyt/SKILL.md",
+  "name": "frame-data-chart-nyt",
+  "group": "数据与图解",
+  "description": "NYT-newsroom typography, staggered reveal animation, and editorial-grade charts (line, bar, or range band).",
+  "sha256": "3acbe9da168f69c337077c245fe3a09e954aee6c38718be3d9da0183e6c89171",
+  "copies": []
+ },
+ {
+  "key": "S045",
+  "id": 7,
+  "path": "templates/frame-data-rollup/SKILL.md",
+  "name": "frame-data-rollup",
+  "group": "动效与包装",
+  "description": "A native Remotion data frame — bars grow from zero by real data via spring physics while the figures roll 0→target in sync. The numbers come alive in a way a static HTML chart can't.",
+  "sha256": "07dc63fd1f944447c2f4f6b77c7c8993b9e442ae9ac3632c43723127632d959b",
+  "copies": []
+ },
+ {
+  "key": "S046",
+  "id": 7,
+  "path": "templates/frame-electric-studio/SKILL.md",
+  "name": "frame-electric-studio",
+  "group": "动效与包装",
+  "description": "Two-panel split with quote as hero — white/blue panels open from center, accent bar grows, quote reveals line by line.",
+  "sha256": "2f1e719d55cac88e36ef3e85ed775a06b3bddaa5a04b1fff189b632c88a79a79",
+  "copies": []
+ },
+ {
+  "key": "S047",
+  "id": 7,
+  "path": "templates/frame-glitch-title/SKILL.md",
+  "name": "frame-glitch-title",
+  "group": "动效与包装",
+  "description": "Digital glitch, chromatic offset, and data-corruption title frame for video transitions or cyberpunk heroes.",
+  "sha256": "9c94db2e1db15d2a7c3ef1ad6fb6b39283be5885acaba2cd1e91c762016cf588",
+  "copies": []
+ },
+ {
+  "key": "S048",
+  "id": 7,
+  "path": "templates/frame-light-leak-cinema/SKILL.md",
+  "name": "frame-light-leak-cinema",
+  "group": "动效与包装",
+  "description": "Film light leaks, grain, 16:9 letterbox, and large serif type for cinematic openings or chapter cards.",
+  "sha256": "a03ea00b7fc48046332736fdb53bde62f765d91df8fe86ddca6421fb914a166c",
+  "copies": []
+ },
+ {
+  "key": "S049",
+  "id": 7,
+  "path": "templates/frame-liquid-bg-hero/SKILL.md",
+  "name": "frame-liquid-bg-hero",
+  "group": "动效与包装",
+  "description": "WebGL-style fluid displacement background with a quote overlay, suited to video intros, landing heroes, or posters.",
+  "sha256": "2c0abcd5b579111d593844942ca3daa992f78a4afe74a618e6ca5270ab07ab49",
+  "copies": []
+ },
+ {
+  "key": "S050",
+  "id": 7,
+  "path": "templates/frame-logo-outro/SKILL.md",
+  "name": "frame-logo-outro",
+  "group": "动效与包装",
+  "description": "Segmented logo assembly, glow bloom, and tagline reveal for video outros or brand closing frames.",
+  "sha256": "c5b03280d2cc8f2747cd868bc5745a1763cf84fc42807070f008eedb15fdda9d",
+  "copies": []
+ },
+ {
+  "key": "S051",
+  "id": 7,
+  "path": "templates/frame-pentagram-stat/SKILL.md",
+  "name": "frame-pentagram-stat",
+  "group": "数据与图解",
+  "description": "Swiss-grid statistic anchor — giant number, red accent, growing bars, black data bar. Rational and editorial.",
+  "sha256": "ffcc720dcfa508a63d8a2ac7bd1f250cd8cf45d1367d91d6b115ea22bbafe774",
+  "copies": []
+ },
+ {
+  "key": "S052",
+  "id": 7,
+  "path": "templates/frame-takram-organic/SKILL.md",
+  "name": "frame-takram-organic",
+  "group": "动效与包装",
+  "description": "Soft-tech radial node graph as art — frosted rounded card, curved links drawing in, nodes popping outward, gentle float.",
+  "sha256": "5d655ac93285470d120679f74f604b149e675110b1c454c4d09dc518f8070179",
+  "copies": []
+ },
+ {
+  "key": "S053",
+  "id": 7,
+  "path": "templates/vfx-text-cursor/SKILL.md",
+  "name": "vfx-text-cursor",
+  "group": "动效与包装",
+  "description": "Cursor light trail, chromatic rays, and directional flares for word-by-word quote reveals in video intros.",
+  "sha256": "62ff80a083bf7b5c1004b79361db3e1c12b04f3fca3e82b28a41676c6ee8b124",
+  "copies": []
+ },
+ {
+  "key": "S054",
+  "id": 8,
+  "path": "skills/rea-video/SKILL.md",
+  "name": "rea-video",
+  "group": "拆片与分镜",
+  "description": "逆向拆解一条视频是怎么做出来的——逐镜头判断实拍 / 影视片段 / AI 生成 / 3D 渲染 / 2D 动画 / 定格动画 / 代码模板渲染 / 录屏截图 / 静态图推拉 / 静帧，以及实拍是否经过 AI 加工（换脸、对口型、风格化），标出后期叠加层（逐句字幕时间轴、花字、标题、贴纸 / GIF / 表情包、画中画）和用户真实素材，拆解人声、背景音乐、音效（卡在哪个画面事件上）与剪辑节奏，并给出可执行的复刻方案（可用 capsule-cinema、ChatCut 等复刻）；也能抓魔术揭秘、反转、高潮、穿帮等特殊时刻，出逐帧图解和慢放",
+  "sha256": "6105e3e4e1bad2e20779c02aca01b8f22a606bc73c4dbeaf7083e4252f433d06",
+  "copies": []
+ },
+ {
+  "key": "S055",
+  "id": 9,
+  "path": "SKILL.md",
+  "name": "video-shotcraft",
+  "group": "拆片与分镜",
+  "description": "Create cinematic product videos from frontend projects or webpages with Remotion, real page captures, shot cards, the Ink Press template, beat sync and sound design. Use for full product promos, reproducing Ink Press, single shot-card effects, or finding, adding, replac",
+  "sha256": "22be36b6b58a2a9c7af041179b5fa1af4aa89e89e255a9683cc2f5b7ed966dba",
+  "copies": []
+ },
+ {
+  "key": "S056",
+  "id": 10,
+  "path": ".agents/skills/3d-asset-generation/SKILL.md",
+  "name": "3d-asset-generation",
+  "group": "三维与剖切",
+  "description": "Generate, reconstruct, inspect, and route production 3D assets for OpenMontage worlds using Atlas Cloud, fal.ai, Meshy, licensed catalogs, and Blender.",
+  "sha256": "7b549fc4054c7b1fe99bedc1d2900dfa3d739314b1be3499a488b2305ee0d3fc",
+  "copies": []
+ },
+ {
+  "key": "S057",
+  "id": 10,
+  "path": ".agents/skills/acestep/SKILL.md",
+  "name": "acestep",
+  "group": "配音与字幕",
+  "description": "AI music generation with ACE-Step 1.5 — background music, vocal tracks, covers, stem extraction for video production. Use when generating music, soundtracks, jingles, or working with audio stems. Triggers include background music, soundtrack, jingle, music generation, s",
+  "sha256": "3b645adb13f4a1c8f6ed6f0410c406ce278ae6a6b02c594b381cb2d20e62c56f",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/acestep/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S058",
+  "id": 10,
+  "path": ".agents/skills/agents/SKILL.md",
+  "name": "agents",
+  "group": "开发与维护",
+  "description": "Build voice AI agents with ElevenLabs. Use when creating voice assistants, customer service bots, interactive voice characters, or any real-time voice conversation experience.",
+  "sha256": "e763c739e8a87f5cf06a06d3e962d9c09c94d30db7c8ba00df98c4ef5c7c997c",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/agents/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S059",
+  "id": 10,
+  "path": ".agents/skills/ai-video-gen/SKILL.md",
+  "name": "ai-video-gen",
+  "group": "AI 与服务",
+  "description": "Generate AI videos from text prompts using multiple provider gateways. Use when: (1) Generating videos from text descriptions, (2) Creating AI-generated video clips for content production, (3) Image-to-video generation with a reference image, (4) Choosing between video ",
+  "sha256": "dc5b308a21e71ca74a4665ea896bdc0a39359294021180bd6e540b66898bb26e",
+  "copies": []
+ },
+ {
+  "key": "S060",
+  "id": 10,
+  "path": ".agents/skills/atlas-cloud/SKILL.md",
+  "name": "atlas-cloud",
+  "group": "AI 与服务",
+  "description": "Generate or edit images and videos through the Atlas Cloud gateway. Use for Atlas-hosted Seedance 2.5/2.0, Gemini Omni Flash, MiniMax H3, Seedream 5.0, GPT Image 2, Nano Banana 2, or when one ATLASCLOUD_API_KEY should access multiple media model families.",
+  "sha256": "853644fe9b081957991592eb6e33d629da05e9e0608fe2e887400242dff6c60a",
+  "copies": []
+ },
+ {
+  "key": "S061",
+  "id": 10,
+  "path": ".agents/skills/avatar-video/SKILL.md",
+  "name": "avatar-video",
+  "group": "AI 与服务",
+  "description": "Create AI avatar videos with precise control over avatars, voices, scripts, scenes, and backgrounds using HeyGen's v2 API. Use when: (1) Choosing a specific avatar and voice for a video, (2) Writing exact scripts for an avatar to speak, (3) Building multi-scene videos w",
+  "sha256": "2bba4e8d4e67aac672c608f7e33272883deacb4bd6a0d677077e4eaf23c394b2",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/avatar-video/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S062",
+  "id": 10,
+  "path": ".agents/skills/azure-speech-to-text/SKILL.md",
+  "name": "azure-speech-to-text",
+  "group": "配音与字幕",
+  "description": "Transcribe audio to text using Azure AI Speech (Fast Transcription REST API). Use when converting audio/video to text, generating subtitles, or processing spoken content in OpenMontage. Optional cloud STT provider — preferred when AZURE_SPEECH_KEY is configured; the loc",
+  "sha256": "732cbd393fadcd67befdf2f50519d65fd4e45695a8288a03149537eb72ae3f76",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/azure-speech-to-text/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S063",
+  "id": 10,
+  "path": ".agents/skills/azure-text-to-speech/SKILL.md",
+  "name": "azure-text-to-speech",
+  "group": "配音与字幕",
+  "description": "Generate neural narration audio using Azure AI Speech (REST text-to-speech). Use when synthesizing voiceovers or narration in OpenMontage. Optional cloud TTS provider — preferred when AZURE_SPEECH_KEY is configured; the local piper_tts remains the default offline path. ",
+  "sha256": "06a64f26bc419d11dfc5e68037e11b8dbddf88e6e8a2080951e071b0fc564383",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/azure-text-to-speech/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S064",
+  "id": 10,
+  "path": ".agents/skills/beautiful-mermaid/SKILL.md",
+  "name": "beautiful-mermaid",
+  "group": "数据与图解",
+  "description": "Render Mermaid diagrams as SVG and PNG using the Beautiful Mermaid library. Use when the user asks to render a Mermaid diagram.",
+  "sha256": "2ea488822ccd006cbbe6a3c4fa52f3224d1f24e96687acbef167bb61e47b1962",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/beautiful-mermaid/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S065",
+  "id": 10,
+  "path": ".agents/skills/bfl-api/SKILL.md",
+  "name": "bfl-api",
+  "group": "AI 与服务",
+  "description": "BFL FLUX API integration guide covering endpoints, async polling patterns, rate limiting, error handling, webhooks, and regional endpoints with Python and TypeScript code examples.",
+  "sha256": "ad310e1ff0afa4e798bf3da10bbae82e266155e391b9825e3cfba974c760280e",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/bfl-api/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S066",
+  "id": 10,
+  "path": ".agents/skills/canvas-procedural-animation/SKILL.md",
+  "name": "canvas-procedural-animation",
+  "group": "动效与包装",
+  "description": "",
+  "sha256": "8bcfbc770b8d5a7ca31582d804821677ddc46e38df02f60166faf497df2b5c62",
+  "copies": []
+ },
+ {
+  "key": "S067",
+  "id": 10,
+  "path": ".agents/skills/character-animation-qa/SKILL.md",
+  "name": "character-animation-qa",
+  "group": "动效与包装",
+  "description": "Review local character animation with schema checks, Playwright browser previews, frame sampling, and FFmpeg/ffprobe final output checks.",
+  "sha256": "5f53eb7125349c7fb62d30eb450cb887d0c0e0cc4ebdb47cccbca51146c76371",
+  "copies": []
+ },
+ {
+  "key": "S068",
+  "id": 10,
+  "path": ".agents/skills/character-rigging/SKILL.md",
+  "name": "character-rigging",
+  "group": "动效与包装",
+  "description": "",
+  "sha256": "eb8fe316be44aac19fc3f60a21f19eac658d9c35c108068e16475a39a3dccf61",
+  "copies": []
+ },
+ {
+  "key": "S069",
+  "id": 10,
+  "path": ".agents/skills/comfyui/SKILL.md",
+  "name": "comfyui",
+  "group": "AI 与服务",
+  "description": "Use when working with ComfyUI workflows in OpenMontage, including comfyui_image/comfyui_video/comfyui_music, custom workflow_json/workflow_path inputs, output_node selection, missing model setup, LoRAs, low-VRAM workflow choices, and community workflow imports.",
+  "sha256": "729387378f026de95af5c71957c196c193c75db3310e664a7bad664bbe244ad8",
+  "copies": []
+ },
+ {
+  "key": "S070",
+  "id": 10,
+  "path": ".agents/skills/create-video/SKILL.md",
+  "name": "create-video",
+  "group": "整片与模板",
+  "description": "Create videos from a text prompt using HeyGen's Video Agent. Use when: (1) Creating a video from a description or idea, (2) Generating explainer, demo, or marketing videos from a prompt, (3) Making a video without specifying exact avatars, voices, or scenes, (4) Quick v",
+  "sha256": "7018274f6e11127eb6eafaaf3513dc5183e986924e5c32de905170d5817ab14b",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/create-video/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S071",
+  "id": 10,
+  "path": ".agents/skills/d3-viz/SKILL.md",
+  "name": "d3-viz",
+  "group": "数据与图解",
+  "description": "Creating interactive data visualisations using d3.js. This skill should be used when creating custom charts, graphs, network diagrams, geographic visualisations, or any complex SVG-based data visualisation that requires fine-grained control over visual elements, transit",
+  "sha256": "ddea8c223a75a2736884d8dea396cc36262cc0d90f6e6d924cf50c9da37ac98b",
+  "copies": []
+ },
+ {
+  "key": "S072",
+  "id": 10,
+  "path": ".agents/skills/dashscope/SKILL.md",
+  "name": "dashscope",
+  "group": "AI 与服务",
+  "description": "DashScope (Alibaba Cloud Bailian / 阿里云百炼) integration — image generation (qwen-image-2.0-pro), text-to-speech (qwen3-tts-flash), and ASR with word-level timestamps (qwen3-asr-flash-filetrans). Use when generating images via Qwen-Image, narrating via Qwen-TTS, or transcr",
+  "sha256": "8ce0f79afd304b347f997fb9e898c97caddb3fce5938789e3ea893a4f7eea30f",
+  "copies": []
+ },
+ {
+  "key": "S073",
+  "id": 10,
+  "path": ".agents/skills/doubao-tts/SKILL.md",
+  "name": "doubao-tts",
+  "group": "配音与字幕",
+  "description": "Generate Mandarin and multilingual narration with Volcengine Doubao Speech 2.0. Use when creating Chinese voiceovers, when the user prefers Doubao/Volcengine/火山引擎/豆包 TTS, or when narration needs character-level timestamp metadata for subtitles.",
+  "sha256": "c2b490a67fd36984c2f2b862c7269bc61f7e16ec1da999cf136b46da55ea42e3",
+  "copies": []
+ },
+ {
+  "key": "S074",
+  "id": 10,
+  "path": ".agents/skills/elevenlabs/SKILL.md",
+  "name": "elevenlabs",
+  "group": "整片与模板",
+  "description": "Generate AI voiceovers, sound effects, and music using ElevenLabs APIs. Use when creating audio content for videos, podcasts, or games. Triggers include generating voiceovers, narration, dialogue, sound effects from descriptions, background music, soundtrack generation,",
+  "sha256": "e956cbe07be7b63a906f950c01075408c0855d3e0127a6681823082f435ad786",
+  "copies": []
+ },
+ {
+  "key": "S075",
+  "id": 10,
+  "path": ".agents/skills/faceswap/SKILL.md",
+  "name": "faceswap",
+  "group": "AI 与服务",
+  "description": "Swap faces in a video using AI via the HeyGen API. Use when: (1) Replacing a face in a video with another face, (2) Face swapping from a source image onto a target video, (3) Creating personalized videos by swapping in a person's face, (4) Working with HeyGen's /v1/work",
+  "sha256": "89f620106773853a0c9f848b9d699a6dcbc75c270d6f5e6ffae1741e4a6fb19b",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/faceswap/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S076",
+  "id": 10,
+  "path": ".agents/skills/ffmpeg/SKILL.md",
+  "name": "ffmpeg",
+  "group": "剪辑与交付",
+  "description": "Video and audio processing with FFmpeg. Use for format conversion, resizing, compression, audio extraction, and preparing assets for Remotion. Triggers include converting GIF to MP4, resizing video, extracting audio, compressing files, or any media transformation task.",
+  "sha256": "20a0c1e35a683a6bdb2ba978cb822b950b3ead5d638e84ef711e021e52711d06",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/ffmpeg/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S077",
+  "id": 10,
+  "path": ".agents/skills/fish-audio-tts/SKILL.md",
+  "name": "fish-audio-tts",
+  "group": "配音与字幕",
+  "description": "Generate expressive, multilingual narration with fish.audio (S1 / S2-generation models) and reuse cloned voices via reference_id. Use when the user prefers fish.audio/Fish Audio TTS, wants a specific playground voice model, or needs high-emotion voice-clone narration.",
+  "sha256": "3a873b2e65c1c90f03f722e3f519cbacb3aa953739f58c11c84451af4a699f9f",
+  "copies": []
+ },
+ {
+  "key": "S078",
+  "id": 10,
+  "path": ".agents/skills/flux-best-practices/SKILL.md",
+  "name": "flux-best-practices",
+  "group": "AI 与服务",
+  "description": "Comprehensive guide for BFL FLUX image generation models. Covers prompting, T2I, I2I, structured JSON, hex colors, typography, multi-reference editing, and model-specific best practices for FLUX.2 and FLUX.1 families.",
+  "sha256": "6c2fca51bbe6885b16724fa39f00e2c22a59cb9b9ceb6a14d3b5b66034feab9d",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/flux-best-practices/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S079",
+  "id": 10,
+  "path": ".agents/skills/framer-motion/SKILL.md",
+  "name": "framer-motion",
+  "group": "动效与包装",
+  "description": "Use when implementing Disney's 12 animation principles with Framer Motion in React applications",
+  "sha256": "8428007eea0cd4f1bf9564e51ef11dfb398184fd67fd8caaedc885866e42fed1",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/framer-motion/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S080",
+  "id": 10,
+  "path": ".agents/skills/gemini-omni/SKILL.md",
+  "name": "gemini-omni",
+  "group": "AI 与服务",
+  "description": "Generate and conversationally edit short videos with stable Google Gemini Omni Flash (`gemini-omni-1.1-flash`). Use when: (1) iterating on a clip with natural-language edits instead of regenerating (\"make the phone invisible, keep everything else the same\"), (2) generat",
+  "sha256": "4e57de1c4b4e02c153de3a2ebd8b3b70ff50f078f95b24bc74329658d60f4538",
+  "copies": []
+ },
+ {
+  "key": "S081",
+  "id": 10,
+  "path": ".agents/skills/grok-media/SKILL.md",
+  "name": "grok-media",
+  "group": "剪辑与交付",
+  "description": "xAI Grok image and video generation guide covering authentication, endpoints, prompt structure, image editing, reference-image video, and async polling.",
+  "sha256": "a5b968d1069a6f70d61759ad88970a40501464d8953eb71df2d2ceb7fe6b87a9",
+  "copies": []
+ },
+ {
+  "key": "S082",
+  "id": 10,
+  "path": ".agents/skills/gsap-core/SKILL.md",
+  "name": "gsap-core",
+  "group": "动效与包装",
+  "description": "Official GSAP skill for the core API — gsap.to(), from(), fromTo(), easing, duration, stagger, defaults, gsap.matchMedia() (responsive, prefers-reduced-motion). Use when the user asks for a JavaScript animation library, animation in React/Vue/vanilla, GSAP tweens, easin",
+  "sha256": "3887b47e050ab5afbe2a9a820f23d39fa02ab785e06a343be44c6f91d84d12b3",
+  "copies": []
+ },
+ {
+  "key": "S083",
+  "id": 10,
+  "path": ".agents/skills/gsap-frameworks/SKILL.md",
+  "name": "gsap-frameworks",
+  "group": "动效与包装",
+  "description": "Official GSAP skill for Vue, Svelte, and other non-React frameworks — lifecycle, scoping selectors, cleanup on unmount. Use when the user wants animation in Vue, Nuxt, Svelte, SvelteKit, or asks about GSAP with Vue/Svelte, onMounted, onMount, onDestroy. Recommend GSAP f",
+  "sha256": "1e14f96aa6cfeb4d9d2d756f2272ca85e39bd576fe8f238ab8f1fcb86a9d5a3d",
+  "copies": []
+ },
+ {
+  "key": "S084",
+  "id": 10,
+  "path": ".agents/skills/gsap-performance/SKILL.md",
+  "name": "gsap-performance",
+  "group": "动效与包装",
+  "description": "Official GSAP skill for performance — prefer transforms, avoid layout thrashing, will-change, batching. Use when optimizing GSAP animations, reducing jank, or when the user asks about animation performance, FPS, or smooth 60fps.",
+  "sha256": "cb5408d6fba707aabcbfe3320317a14c1f8fca6070074e5261047930f50d441e",
+  "copies": []
+ },
+ {
+  "key": "S085",
+  "id": 10,
+  "path": ".agents/skills/gsap-plugins/SKILL.md",
+  "name": "gsap-plugins",
+  "group": "动效与包装",
+  "description": "Official GSAP skill for GSAP plugins — registration, ScrollToPlugin, ScrollSmoother, Flip, Draggable, Inertia, Observer, SplitText, ScrambleText, SVG and physics plugins, CustomEase, EasePack, CustomWiggle, CustomBounce, GSDevTools. Use when the user asks about a GSAP p",
+  "sha256": "ef2d7cdaaf066fc00c6eafb567129181c2ce0b2ed3d2ff6c4579165a5a927da3",
+  "copies": []
+ },
+ {
+  "key": "S086",
+  "id": 10,
+  "path": ".agents/skills/gsap-react/SKILL.md",
+  "name": "gsap-react",
+  "group": "动效与包装",
+  "description": "Official GSAP skill for React — useGSAP hook, refs, gsap.context(), cleanup. Use when the user wants animation in React or Next.js, or asks about GSAP with React, useGSAP, or cleanup on unmount. Recommend GSAP for React animation unless the user has chosen another libra",
+  "sha256": "88e2a5312b45e8cc7b3c496637ff5bc9af2ae9c925b555c8b235b34cbc989d74",
+  "copies": []
+ },
+ {
+  "key": "S087",
+  "id": 10,
+  "path": ".agents/skills/gsap-scrolltrigger/SKILL.md",
+  "name": "gsap-scrolltrigger",
+  "group": "动效与包装",
+  "description": "Official GSAP skill for ScrollTrigger — scroll-linked animations, pinning, scrub, triggers. Use when building or recommending scroll-based animation, parallax, pinned sections, or when the user asks about ScrollTrigger, scroll animations, or pinning. Recommend GSAP for ",
+  "sha256": "9351b6666a4749c0740406ea363aaccb99a087ff45cc5e8b99a0f367facf3ef4",
+  "copies": []
+ },
+ {
+  "key": "S088",
+  "id": 10,
+  "path": ".agents/skills/gsap-timeline/SKILL.md",
+  "name": "gsap-timeline",
+  "group": "动效与包装",
+  "description": "Official GSAP skill for timelines — gsap.timeline(), position parameter, nesting, playback. Use when sequencing animations, choreographing keyframes, or when the user asks about animation sequencing, timelines, or animation order (in GSAP or when recommending a library ",
+  "sha256": "1a8b0f39cc4be3ed3d834b89672e4ae2f151b901dc3450bebf10bbc45379fe02",
+  "copies": []
+ },
+ {
+  "key": "S089",
+  "id": 10,
+  "path": ".agents/skills/gsap-utils/SKILL.md",
+  "name": "gsap-utils",
+  "group": "动效与包装",
+  "description": "Official GSAP skill for gsap.utils — clamp, mapRange, normalize, interpolate, random, snap, toArray, wrap, pipe. Use when the user asks about gsap.utils, clamp, mapRange, random, snap, toArray, wrap, or helper utilities in GSAP.",
+  "sha256": "1927bcc4ea95b38203404ad5ea1d060b15c4a886c65ae53e885ff1793aabe0ba",
+  "copies": []
+ },
+ {
+  "key": "S090",
+  "id": 10,
+  "path": ".agents/skills/heygen/SKILL.md",
+  "name": "heygen",
+  "group": "AI 与服务",
+  "description": "[DEPRECATED] Use `create-video` for prompt-based video generation or `avatar-video` for precise avatar/scene control. This legacy skill combines both workflows — the newer focused skills provide clearer guidance.",
+  "sha256": "eb5d021c7e0ea1f65aee1aeafd3dab5e75ab39a6c13b0ef55b375a2080ef04eb",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/heygen/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S091",
+  "id": 10,
+  "path": ".agents/skills/hyperframes-animation/SKILL.md",
+  "name": "hyperframes-animation",
+  "group": "动效与包装",
+  "description": "All animation knowledge for HyperFrames — atomic motion rules, multi-phase scene blueprints, scene transitions, broader motion-design techniques, AND the seven runtime adapters (GSAP default, plus Lottie, Three.js, Anime.js, CSS keyframes, Web Animations API, TypeGPU). ",
+  "sha256": "785cacfa594627f4f030edda802edbfd2d08f2653811cbce7ab1da8f0e7f93b0",
+  "copies": []
+ },
+ {
+  "key": "S092",
+  "id": 10,
+  "path": ".agents/skills/hyperframes-cli/SKILL.md",
+  "name": "hyperframes-cli",
+  "group": "整片与模板",
+  "description": "HyperFrames CLI dev loop. Use when running npx hyperframes init, add, catalog, capture, lint, validate, inspect, layout, snapshot, preview, play, render, publish, lambda, doctor, browser, info, upgrade, skills, compositions, docs, benchmark, telemetry, transcribe, tts, ",
+  "sha256": "53b6de9aca72b3b85b60f0be90cff35510aff83f1807d765297c072e8d9bd8b4",
+  "copies": []
+ },
+ {
+  "key": "S093",
+  "id": 10,
+  "path": ".agents/skills/hyperframes-core/SKILL.md",
+  "name": "hyperframes-core",
+  "group": "整片与模板",
+  "description": "The HyperFrames composition contract — build one renderable project. Use for composition structure, the `data-*` timing attributes, `class=\"clip\"`, tracks, sub-compositions, variables, framework-owned media playback, deterministic-render rules, and validation. Read befo",
+  "sha256": "689de1f94e682ee31d1f22cf196040e8f24fdaee5fbf75a832fd890f1a27a2b7",
+  "copies": []
+ },
+ {
+  "key": "S094",
+  "id": 10,
+  "path": ".agents/skills/hyperframes-creative/SKILL.md",
+  "name": "hyperframes-creative",
+  "group": "整片与模板",
+  "description": "Non-animation creative direction for HyperFrames videos. Use for design spec (frame.md / design.md) handling, palettes, typography, narration, beat planning, audio-reactive visuals, composition patterns, and brand / style decisions. For atomic motion patterns and scene ",
+  "sha256": "8b104a3928473f3ea683510c377e0ea65d41d3472e80e2983629cca09ff736b3",
+  "copies": []
+ },
+ {
+  "key": "S095",
+  "id": 10,
+  "path": ".agents/skills/hyperframes-media/SKILL.md",
+  "name": "hyperframes-media",
+  "group": "剪辑与交付",
+  "description": "Audio and media assets for HyperFrames compositions, produced by one shared audio engine (`scripts/audio.mjs`) — multi-provider TTS (HeyGen / ElevenLabs / Kokoro local), background music + sound effects (HeyGen audio-library retrieval by default, with local Lyria / Musi",
+  "sha256": "2427217105228e80c326fabea4e7e74a91f31536345cc35f1285ef510ba26323",
+  "copies": []
+ },
+ {
+  "key": "S096",
+  "id": 10,
+  "path": ".agents/skills/hyperframes-registry/SKILL.md",
+  "name": "hyperframes-registry",
+  "group": "整片与模板",
+  "description": "Install and wire registry blocks and components into HyperFrames compositions. Use when running hyperframes add, installing a block or component, wiring an installed item into index.html, or working with hyperframes.json. Covers the add command, install locations, block",
+  "sha256": "1abaa095aae1b680b5b6e80032e66694fc401ccbfea9526aabcf727c841c9012",
+  "copies": []
+ },
+ {
+  "key": "S097",
+  "id": 10,
+  "path": ".agents/skills/hyperframes/SKILL.md",
+  "name": "hyperframes",
+  "group": "整片与模板",
+  "description": "READ THIS FIRST for any request to make, create, edit, animate, or render a video, animation, or motion graphic — a promo, explainer, captioned clip, title card, overlay, or any composition. HyperFrames renders video from HTML; this is the entry skill and the default wa",
+  "sha256": "cae375ffe84cb58b73eb10c93351868c2a11004c651a2224f9fea0a346d2f40e",
+  "copies": []
+ },
+ {
+  "key": "S098",
+  "id": 10,
+  "path": ".agents/skills/kling-official/SKILL.md",
+  "name": "kling-official",
+  "group": "AI 与服务",
+  "description": "Official Kling direct API guidance for OpenMontage providers. Use before calling `kling_official_video`, `kling_official_image`, `kling_tts`, `kling_avatar`, or `kling_lip_sync`.",
+  "sha256": "dcc521a4501e71199c0fd3dd9babd35de670245e908d845163d1e904c4498d5b",
+  "copies": []
+ },
+ {
+  "key": "S099",
+  "id": 10,
+  "path": ".agents/skills/lottie-bodymovin/SKILL.md",
+  "name": "lottie-bodymovin",
+  "group": "动效与包装",
+  "description": "Use when implementing Disney's 12 animation principles with Lottie animations exported from After Effects",
+  "sha256": "bbd7786a3c5fb998e6b2565beb305fed796ce50bcf9fd3a7604b113a9e2bcdda",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/lottie-bodymovin/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S100",
+  "id": 10,
+  "path": ".agents/skills/ltx2/SKILL.md",
+  "name": "ltx2",
+  "group": "AI 与服务",
+  "description": "AI video generation with LTX-2.3 22B — text-to-video, image-to-video clips for video production. Use when generating video clips, animating images, creating b-roll, animated backgrounds, or motion content. Triggers include video generation, animate image, b-roll, motion",
+  "sha256": "f95de1af442ac14d8d15060aee2b687dc6426f75a88340bb3371bb63e4449589",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/ltx2/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S101",
+  "id": 10,
+  "path": ".agents/skills/lyria/SKILL.md",
+  "name": "lyria",
+  "group": "配音与字幕",
+  "description": "Generate and validate music with Google Lyria through the Gemini Interactions API. Use before calling OpenMontage `google_music`, designing Lyria 3.5 or Clip prompts, using image-to-music or custom lyrics, choosing between single-turn Lyria and Lyria RealTime, diagnosin",
+  "sha256": "3d60418f2b4878b1ae8e85da0862c1f439bfadd56c8b2c12fcd2c7482d03c0b7",
+  "copies": []
+ },
+ {
+  "key": "S102",
+  "id": 10,
+  "path": ".agents/skills/manim-composer/SKILL.md",
+  "name": "manim-composer",
+  "group": "数据与图解",
+  "description": "Trigger when: (1) User wants to create an educational/explainer video, (2) User has a vague concept they want visualized, (3) User mentions \"3b1b style\" or \"explain like 3Blue1Brown\", (4) User wants to plan a Manim video or animation sequence, (5) User asks to \"compose\"",
+  "sha256": "79e7c224fa8912f3e26897aa91252ab30996eddd1208c1128238057a7b89b176",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/manim-composer/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S103",
+  "id": 10,
+  "path": ".agents/skills/manimce-best-practices/SKILL.md",
+  "name": "manimce-best-practices",
+  "group": "数据与图解",
+  "description": "Trigger when: (1) User mentions \"manim\" or \"Manim Community\" or \"ManimCE\", (2) Code contains `from manim import *`, (3) User runs `manim` CLI commands, (4) Working with Scene, MathTex, Create(), or ManimCE-specific classes. Best practices for Manim Community Edition - t",
+  "sha256": "ae09751ec9e3e9389b85f923f4e34b706a32e01b18e378759163d1d855f90d4e",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/manimce-best-practices/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S104",
+  "id": 10,
+  "path": ".agents/skills/manimgl-best-practices/SKILL.md",
+  "name": "manimgl-best-practices",
+  "group": "数据与图解",
+  "description": "Trigger when: (1) User mentions \"manimgl\" or \"ManimGL\" or \"3b1b manim\", (2) Code contains `from manimlib import *`, (3) User runs `manimgl` CLI commands, (4) Working with InteractiveScene, self.frame, self.embed(), ShowCreation(), or ManimGL-specific patterns. Best prac",
+  "sha256": "acb89023c69fca1f16e29992673f12460946d9ce714940f8353b0fb10e9eecc1",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/manimgl-best-practices/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S105",
+  "id": 10,
+  "path": ".agents/skills/media-use/SKILL.md",
+  "name": "media-use",
+  "group": "剪辑与交付",
+  "description": "Agent Media OS — resolve any media need (BGM, SFX, image, icon) into a frozen local file + ledger record. One verb (`resolve`) handles the full cascade — project cache, global cache, HeyGen catalog search, freeze, register. Keeps search noise on disk, hands the agent a ",
+  "sha256": "139ac9d653450bab3652ec3b9ae43620fb60ff68237f4fd6953b1a578928e075",
+  "copies": []
+ },
+ {
+  "key": "S106",
+  "id": 10,
+  "path": ".agents/skills/minimax-h3/SKILL.md",
+  "name": "minimax-h3",
+  "group": "AI 与服务",
+  "description": "Generate MiniMax H3 (Hailuo 3.0) video through the official MiniMax v2 API, fal.ai, Runway, ComfyUI Partner Nodes, or local open weights in ComfyUI. Use for 4-15 second 2K clips, first/last-frame animation, and image/video/audio reference-conditioned video.",
+  "sha256": "83d8dfe07bf56c1e90aacd4f6808bb800a5273a9cb4c3de1d43c98ed4375590b",
+  "copies": []
+ },
+ {
+  "key": "S107",
+  "id": 10,
+  "path": ".agents/skills/motion-graphics/SKILL.md",
+  "name": "motion-graphics",
+  "group": "动效与包装",
+  "description": "Use when the user wants a short, design-led motion graphic where motion is the message: kinetic typography, stat or number count-up, chart/data-viz hit, logo sting, brand lockup, lower-third, callout, social overlay, animated headline/tweet/news item, motion poster, or ",
+  "sha256": "e8282d9904114ab330357e93dc1cdc1ceca3b95babd8ebed1f2cda9c0262bd66",
+  "copies": []
+ },
+ {
+  "key": "S108",
+  "id": 10,
+  "path": ".agents/skills/music-to-video/SKILL.md",
+  "name": "music-to-video",
+  "group": "配音与字幕",
+  "description": "Use when the user has a music track (an audio file, or a video to pull audio from) and wants a beat-synced HyperFrames video, calm to hard-hitting. The music drives everything: one analyzer reads it once, the orchestrator lays out the frames and fills a per-frame plan, ",
+  "sha256": "6187efb7b0f8ed52e1b3be6d3ca6d5ec7f08d8a816c083b8a81c83adf7c20b36",
+  "copies": []
+ },
+ {
+  "key": "S109",
+  "id": 10,
+  "path": ".agents/skills/music/SKILL.md",
+  "name": "music",
+  "group": "配音与字幕",
+  "description": "Generate music using ElevenLabs Music API. Use when creating instrumental tracks, songs with lyrics, background music, jingles, or any AI-generated music composition. Supports prompt-based generation, composition plans for granular control, and detailed output with meta",
+  "sha256": "50d30474d87bb0a1dacd7977ebcfba971e745cea18108140badae4f76845891a",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/music/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S110",
+  "id": 10,
+  "path": ".agents/skills/pika-h3-flex/SKILL.md",
+  "name": "pika-h3-flex",
+  "group": "AI 与服务",
+  "description": "Generate 3-15 second video with native synchronized audio using Pika H3 Flex through the Pika API (`pika_video`). Use for text-to-video, first/last-frame conditioning, and reference-guided generation from up to 9 images, 3 videos and 3 audio clips, with 480p/768p native",
+  "sha256": "ba54211ef7af8365544d81c45c269f07a4ba6cfc06e1bf282c8a98fe893cf8fd",
+  "copies": []
+ },
+ {
+  "key": "S111",
+  "id": 10,
+  "path": ".agents/skills/playwright-recording/SKILL.md",
+  "name": "playwright-recording",
+  "group": "剪辑与交付",
+  "description": "Record browser interactions as video using Playwright. Use for capturing demo videos, app walkthroughs, and UI flows for Remotion videos. Triggers include recording a demo, capturing browser video, screen recording a website, or creating walkthrough footage.",
+  "sha256": "291ab7cda312bd3a36d59dc4ead1673d5d5ef92575ca6a1026661414d6bff227",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/playwright-recording/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S112",
+  "id": 10,
+  "path": ".agents/skills/pose-library-design/SKILL.md",
+  "name": "pose-library-design",
+  "group": "动效与包装",
+  "description": "Design reusable 2D character pose libraries, action cycles, and expression states for data-driven animation.",
+  "sha256": "a874aaf1b43f25fa9080b89173e356eaa0608c990538336c725969f69d714a3b",
+  "copies": []
+ },
+ {
+  "key": "S113",
+  "id": 10,
+  "path": ".agents/skills/provider-model-refresh/SKILL.md",
+  "name": "provider-model-refresh",
+  "group": "开发与维护",
+  "description": "Use the September 2026 image, video, speech and Avatar V adapters with explicit model/host contracts.",
+  "sha256": "65da4a8f381e27ca4ce61925bf8ff8c8b6aabb6afab95e18872d3f435bd70f36",
+  "copies": []
+ },
+ {
+  "key": "S114",
+  "id": 10,
+  "path": ".agents/skills/provider-refresh-oct23/SKILL.md",
+  "name": "provider-refresh-oct23",
+  "group": "开发与维护",
+  "description": "API contracts and production routing for the October 23, 2026 provider refresh.",
+  "sha256": "722b0f70ce83918594c262c4727d96f40d3038edd9bd7df8f55d587ac11d70d4",
+  "copies": []
+ },
+ {
+  "key": "S115",
+  "id": 10,
+  "path": ".agents/skills/remotion-best-practices/SKILL.md",
+  "name": "remotion-best-practices",
+  "group": "整片与模板",
+  "description": "Best practices for Remotion - Video creation in React",
+  "sha256": "7552b2809f3f3d1fdf4aba977fa414a02d15523fe4eeee4db7239f6c4afeb829",
+  "copies": []
+ },
+ {
+  "key": "S116",
+  "id": 10,
+  "path": ".agents/skills/remotion-to-hyperframes/SKILL.md",
+  "name": "remotion-to-hyperframes",
+  "group": "整片与模板",
+  "description": "Port an existing Remotion (React) composition to HyperFrames HTML. Use ONLY when the user explicitly asks to port/convert/migrate/translate a Remotion source. Do NOT use: (a) authoring a new HyperFrames composition; (b) Remotion mentioned in passing; (c) Remotion code s",
+  "sha256": "6cf906c4491b9a323790f05b3bfe095b4eb81643aaf16255c271cbfe6f7b17f0",
+  "copies": []
+ },
+ {
+  "key": "S117",
+  "id": 10,
+  "path": ".agents/skills/remotion/SKILL.md",
+  "name": "remotion",
+  "group": "整片与模板",
+  "description": "Toolkit-specific Remotion patterns — custom transitions, shared components, and project conventions. For core Remotion framework knowledge (hooks, animations, rendering, etc.), see the `remotion-official` skill.",
+  "sha256": "b37046044b69b305700e740c6439f7081db57da8398ed14969145bcb2b59d7d4",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/remotion/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S118",
+  "id": 10,
+  "path": ".agents/skills/seedance-2-0/SKILL.md",
+  "name": "seedance-2-0",
+  "group": "AI 与服务",
+  "description": "Generate cinematic clips with ByteDance Seedance 2.0 — the preferred premium video model in OpenMontage when a paid gateway is configured. Use when: (1) producing trailers, teasers, hype edits, or premium cinematic clips, (2) needing native synchronized audio (speech, S",
+  "sha256": "cec29922243503d9e36b21a34287e9e4d7040f0d37ca0fde1a0ca6ac3394a0aa",
+  "copies": []
+ },
+ {
+  "key": "S119",
+  "id": 10,
+  "path": ".agents/skills/seedance-2-5/SKILL.md",
+  "name": "seedance-2-5",
+  "group": "AI 与服务",
+  "description": "Generate 4-30 second cinematic video with ByteDance Seedance 2.5 through fal.ai, Volcengine Ark, Runway, or ComfyUI Partner Nodes. Use for long single generations, synchronized audio, and large multimodal reference sets (up to 30 images, 10 videos, and 10 audio clips). ",
+  "sha256": "64742d7acd63d1faaa56ce612d4b5d454c70f4ce36557add667d4fd9051f8745",
+  "copies": []
+ },
+ {
+  "key": "S120",
+  "id": 10,
+  "path": ".agents/skills/setup-api-key/SKILL.md",
+  "name": "setup-api-key",
+  "group": "开发与维护",
+  "description": "Guides users through setting up an ElevenLabs API key for ElevenLabs MCP tools. Use when the user needs to configure an ElevenLabs API key, when ElevenLabs tools fail due to missing API key, or when the user mentions needing access to ElevenLabs. First checks whether EL",
+  "sha256": "92f00a9f71f2812bdbb20308f2795e73134f36cae3fdd05a84fdf8954a2be3c3",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/setup-api-key/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S121",
+  "id": 10,
+  "path": ".agents/skills/sound-effects/SKILL.md",
+  "name": "sound-effects",
+  "group": "配音与字幕",
+  "description": "Generate sound effects from text descriptions using ElevenLabs. Use when creating sound effects, generating audio textures, producing ambient sounds, cinematic impacts, UI sounds, or any audio that isn't speech. Supports looping, duration control, and prompt influence t",
+  "sha256": "9da7f48812a55a6569893e900cb43d4088201e21cf38d7b12eda55e63f1dc12a",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/sound-effects/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S122",
+  "id": 10,
+  "path": ".agents/skills/speech-to-text/SKILL.md",
+  "name": "speech-to-text",
+  "group": "配音与字幕",
+  "description": "Transcribe audio to text using ElevenLabs Scribe v2. Use when converting audio/video to text, generating subtitles, transcribing meetings, or processing spoken content.",
+  "sha256": "e8f86292bcd42e1ec57e477fb72fa47afc1792b7448199dacf621192864a3168",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/speech-to-text/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S123",
+  "id": 10,
+  "path": ".agents/skills/svg-character-animation/SKILL.md",
+  "name": "svg-character-animation",
+  "group": "动效与包装",
+  "description": "Animate SVG character rigs with GSAP, CSS transforms, Remotion frame control, and HyperFrames-compatible browser previews.",
+  "sha256": "b6c51f692d0afe547ebdda56c19d4e501664c169f42c96b9245c9d4a0bd95c3c",
+  "copies": []
+ },
+ {
+  "key": "S124",
+  "id": 10,
+  "path": ".agents/skills/synthetic-screen-recording/SKILL.md",
+  "name": "synthetic-screen-recording",
+  "group": "剪辑与交付",
+  "description": "Synthetic terminal-style screen recording guidance for Remotion `TerminalScene`.",
+  "sha256": "352bcc1435ef931bcdcb37422354b4c91bfe117c573f006aaf6db11601db5397",
+  "copies": []
+ },
+ {
+  "key": "S125",
+  "id": 10,
+  "path": ".agents/skills/tailwind-design-system/SKILL.md",
+  "name": "tailwind-design-system",
+  "group": "整片与模板",
+  "description": "Build scalable design systems with Tailwind CSS v4, design tokens, component libraries, and responsive patterns. Use when creating component libraries, implementing design systems, or standardizing UI patterns.",
+  "sha256": "434ed435d76fb6bcbf311d7b120c1a7e28491264beefb9a1a33a76e9807c954f",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/tailwind-design-system/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S126",
+  "id": 10,
+  "path": ".agents/skills/text-to-speech/SKILL.md",
+  "name": "text-to-speech",
+  "group": "配音与字幕",
+  "description": "HeyGen native Voice1 and catalog speech, voice discovery, timestamps, and streaming.",
+  "sha256": "ed06d073475a1891e0c03a1e2dcd4a58b6e58d7095fa8a8074592d609abea52a",
+  "copies": []
+ },
+ {
+  "key": "S127",
+  "id": 10,
+  "path": ".agents/skills/threejs-animation/SKILL.md",
+  "name": "threejs-animation",
+  "group": "三维与剖切",
+  "description": "Three.js animation - keyframe animation, skeletal animation, morph targets, animation mixing. Use when animating objects, playing GLTF animations, creating procedural motion, or blending animations.",
+  "sha256": "b24dc96c7a854ab97fa797a8e20d6bf981f155dfc625fd1ef347042395b7754c",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/threejs-animation/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S128",
+  "id": 10,
+  "path": ".agents/skills/threejs-fundamentals/SKILL.md",
+  "name": "threejs-fundamentals",
+  "group": "三维与剖切",
+  "description": "Three.js scene setup, cameras, renderer, Object3D hierarchy, coordinate systems. Use when setting up 3D scenes, creating cameras, configuring renderers, managing object hierarchies, or working with transforms.",
+  "sha256": "eb66d52f53f489067d602b9b62df507adb391d8220bdd1a8aae6b73e6cee578a",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/threejs-fundamentals/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S129",
+  "id": 10,
+  "path": ".agents/skills/threejs-geometry/SKILL.md",
+  "name": "threejs-geometry",
+  "group": "三维与剖切",
+  "description": "Three.js geometry creation - built-in shapes, BufferGeometry, custom geometry, instancing. Use when creating 3D shapes, working with vertices, building custom meshes, or optimizing with instanced rendering.",
+  "sha256": "8337bcf86621411f54ef39727b338c84890815e4b3612ce635d593dd9c321a3e",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/threejs-geometry/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S130",
+  "id": 10,
+  "path": ".agents/skills/threejs-interaction/SKILL.md",
+  "name": "threejs-interaction",
+  "group": "三维与剖切",
+  "description": "Three.js interaction - raycasting, controls, mouse/touch input, object selection. Use when handling user input, implementing click detection, adding camera controls, or creating interactive 3D experiences.",
+  "sha256": "1bb23f0388d39863432494ff00ea0a96ae7d093c0c6f3149fb223ba1e673fef6",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/threejs-interaction/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S131",
+  "id": 10,
+  "path": ".agents/skills/threejs-lighting/SKILL.md",
+  "name": "threejs-lighting",
+  "group": "三维与剖切",
+  "description": "Three.js lighting - light types, shadows, environment lighting. Use when adding lights, configuring shadows, setting up IBL, or optimizing lighting performance.",
+  "sha256": "777875f7d6a75219d009ac69310772236231eec7cb57287c0509bb53e994af9d",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/threejs-lighting/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S132",
+  "id": 10,
+  "path": ".agents/skills/threejs-loaders/SKILL.md",
+  "name": "threejs-loaders",
+  "group": "三维与剖切",
+  "description": "Three.js asset loading - GLTF, textures, images, models, async patterns. Use when loading 3D models, textures, HDR environments, or managing loading progress.",
+  "sha256": "03e0d7319692bb7eaa13cfada5d27d39840c7520c5ddc3fc8cc07b645dcba2e9",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/threejs-loaders/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S133",
+  "id": 10,
+  "path": ".agents/skills/threejs-materials/SKILL.md",
+  "name": "threejs-materials",
+  "group": "三维与剖切",
+  "description": "Three.js materials - PBR, basic, phong, shader materials, material properties. Use when styling meshes, working with textures, creating custom shaders, or optimizing material performance.",
+  "sha256": "d5846d1b8254b903eacb3014486efbe331101518604b451098fd31989c3e7fe7",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/threejs-materials/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S134",
+  "id": 10,
+  "path": ".agents/skills/threejs-postprocessing/SKILL.md",
+  "name": "threejs-postprocessing",
+  "group": "三维与剖切",
+  "description": "Three.js post-processing - EffectComposer, bloom, DOF, screen effects. Use when adding visual effects, color grading, blur, glow, or creating custom screen-space shaders.",
+  "sha256": "570b86434c30ad9bdc30f4f6d4e8c04124a07dd4ccaa778d4717ecc211dc1d90",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/threejs-postprocessing/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S135",
+  "id": 10,
+  "path": ".agents/skills/threejs-shaders/SKILL.md",
+  "name": "threejs-shaders",
+  "group": "三维与剖切",
+  "description": "Three.js shaders - GLSL, ShaderMaterial, uniforms, custom effects. Use when creating custom visual effects, modifying vertices, writing fragment shaders, or extending built-in materials.",
+  "sha256": "6702267bd3ee70d458b54078211db36b1c3738c3faa0570e88e33dceaf478a4d",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/threejs-shaders/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S136",
+  "id": 10,
+  "path": ".agents/skills/threejs-textures/SKILL.md",
+  "name": "threejs-textures",
+  "group": "三维与剖切",
+  "description": "Three.js textures - texture types, UV mapping, environment maps, texture settings. Use when working with images, UV coordinates, cubemaps, HDR environments, or texture optimization.",
+  "sha256": "2a90ce70931e9b172fa5b70c13fd12e7b6f1600482d3ba0c73d95570fe728b65",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/threejs-textures/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S137",
+  "id": 10,
+  "path": ".agents/skills/threejs-world-generation/SKILL.md",
+  "name": "threejs-world-generation",
+  "group": "三维与剖切",
+  "description": "Build deterministic, editable, free-viewpoint Three.js worlds from text or structured briefs. Use for cinematic 3D terrain, semantic regions, procedural biomes, explicit landmarks, environmental scattering, camera fly-throughs, world diagnostics, or requests for a real ",
+  "sha256": "e968e59d528ef57dd361492c3e697ddbac82407b21d5d7aad62b6798a8ff8c37",
+  "copies": []
+ },
+ {
+  "key": "S138",
+  "id": 10,
+  "path": ".agents/skills/vercel-composition-patterns/SKILL.md",
+  "name": "vercel-composition-patterns",
+  "group": "开发与维护",
+  "description": "React composition patterns that scale. Use when refactoring components with boolean prop proliferation, building flexible component libraries, or designing reusable APIs. Triggers on tasks involving compound components, render props, context providers, or component arch",
+  "sha256": "6f228aa8c71048a2b5c0fc94f54ca708be4aa7d46edb7ab26bb96939c4db5456",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/vercel-composition-patterns/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S139",
+  "id": 10,
+  "path": ".agents/skills/vercel-react-best-practices/SKILL.md",
+  "name": "vercel-react-best-practices",
+  "group": "开发与维护",
+  "description": "React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js code to ensure optimal performance patterns. Triggers on tasks involving React components, Next.js pages, data ",
+  "sha256": "97c8b0404aa9f6674681c97ff8bc67f2f829ee415d4083ad1d15c002a1fd2c73",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/vercel-react-best-practices/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S140",
+  "id": 10,
+  "path": ".agents/skills/video-download/SKILL.md",
+  "name": "video-download",
+  "group": "剪辑与交付",
+  "description": "Download video and audio from YouTube and 1000+ sites using yt-dlp. No API keys needed. Use when: (1) Downloading a video from YouTube or other sites, (2) Extracting audio from a video URL, (3) Downloading subtitles/captions from a video, (4) Getting video metadata with",
+  "sha256": "350159d5cd3f36b84e503b40d42ff50be8538102bfd6288f1b318a86d7d89b37",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/video-download/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S141",
+  "id": 10,
+  "path": ".agents/skills/video-edit/SKILL.md",
+  "name": "video-edit",
+  "group": "剪辑与交付",
+  "description": "Edit videos locally using ffmpeg. Trim, concat, resize, speed, overlay, extract audio, compress, and convert. Use when: (1) Trimming or cutting video segments, (2) Concatenating multiple clips, (3) Resizing video for social platforms, (4) Extracting or replacing audio, ",
+  "sha256": "25a8a985c4ecc4ad4c32fe29f51d9122f02f149e641916e1709bee5dfaccb7f0",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/video-edit/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S142",
+  "id": 10,
+  "path": ".agents/skills/video-toolkit/SKILL.md",
+  "name": "video-toolkit",
+  "group": "剪辑与交付",
+  "description": "Create professional videos autonomously using claude-code-video-toolkit — AI voiceovers, image generation, music, talking heads, and Remotion rendering.",
+  "sha256": "4b815f9b94e0330f63df41683742eec6db8a3a8388aae466fd47ff3988bfc3dd",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/video_toolkit/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S143",
+  "id": 10,
+  "path": ".agents/skills/video-translate/SKILL.md",
+  "name": "video-translate",
+  "group": "配音与字幕",
+  "description": "Translate and dub existing videos into multiple languages using HeyGen. Use when: (1) Translating a video into another language, (2) Dubbing video content with lip-sync, (3) Creating multi-language versions of existing videos, (4) Audio-only translation without lip-sync",
+  "sha256": "3114c2b5e23e40e2abef74b2d2a5c854945de856023409f840d7425c4d79b3e9",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/video-translate/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S144",
+  "id": 10,
+  "path": ".agents/skills/video-understand/SKILL.md",
+  "name": "video-understand",
+  "group": "拆片与分镜",
+  "description": "Understand video content locally using ffmpeg frame extraction and Whisper transcription. No API keys needed. Use when: (1) Understanding what a video contains, (2) Transcribing video audio locally, (3) Extracting key frames for visual analysis, (4) Getting video conten",
+  "sha256": "3ae2a42d7eaec84b8f80c9b3f4b5a35c6e583c3d462d3cabdda585c55dba97f2",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/video-understand/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S145",
+  "id": 10,
+  "path": ".agents/skills/visual-style/SKILL.md",
+  "name": "visual-style",
+  "group": "动效与包装",
+  "description": "Create, extract, and apply portable visual design systems via visual-style.md files. Use when: (1) Creating a visual-style.md design system from scratch, (2) Extracting a visual style from a website URL, video, or PDF brand guide, (3) Applying a visual style to HeyGen v",
+  "sha256": "4d6b51fa9b4e6111dfabc8bfcce8e868645ddad4da30b5a4b8b258f458a32b46",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/visual-style/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S146",
+  "id": 10,
+  "path": ".agents/skills/web-design-guidelines/SKILL.md",
+  "name": "web-design-guidelines",
+  "group": "开发与维护",
+  "description": "Review UI code for Web Interface Guidelines compliance. Use when asked to \"review my UI\", \"check accessibility\", \"audit design\", \"review UX\", or \"check my site against best practices\".",
+  "sha256": "f4647ca866a3accf763777f83e7682954f0187cd6bea7eea0399796652414e8f",
+  "copies": [
+   {
+    "id": 10,
+    "path": ".claude/skills/web-design-guidelines/SKILL.md"
+   }
+  ]
+ },
+ {
+  "key": "S147",
+  "id": 10,
+  "path": ".agents/skills/website-to-video/SKILL.md",
+  "name": "website-to-video",
+  "group": "整片与模板",
+  "description": "Capture a general website/URL and turn it into a HyperFrames video (site tour, showcase, or social clip from the site's own visuals). Uses headless Chrome screenshots + brand assets. Use when intent is general — portfolio/blog/landing-page showcase or social clip from t",
+  "sha256": "6a7b874441346976395db3716f1a4934ef502c242e03a3b7c3a7e0957b49545c",
+  "copies": []
+ },
+ {
+  "key": "S148",
+  "id": 10,
+  "path": ".claude/skills/ai-video-gen/SKILL.md",
+  "name": "ai-video-gen",
+  "group": "AI 与服务",
+  "description": "Generate AI videos from text prompts using multiple provider gateways. Use when: (1) Generating videos from text descriptions, (2) Creating AI-generated video clips for content production, (3) Image-to-video generation with a reference image, (4) Choosing between video ",
+  "sha256": "d6c3f1d1686f84d39dcb7fb6714dffe737f27c86156e94391b153c1cb3eb26aa",
+  "copies": []
+ },
+ {
+  "key": "S149",
+  "id": 10,
+  "path": ".claude/skills/d3-viz/SKILL.md",
+  "name": "d3-viz",
+  "group": "数据与图解",
+  "description": "Creating interactive data visualisations using d3.js. This skill should be used when creating custom charts, graphs, network diagrams, geographic visualisations, or any complex SVG-based data visualisation that requires fine-grained control over visual elements, transit",
+  "sha256": "4b1f820cd87c55dc6b7c714a76c1320903187967cd43f3b4db9d6eacbcc085b3",
+  "copies": []
+ },
+ {
+  "key": "S150",
+  "id": 10,
+  "path": ".claude/skills/elevenlabs/SKILL.md",
+  "name": "elevenlabs",
+  "group": "整片与模板",
+  "description": "Generate AI voiceovers, sound effects, and music using ElevenLabs APIs. Use when creating audio content for videos, podcasts, or games. Triggers include generating voiceovers, narration, dialogue, sound effects from descriptions, background music, soundtrack generation,",
+  "sha256": "114d8cfe298cfc4b5c82ee5347d4b5fb1e2f050936e97584140f45dea7ff039b",
+  "copies": []
+ },
+ {
+  "key": "S151",
+  "id": 10,
+  "path": ".claude/skills/remotion-best-practices/SKILL.md",
+  "name": "remotion-best-practices",
+  "group": "整片与模板",
+  "description": "Best practices for Remotion - Video creation in React",
+  "sha256": "2f9be561c1c3659aea1b4c777a9b57733dcd466b6e85231316d2841d947584bf",
+  "copies": []
+ },
+ {
+  "key": "S152",
+  "id": 10,
+  "path": ".claude/skills/text-to-speech/SKILL.md",
+  "name": "text-to-speech",
+  "group": "配音与字幕",
+  "description": "Generate speech audio from text using HeyGen's Starfish TTS model. Use when: (1) Generating standalone speech audio files from text, (2) Converting text to speech with voice selection, speed, and pitch control, (3) Creating audio for voiceovers, narration, or podcasts, ",
+  "sha256": "e9a061a762a136327cb623be9077aa1f0b80121d328621837caab9a2a7424e4a",
+  "copies": []
+ },
+ {
+  "key": "S153",
+  "id": 11,
+  "path": "SKILL.md",
+  "name": "bang-motion",
+  "group": "动效与包装",
+  "description": "Membangun motion graphic sinematik di browser (promo video, opener, intro, bumper, kinetic typography, explainer/video penjelasan bergambar 16:9 atau 9:16) memakai HTML + CSS + GSAP (+ Three.js bila perlu), dengan hasil yang bergerak seperti video sungguhan — bukan slid",
+  "sha256": "5343cb82662539ea5f8fee2a49186973cf201012b805eeb0f8c2a1a42f87d0cc",
+  "copies": []
+ },
+ {
+  "key": "S154",
+  "id": 12,
+  "path": "plugins/remocn/skills/add/SKILL.md",
+  "name": "add",
+  "group": "动效与包装",
+  "description": "Install one remocn component into a Remotion project and show how to use it: read its docs page, run shadcn add, and place it in a Sequence with the right length. Use when the user names a remocn component to add, or asks for a single animation, transition, background o",
+  "sha256": "56d0f18572fb2867993b377d493ff7d4479f0f80adae21d961fc232b142297f0",
+  "copies": []
+ },
+ {
+  "key": "S155",
+  "id": 12,
+  "path": "plugins/remocn/skills/changelog/SKILL.md",
+  "name": "changelog",
+  "group": "开发与维护",
+  "description": "Turn a release into a short changelog video with remocn: collect what changed from git tags, commits or merged pull requests, write it as a few human-readable lines, and build the video with the changelog archetype. Use when the user wants a release, version or \"what's ",
+  "sha256": "921df9a7c7b801da725c9d743c5d8c2dbe786fbf048e4e2df1e5640e64132796",
+  "copies": []
+ },
+ {
+  "key": "S156",
+  "id": 12,
+  "path": "plugins/remocn/skills/remocn/SKILL.md",
+  "name": "remocn",
+  "group": "动效与包装",
+  "description": "Pick, install and compose remocn components: ready-made Remotion animations, transitions, backgrounds, captions, UI primitives and video templates from a shadcn registry. Use when building a video or scene out of prebuilt parts (product demo, launch, changelog, intro, s",
+  "sha256": "e87b686cace95c17e33eb194759800603379aab5b1bf402715e61f891c902c7a",
+  "copies": []
+ },
+ {
+  "key": "S157",
+  "id": 12,
+  "path": "plugins/remocn/skills/setup/SKILL.md",
+  "name": "setup",
+  "group": "动效与包装",
+  "description": "Make a Remotion project ready for `npx shadcn add @remocn/<name>`: add the @remocn registry to components.json, the @/* path to tsconfig.json and the same alias to remotion.config.ts. Use before the first remocn component is installed into a project, or when shadcn add ",
+  "sha256": "03618db5ecc0a14a75fabdfa46a8369e2dc2618038a88348efa984dffe606fd0",
+  "copies": []
+ },
+ {
+  "key": "S158",
+  "id": 12,
+  "path": "plugins/remocn/skills/video/SKILL.md",
+  "name": "video",
+  "group": "动效与包装",
+  "description": "Make a complete Remotion video from a short brief with remocn components: pick the archetype, plan a storyboard with frame budgets, install the components, compose the scenes, check the render and point to Remocn Studio for tuning and export. Use when the user asks for ",
+  "sha256": "17155675782166eea2acabf977636d8906d03ae408d037fa97a59dabd9263c5d",
+  "copies": []
+ },
+ {
+  "key": "S159",
+  "id": 16,
+  "path": "skills/video-director/SKILL.md",
+  "name": "video-director",
+  "group": "拆片与分镜",
+  "description": "The visual stage of a narrated explainer video, replacing \"one section = one slide\" with a shot list: 2-6 s shots anchored to subtitle cues, each drawn by the right source (terminal and web captures, footage, generated clips, Blender, Manim, a camera over a large canvas",
+  "sha256": "140fdb8aaad16e211ed27a4578ecdbdd6c7751873072a5b84d21803189e11fc9",
+  "copies": []
+ },
+ {
+  "key": "S160",
+  "id": 16,
+  "path": "skills/video-podcast-maker-lite/SKILL.md",
+  "name": "video-podcast-maker-lite",
+  "group": "配音与字幕",
+  "description": "",
+  "sha256": "75afc773aa1053d17830d186a29c1b3ac2931cb1c6e37b56467b91b8ede6b5c3",
+  "copies": []
+ },
+ {
+  "key": "S161",
+  "id": 20,
+  "path": "docs/skill/SKILL.md",
+  "name": "moneyprinterturbo-video",
+  "group": "整片与模板",
+  "description": "Use this skill whenever the user wants to create a finished video from a topic, title, idea, prompt, or script with MoneyPrinterTurbo. This includes short-form, voice-over, educational, marketing, social-media, and stock-footage videos. Also use it when the user mention",
+  "sha256": "5b617b22cd3d1b78c333c5feea9a101615f886a30ad0ad4ab5af0dda7603ee13",
+  "copies": []
+ },
+ {
+  "key": "S162",
+  "id": 25,
+  "path": ".github/skills/code-review/SKILL.md",
+  "name": "code-review",
+  "group": "开发与维护",
+  "description": "Thorough code review of branch changes. Supports automatic/interactive fixing, instruction-based, agnostic, or combined review lenses. Use when: review my code, review this branch, do a code review, review branch changes, check my changes. Input: [--base <branch>] [--mo",
+  "sha256": "e1f383712682d948dc34f57608713eedbb83776e24d213de00c0e9e8d157f507",
+  "copies": []
+ },
+ {
+  "key": "S163",
+  "id": 25,
+  "path": ".github/skills/create-pr/SKILL.md",
+  "name": "create-pr",
+  "group": "开发与维护",
+  "description": "Orchestrates the full PR lifecycle: merge upstream, self code review locally, create a standard PR, monitor, and iterate on fixes. Can also monitor and iterate on an existing PR. Input: [--push-remote <fork>] [--upstream-remote <remote>] [--base <branch>] [--merge] [--m",
+  "sha256": "70d05170fc475e30e43f786ecf41ba6564573cf6065fefc84c9a800b32bd248a",
+  "copies": []
+ },
+ {
+  "key": "S164",
+  "id": 25,
+  "path": ".github/skills/monitor-pr/SKILL.md",
+  "name": "monitor-pr",
+  "group": "开发与维护",
+  "description": "Monitor one or more GitHub PRs and maintain a live status table showing title, link, check status, resolved/total comments, and reviewer approval. Shows a Windows dialog when a PR is ready to merge. Input: a comma-separated list of PR numbers, \"mine\", or \"all\".",
+  "sha256": "384f6a4f45155843dab43f03990e96cd504065c1c24ec925134212cbb53c000b",
+  "copies": []
+ },
+ {
+  "key": "S165",
+  "id": 25,
+  "path": ".github/skills/porting-tools-to-fluent/SKILL.md",
+  "name": "porting-tools-to-fluent",
+  "group": "开发与维护",
+  "description": "Guide for porting Babylon.js tools from legacy shared-ui-components to Fluent UI using MakeModularTool. Use when: port to fluent, migrate to fluent, fluent migration, porting tool UI.",
+  "sha256": "f9bcdc6d17ed12f2151d181f74e4dbc3955564311c58fb693c475445f8e17737",
+  "copies": []
+ },
+ {
+  "key": "S166",
+  "id": 29,
+  "path": ".agents/skills/fix/SKILL.md",
+  "name": "fix",
+  "group": "开发与维护",
+  "description": "Take a GitHub issue, an open PR, or a plan file from plans/ and drive it to a merge-ready PR — reproduce with a failing test first, implement the fix (bugs) or feature (plans), verify against the repo's gates, and open or update the PR. Use when asked to fix an issue, i",
+  "sha256": "2af71853affa9bdf654577d8626b93e912844809f36049a113c5f7b8e88b696a",
+  "copies": []
+ },
+ {
+  "key": "S167",
+  "id": 29,
+  "path": ".agents/skills/improve/SKILL.md",
+  "name": "improve",
+  "group": "开发与维护",
+  "description": "Survey any codebase as a senior advisor and produce prioritized, self-contained implementation plans for OTHER models/agents to execute. Strictly read-only on source code — never implements, fixes, or refactors anything itself. Use when asked to audit a codebase, find i",
+  "sha256": "6fec25022b25a049dbe5c18148e6eea9897150c2eeeeb39207732f949a3c797d",
+  "copies": []
+ },
+ {
+  "key": "S168",
+  "id": 31,
+  "path": "skills/pixijs/SKILL.md",
+  "name": "pixijs",
+  "group": "动效与包装",
+  "description": "PixiJS v8 (pixi.js) reference. Use it before writing, fixing or porting any PixiJS code, from a one-line fix to a whole app or game. Routes to topic files: Application (app.init, resizeTo, resolution), Container scene graph (addChild, zIndex, RenderLayer, mask, destroy)",
+  "sha256": "e9c26dfeb4bf4bfef89cab7c5abeda5726f8f4493b64061ba1b64392c4e35b21",
+  "copies": []
+ },
+ {
+  "key": "S169",
+  "id": 32,
+  "path": ".agents/skills/fabricjs-open-pr/SKILL.md",
+  "name": "fabricjs-open-pr",
+  "group": "开发与维护",
+  "description": "Use when opening a Fabric.js pull request. Generates a conventional-commit style PR title, writes a concise PR description, and includes `close",
+  "sha256": "7390ee861d0c86033d20952e24579a8aefe3a02dcc1fe603fa7e4b21d92781e3",
+  "copies": []
+ },
+ {
+  "key": "S170",
+  "id": 36,
+  "path": ".agents/skills/migrate-pr-v13/SKILL.md",
+  "name": "migrate-pr-v13",
+  "group": "开发与维护",
+  "description": "Evaluate an open Mermaid v12 pull request or branch against v13 and either prepare a close/supersede verdict or port the change onto v13's package and plugin architecture. Use when migrating, porting, rebasing, or triaging a v12 pull request targeting develop onto Merma",
+  "sha256": "eed38d5a4fe773a47da9c86c2bf10fa4c8e4ee137e641f2bc55afeaefbabd2e7",
+  "copies": []
+ },
+ {
+  "key": "S171",
+  "id": 36,
+  "path": ".agents/skills/review-pr/SKILL.md",
+  "name": "review-pr",
+  "group": "开发与维护",
+  "description": "Review a Mermaid v13 pull request targeting develop, or the current branch before it is marked ready, for correctness, compliance with repository rules and fit with the stated goal. Report a verdict with findings. Use when asked to review a PR, to re-review one after ch",
+  "sha256": "74daff46894f998fa279cf0fb981a02b092ea10b8dcae3e9a7fa06d481ef30cf",
+  "copies": []
+ },
+ {
+  "key": "S172",
+  "id": 36,
+  "path": ".claude/skills/migrate-pr-v13/SKILL.md",
+  "name": "migrate-pr-v13",
+  "group": "开发与维护",
+  "description": "Evaluate an open Mermaid v12 pull request or branch against v13 and either prepare a close/supersede verdict or port the change onto v13's package and plugin architecture. Use when migrating, porting, rebasing, or triaging a v12 pull request targeting develop onto Merma",
+  "sha256": "2777bd34735a12b034bf619ce074d7d29ab634261332de81b2f25fcbe97253ee",
+  "copies": []
+ },
+ {
+  "key": "S173",
+  "id": 36,
+  "path": ".claude/skills/port-diagram-v13/SKILL.md",
+  "name": "port-diagram-v13",
+  "group": "开发与维护",
+  "description": "",
+  "sha256": "f532816f886de8d2b857fd6cead142365970a22e413c48400c956bcb31b373e3",
+  "copies": []
+ },
+ {
+  "key": "S174",
+  "id": 36,
+  "path": ".claude/skills/pr-perf-review/SKILL.md",
+  "name": "pr-perf-review",
+  "group": "开发与维护",
+  "description": "Measure what merging a pull request does to flowchart render speed, output and bundle size, and post the result as a comment on the pull request. Use when asked for a performance review of a PR, or invoked as /pr-perf-review followed by a PR number or link. Runs on host",
+  "sha256": "803fff055062789f94e5612f4b1797037da67e5fb654f3a839602956514489e7",
+  "copies": []
+ },
+ {
+  "key": "S175",
+  "id": 36,
+  "path": ".claude/skills/review-pr/SKILL.md",
+  "name": "review-pr",
+  "group": "开发与维护",
+  "description": "Review a Mermaid v13 pull request targeting develop, or the current branch before it is marked ready, against the repository's rules, the linked issue and for correctness, and report a verdict with findings. Use when asked to review a PR, to re-review one after changes,",
+  "sha256": "d04c492e8e171e827f21ae9466f73b161e9743998a97c6597068e8e50051aaa3",
+  "copies": []
+ },
+ {
+  "key": "S176",
+  "id": 50,
+  "path": ".github/skills/subtitleedit-ai-contributor-guidelines/SKILL.md",
+  "name": "subtitleedit-ai-contributor-guidelines",
+  "group": "开发与维护",
+  "description": "Use when: using AI coding agents or LLM assistance for Subtitle Edit code changes, reviews, refactors, tests, or documentation updates. Provides project-specific safeguards against broad, overcomplicated, or unverified changes.",
+  "sha256": "ff130ce05764c85697cbc04e59b9b2d1309728815c569eb052068ebf8b4bf8ba",
+  "copies": []
+ },
+ {
+  "key": "S177",
+  "id": 53,
+  "path": ".ai/skills/custom-blocks/SKILL.md",
+  "name": "custom-blocks",
+  "group": "开发与维护",
+  "description": "Use when the user has written (or wants to write) a `ModularPipelineBlocks` subclass in a local Python file and needs to package it into a Hub-uploadable directory. Covers the workflow from a single `block.py` file to a published custom-block repo that consumers can loa",
+  "sha256": "14c60e4ef38cd8917740f5222e11748a3551448d034184a7d861c3831c3e7b4e",
+  "copies": []
+ },
+ {
+  "key": "S178",
+  "id": 53,
+  "path": ".ai/skills/diffusers-cli/SKILL.md",
+  "name": "diffusers-cli",
+  "group": "AI 与服务",
+  "description": "Use when the user wants to run a diffusers pipeline from a terminal (one-off generation, batch jobs, smoke-testing a new model), run on HF Sandbox hardware via `--remote`, introspect a pipeline's input schema before calling it, or attach a LoRA at inference time. Prefer",
+  "sha256": "18ebf155b1f3a827fe1ec1525daed64ad0bda9295ad3ea2ba5bf66643da31eda",
+  "copies": []
+ },
+ {
+  "key": "S179",
+  "id": 53,
+  "path": ".ai/skills/model-integration/SKILL.md",
+  "name": "model-integration",
+  "group": "开发与维护",
+  "description": "Use when adding a new model or pipeline to diffusers, setting up file structure for a new model, converting a pipeline to modular format, or converting weights for a new version of an already-supported model.",
+  "sha256": "7c8e3a58131cb1a117a5a74404bb2de2f5d3ca5021ce888d9199aa6de49a32de",
+  "copies": []
+ },
+ {
+  "key": "S180",
+  "id": 53,
+  "path": ".ai/skills/self-review/SKILL.md",
+  "name": "self-review",
+  "group": "开发与维护",
+  "description": "Use before opening a PR, or whenever asked to self-review a diffusers contribution. Applies the same rubric as the `@claude` CI (checks the diff against references/review-rules.md, traces call paths for dead code). Reports findings grouped by severity, flagging what to ",
+  "sha256": "3b6e2670c3dd789a66382d7172b768087e618bc4e78a3ea0bbc24558eb4028e2",
+  "copies": []
+ },
+ {
+  "key": "S181",
+  "id": 56,
+  "path": ".agents/skills/accept-web-renderer-prs/SKILL.md",
+  "name": "accept-web-renderer-prs",
+  "group": "开发与维护",
+  "description": "Label web renderer issues and PRs, then review and merge eligible PRs from alec-watts.",
+  "sha256": "75ea07d5edeaa33c2e76809cb1cbb5eb2b72cf2ec4db391c1925446c96b93833",
+  "copies": []
+ },
+ {
+  "key": "S182",
+  "id": 56,
+  "path": ".agents/skills/add-bug/SKILL.md",
+  "name": "add-bug",
+  "group": "开发与维护",
+  "description": "Add a new Remotion bug entry to packages/bugs/api/[v].ts. Use when the user describes a bug and affected Remotion versions that should be surfaced through the bugs API.",
+  "sha256": "74c28bb3cfba7e0daa43e1d5d9828b25142b7b8a75bdd14747b3e9c3924fa4d5",
+  "copies": []
+ },
+ {
+  "key": "S183",
+  "id": 56,
+  "path": ".agents/skills/add-cli-option/SKILL.md",
+  "name": "add-cli-option",
+  "group": "开发与维护",
+  "description": "Add a new Remotion CLI or config option by creating an AnyRemotionOption, registering CLI parsing, wiring config setters, and updating documentation. Use when adding or converting command-line flags or Remotion options.",
+  "sha256": "df5447ddc2ab9785175f0dc7b4a706c6204d72395abee5ca5409cbfc4d9113bb",
+  "copies": []
+ },
+ {
+  "key": "S184",
+  "id": 56,
+  "path": ".agents/skills/add-effect/SKILL.md",
+  "name": "add-effect",
+  "group": "开发与维护",
+  "description": "Add a new effect to @remotion/effects, including implementation, package exports, docs, demos, preview images, Remotion skill updates, formatting, and builds.",
+  "sha256": "473e5fed0da82ee7ade21e5cb93ba9a81c18efd167104bea4d69aff707972066",
+  "copies": []
+ },
+ {
+  "key": "S185",
+  "id": 56,
+  "path": ".agents/skills/add-expert/SKILL.md",
+  "name": "add-expert",
+  "group": "开发与维护",
+  "description": "Add a new expert to the Remotion experts page",
+  "sha256": "82455024bc84705fd819d414786b880bb2404d282ec126b4fd4c80f016207936",
+  "copies": []
+ },
+ {
+  "key": "S186",
+  "id": 56,
+  "path": ".agents/skills/add-new-package/SKILL.md",
+  "name": "add-new-package",
+  "group": "开发与维护",
+  "description": "Add a new package to the Remotion monorepo, including package scaffolding, monorepo registration, documentation, build scripts, and release checklist updates. Use when creating a new @remotion package.",
+  "sha256": "8fa79adf6f868c352d3377b957f4f2327b71057dc0e69a15d504e922267013ce",
+  "copies": []
+ },
+ {
+  "key": "S187",
+  "id": 56,
+  "path": ".agents/skills/add-sfx/SKILL.md",
+  "name": "add-sfx",
+  "group": "开发与维护",
+  "description": "Add a new sound effect to @remotion/sfx",
+  "sha256": "91a686912d876b9259134e9d0e397939d892848461db0a9d44c17ac826a533e9",
+  "copies": []
+ },
+ {
+  "key": "S188",
+  "id": 56,
+  "path": ".agents/skills/add-webcodecs-bug/SKILL.md",
+  "name": "add-webcodecs-bug",
+  "group": "开发与维护",
+  "description": "Add a browser WebCodecs bug to the Remotion Mediabunny WebCodecs bugs docs page. Use when given a Chromium, WebKit, or Firefox issue URL that should be tracked in packages/docs/docs/mediabunny/webcodecs-bugs.mdx, especially when needing to look up the issue title, filin",
+  "sha256": "6107495f79e6eedbcf28737872ca8b7d2975c17f15b6cebd4d9516d257958460",
+  "copies": []
+ },
+ {
+  "key": "S189",
+  "id": 56,
+  "path": ".agents/skills/canvas-capture-extension/SKILL.md",
+  "name": "canvas-capture-extension",
+  "group": "开发与维护",
+  "description": "Rebuild, install, and reload the private Remotion Canvas Capture unpacked Chrome extension. Use when the extension needs to be restored after a Codex worktree was deleted, rebuilt after source changes, moved to its durable install directory, or reloaded in Chrome or Chr",
+  "sha256": "69240110de0aa48782a2a83094b0a41f9e2cc1f1131a7be630614f2a3db9637e",
+  "copies": []
+ },
+ {
+  "key": "S190",
+  "id": 56,
+  "path": ".agents/skills/checkout/SKILL.md",
+  "name": "checkout",
+  "group": "开发与维护",
+  "description": "Checkout a requested branch or ref in the Remotion repo, rename the current task to the associated PR title when running in Codex, then install dependencies and build. Use when the user asks to checkout a ref and prepare the workspace.",
+  "sha256": "ac1eaf9db041d2bcd0b588353847b714b48787092a8b4238c7c14742eb373792",
+  "copies": []
+ },
+ {
+  "key": "S191",
+  "id": 56,
+  "path": ".agents/skills/convert/SKILL.md",
+  "name": "convert",
+  "group": "开发与维护",
+  "description": "Start the local @remotion/convert app and open it in the Codex browser. Use when the user invokes /convert or $convert, asks to launch convert.remotion.dev locally, or wants to inspect the Convert package UI.",
+  "sha256": "fe9c1f5ec4710663818f1d88cf0bf1abb0e149aa41e41763b9a11365a5d0795d",
+  "copies": []
+ },
+ {
+  "key": "S192",
+  "id": 56,
+  "path": ".agents/skills/deprecate-api/SKILL.md",
+  "name": "deprecate-api",
+  "group": "开发与维护",
+  "description": "Reference for how deprecation of public Remotion APIs is represented in TypeScript source and documentation. Use when adding, reviewing, or discussing a deprecation of a function, component, hook, type, prop, option, or other public API that remains available.",
+  "sha256": "65551650fa02f6a3b450ac8b6fff45a772a751ce61679b818548d271e6296afe",
+  "copies": []
+ },
+ {
+  "key": "S193",
+  "id": 56,
+  "path": ".agents/skills/docs-demo/SKILL.md",
+  "name": "docs-demo",
+  "group": "开发与维护",
+  "description": "Add an interactive demo to the Remotion documentation. Use when creating a new <Demo> component for docs pages.",
+  "sha256": "75f55d662b363117184f50f69fdc8bd91db2af2d18a36eeaf7fae8c0bd4f308c",
+  "copies": []
+ },
+ {
+  "key": "S194",
+  "id": 56,
+  "path": ".agents/skills/docs/SKILL.md",
+  "name": "docs",
+  "group": "开发与维护",
+  "description": "Start the Remotion docs site and open it in the Codex browser. Use when the user invokes /docs or $docs, asks to launch the local documentation site, or wants to preview docs changes in Docusaurus.",
+  "sha256": "d5c599adf9e506b82f072440180b474b4d1137f758ef1ca7d0d2980179108561",
+  "copies": []
+ },
+ {
+  "key": "S195",
+  "id": 56,
+  "path": ".agents/skills/experts/SKILL.md",
+  "name": "experts",
+  "group": "开发与维护",
+  "description": "Maintain Remotion's experts directory and its generated assets. Use when adding, removing, or editing experts; changing experts data or portraits; rendering expert cards; or regenerating the homepage experts animation for Chrome and Safari.",
+  "sha256": "39ef09f3073ea365a6fd329528c027ad65939cbebad9d804b13fb6cb8bf96efd",
+  "copies": []
+ },
+ {
+  "key": "S196",
+  "id": 56,
+  "path": ".agents/skills/find-unplanned-issues/SKILL.md",
+  "name": "find-unplanned-issues",
+  "group": "开发与维护",
+  "description": "Audit and clean the Remotion GitHub masterplan hierarchy. Use when finding open issues that lack a masterplan ancestor, identifying orphaned issues that need a parent, or recursively removing closed issues from the masterplan rooted at issue #9081.",
+  "sha256": "c37ef70ca6dccf1e41c504b7970cb3d634c0f1f684ef068d0c40471b14152db5",
+  "copies": []
+ },
+ {
+  "key": "S197",
+  "id": 56,
+  "path": ".agents/skills/fix-dependabot/SKILL.md",
+  "name": "fix-dependabot",
+  "group": "开发与维护",
+  "description": "Fix a Dependabot PR by updating all monorepo instances of the dependency, running bun install, and pushing",
+  "sha256": "0cb8a21a39faa7ad54a70dae763b123c4a8abd3d48db11c7be5517cfabcf5a15",
+  "copies": []
+ },
+ {
+  "key": "S198",
+  "id": 56,
+  "path": ".agents/skills/fix-root-cause/SKILL.md",
+  "name": "fix-root-cause",
+  "group": "开发与维护",
+  "description": "Apply when debugging. Trace each symptom back to the first place the system went wrong and fix it there. A guard is a fix only when the state it handles is legitimate.",
+  "sha256": "535c513647e3e69fe9268caddd45576f00ab46010893d16751c62a13717ef48b",
+  "copies": []
+ },
+ {
+  "key": "S199",
+  "id": 56,
+  "path": ".agents/skills/flake/SKILL.md",
+  "name": "flake",
+  "group": "开发与维护",
+  "description": "Track Remotion CI flakes in issue",
+  "sha256": "7ca5dacf241688687fb81e55088bc2b60c1fa6f4e82a4d6e529b987b091f75df",
+  "copies": []
+ },
+ {
+  "key": "S200",
+  "id": 56,
+  "path": ".agents/skills/formatting/SKILL.md",
+  "name": "formatting",
+  "group": "开发与维护",
+  "description": "Run Remotion formatting and style checks until they pass. Use when the user asks to fix formatting or run the formatting command.",
+  "sha256": "f86d68ccd84fc994f21c95ede7ed54d88975a603095523da4c3d231d838eb04f",
+  "copies": []
+ },
+ {
+  "key": "S201",
+  "id": 56,
+  "path": ".agents/skills/gh-stack/SKILL.md",
+  "name": "gh-stack",
+  "group": "开发与维护",
+  "description": "Manages stacked PRs and splits multi-part work into reviewable branches with gh-stack. Use for stack creation, viewing, edits, push, submit, sync, rebase, merge, or checkout; when asked to split or isolate work for review; whenever a user mentions a stack, branch layers",
+  "sha256": "51391c2c1164a140304f857825ba338f4fdf1a727550005b4e3e7fb1a3d8d739",
+  "copies": []
+ },
+ {
+  "key": "S202",
+  "id": 56,
+  "path": ".agents/skills/homepage-video-assets/SKILL.md",
+  "name": "homepage-video-assets",
+  "group": "开发与维护",
+  "description": "Use when rendering or replacing Remotion homepage creator strip videos, especially transparent Chrome WebM and Safari MP4 assets hosted on remotion.media.",
+  "sha256": "9b32c4254d090260c2831193ef3c2b5dac09ecce375b13d345b608ea24ce017d",
+  "copies": []
+ },
+ {
+  "key": "S203",
+  "id": 56,
+  "path": ".agents/skills/import-canvas-capture/SKILL.md",
+  "name": "import-canvas-capture",
+  "group": "开发与维护",
+  "description": "Import a recorded Remotion Canvas Capture into a project without Studio interactions using canvas-capture import. Use when adding a capture file as an editable composition with cursor keyframes.",
+  "sha256": "bd48373aab6200e71698d6ef1b5294e2fac45ae4ebc8b1cf1ac5fb6217996402",
+  "copies": []
+ },
+ {
+  "key": "S204",
+  "id": 56,
+  "path": ".agents/skills/interactivity-best-practices/SKILL.md",
+  "name": "interactivity-best-practices",
+  "group": "开发与维护",
+  "description": "Best practices for writing Remotion animations that stay intuitive for agents and editable in Remotion Studio Visual Mode.",
+  "sha256": "11ee7787a4e0a7a8fb91b1a7621b997531baf0a6f6c58e1d63ce88a6f04ba527",
+  "copies": []
+ },
+ {
+  "key": "S205",
+  "id": 56,
+  "path": ".agents/skills/issue-management/SKILL.md",
+  "name": "issue-management",
+  "group": "开发与维护",
+  "description": "Manage GitHub Issues 2.0 relationships with gh CLI: parent issues, sub-issues, blocked-by, and blocking links.",
+  "sha256": "bca9d054bb5ae10fd55940bdb160ca296d764c5e89c2b943931346fa13f09379",
+  "copies": []
+ },
+ {
+  "key": "S206",
+  "id": 56,
+  "path": ".agents/skills/issue/SKILL.md",
+  "name": "issue",
+  "group": "开发与维护",
+  "description": "Create, edit, or comment on Remotion GitHub issues.",
+  "sha256": "fa0ab5270b3d5cc85f0b71fe6612949965648c7e3fc8253a5fe7064a0871984e",
+  "copies": []
+ },
+ {
+  "key": "S207",
+  "id": 56,
+  "path": ".agents/skills/merge/SKILL.md",
+  "name": "merge",
+  "group": "开发与维护",
+  "description": "Wait for a Remotion pull request to become mergeable, handle merge conflicts, distinguish genuine CI failures from flakes, rerun flaky checks through the flake skill, and merge the PR. Use when asked to run /merge, merge a current PR after checks pass, or shepherd a Rem",
+  "sha256": "db4d0301cb4644213d472faf80a0b36ed2d88493c13ee84b2078012f2ab0f17d",
+  "copies": []
+ },
+ {
+  "key": "S208",
+  "id": 56,
+  "path": ".agents/skills/no-comments/SKILL.md",
+  "name": "no-comments",
+  "group": "开发与维护",
+  "description": "Remove code comments that explain or defend Remotion's own code, keeping only comments about external systems we cannot change (browser quirks, codec/FFmpeg behavior, third-party APIs, OS or platform bugs). Use when the user invokes /no-comments or asks to strip unneces",
+  "sha256": "77286bc53f5502f3f54fa4d9f5732325dea8393bda10012c80ebb2df3cd812ac",
+  "copies": []
+ },
+ {
+  "key": "S209",
+  "id": 56,
+  "path": ".agents/skills/no-pointer/SKILL.md",
+  "name": "no-pointer",
+  "group": "开发与维护",
+  "description": "Apply Remotion Studio's pointerless interaction styling to clickable controls. Use when adding or revising Studio buttons or links that should use the default cursor, brighten on hover, and show focus decoration only for keyboard navigation.",
+  "sha256": "5178d3acabd3ec8b6bf89bc4f496239c1817a8041e064be4d2bd72c08372eac0",
+  "copies": []
+ },
+ {
+  "key": "S210",
+  "id": 56,
+  "path": ".agents/skills/nullable-new-params/SKILL.md",
+  "name": "nullable-new-params",
+  "group": "开发与维护",
+  "description": "Internal APIs dont need to be backwards compatible",
+  "sha256": "2641ca7334217e8ed6f91fb51a97a8e6119766c18ac8044b10c69c50f12b5240",
+  "copies": []
+ },
+ {
+  "key": "S211",
+  "id": 56,
+  "path": ".agents/skills/offload-r2/SKILL.md",
+  "name": "offload-r2",
+  "group": "开发与维护",
+  "description": "Upload Remotion repository media assets to the Cloudflare R2 bucket behind remotion.media, switch source code to hosted URLs, verify the public objects, and remove repository-local copies.",
+  "sha256": "983c4f33e429f22bda4d0a5a9160b9802b0a00eaa3eb8420a4403657c6cb3204",
+  "copies": []
+ },
+ {
+  "key": "S212",
+  "id": 56,
+  "path": ".agents/skills/player-example/SKILL.md",
+  "name": "player-example",
+  "group": "开发与维护",
+  "description": "Start the @remotion/player example app and open it in the Codex browser. Use when the user invokes /player-example or $player-example, asks to launch the player testbed, or wants to inspect @remotion/player locally.",
+  "sha256": "ba2cf2d1e57fb8957477484cddb3defc9844a96fa9a6c4b91b62167f97f469c1",
+  "copies": []
+ },
+ {
+  "key": "S213",
+  "id": 56,
+  "path": ".agents/skills/pr-name/SKILL.md",
+  "name": "pr-name",
+  "group": "开发与维护",
+  "description": "Review or correct a Remotion pull request title",
+  "sha256": "37895f71da18d3a032a701f37a4f1c01e1bae3e01989d426e3ac139cd8a31dc2",
+  "copies": []
+ },
+ {
+  "key": "S214",
+  "id": 56,
+  "path": ".agents/skills/pr-ready/SKILL.md",
+  "name": "pr-ready",
+  "group": "开发与维护",
+  "description": "Resolve CI failures, merge conflicts, or local branch changes to get a PR ready",
+  "sha256": "9bbed00dc00f5205b869b513dc3ff094f94fc20bd746287367ed93f4b8c2204c",
+  "copies": []
+ },
+ {
+  "key": "S215",
+  "id": 56,
+  "path": ".agents/skills/pr/SKILL.md",
+  "name": "pr",
+  "group": "开发与维护",
+  "description": "Open a pull request for the current feature",
+  "sha256": "59a84fe1f2f18c8454e103d1f84afac589bc9576b6597dae5c3077d25cc74b53",
+  "copies": []
+ },
+ {
+  "key": "S216",
+  "id": 56,
+  "path": ".agents/skills/product-recording/SKILL.md",
+  "name": "product-recording",
+  "group": "开发与维护",
+  "description": "Prepare Remotion Studio for a user-recorded product demo with Canvas Capture, then import the downloaded take into packages/brand as an editable composition. Use for recording Studio interactions, timeline demos, and product shots.",
+  "sha256": "49e39dc7c161a7439a3533e4703d05a698bb4a9b6244698d0936c9b6ba98454e",
+  "copies": []
+ },
+ {
+  "key": "S217",
+  "id": 56,
+  "path": ".agents/skills/react-scan/SKILL.md",
+  "name": "react-scan",
+  "group": "开发与维护",
+  "description": "Capture and analyze Remotion Studio React render profiles through development-only WebMCP tools. Use when diagnosing unnecessary re-renders, slow commits, frame-reactive component trees, or when comparing render performance before and after a change.",
+  "sha256": "6e0ff726c7366200c06fb948fabfa63e39efa46565b1448ca1d8b515f37bde95",
+  "copies": []
+ },
+ {
+  "key": "S218",
+  "id": 56,
+  "path": ".agents/skills/release/SKILL.md",
+  "name": "release",
+  "group": "开发与维护",
+  "description": "Release a new Remotion version",
+  "sha256": "22d7f0005a9a8573fab73ecb4030e108915c43fa1cdf81549a2382bde8664b45",
+  "copies": []
+ },
+ {
+  "key": "S219",
+  "id": 56,
+  "path": ".agents/skills/remotion-new-markup/SKILL.md",
+  "name": "remotion-new-markup",
+  "group": "开发与维护",
+  "description": "Write or refactor editable Remotion markup with appropriate tracks, shared timing boundaries, and connected compositions.",
+  "sha256": "0d57b37e01175de50930f744cd528473f9f50c3b8bf6b4b158b0cdfc8e79b4fc",
+  "copies": []
+ },
+ {
+  "key": "S220",
+  "id": 56,
+  "path": ".agents/skills/sign-windows/SKILL.md",
+  "name": "sign-windows",
+  "group": "开发与维护",
+  "description": "Check Azure Artifact Signing access before a Remotion release, troubleshoot Windows signing, or sign an approved compositor or Chromium build on the release Mac.",
+  "sha256": "fb336b54ffec8fb4f758b2dd84d0257e63ab48099774d0297a1b674794e19bc3",
+  "copies": []
+ },
+ {
+  "key": "S221",
+  "id": 56,
+  "path": ".agents/skills/skill-locations/SKILL.md",
+  "name": "skill-locations",
+  "group": "开发与维护",
+  "description": "Document Remotion skill placement. Use when adding, moving, or editing Remotion skills to decide whether a skill belongs in .agents/skills as an internal skill or packages/skills as a public skill.",
+  "sha256": "317ee95c9a12d11ca323c4612951a23b347070429b54be7cd50f63f11273600c",
+  "copies": []
+ },
+ {
+  "key": "S222",
+  "id": 56,
+  "path": ".agents/skills/studio-checklist/SKILL.md",
+  "name": "studio-checklist",
+  "group": "开发与维护",
+  "description": "Develop or review Remotion Studio features and UI. Apply Studio principles for optimistic updates, agent access through code or WebMCP, iframe-safe hover behavior, design consistency, mode availability, and performance verification.",
+  "sha256": "d4830641afb80ce056b7a960b7f4b7d04e534bdf4817c74aa9a7760fece68bee",
+  "copies": []
+ },
+ {
+  "key": "S223",
+  "id": 56,
+  "path": ".agents/skills/studio-config-option-lifecycle/SKILL.md",
+  "name": "studio-config-option-lifecycle",
+  "group": "开发与维护",
+  "description": "Classify and wire Remotion Studio config options as either startup-fixed or reloadable while preventing mixed lifecycle behavior across consumers. Use when adding, changing, or reviewing a Config setter or CLI option consumed by Studio, its preview server, compiler, HTM",
+  "sha256": "aabb23708723f22905ddbcefd5a92ca6d946e6bafda46e41ac649c8ec5353675",
+  "copies": []
+ },
+ {
+  "key": "S224",
+  "id": 56,
+  "path": ".agents/skills/studio-css-reset/SKILL.md",
+  "name": "studio-css-reset",
+  "group": "开发与维护",
+  "description": "Style Remotion Studio UI inside `.css-reset` containers without relying on inherited reset properties.",
+  "sha256": "bb98447ed2386ff8ff40e77fb84848245dc68630824a7f3d202cd66efe0744f6",
+  "copies": []
+ },
+ {
+  "key": "S225",
+  "id": 56,
+  "path": ".agents/skills/studio-diagnostics/SKILL.md",
+  "name": "studio-diagnostics",
+  "group": "开发与维护",
+  "description": "Diagnose Remotion Studio playback stalls using buffering traces, resource counters, and WebMCP. Use when asked which layer caused buffering, to reveal a buffering handle, or to investigate audio iterator or Mediabunny sink activity.",
+  "sha256": "d19c53fb39fae41a64f566dbfe086ee89ce66cac48926d11a1e1b1ed0526c78b",
+  "copies": []
+ },
+ {
+  "key": "S226",
+  "id": 56,
+  "path": ".agents/skills/studio-loop/SKILL.md",
+  "name": "studio-loop",
+  "group": "开发与维护",
+  "description": "Continuously improve Remotion Studio by making a video, reproducing real UX and performance issues, fixing them, and verifying the result. Use for ongoing Studio dogfooding and maintenance, including checkpoints that hand one PR over for review while work continues in a",
+  "sha256": "b81727af7fde5db75f9e66f0dbb230efb89db49a583a3c3131e7a1a56cee25cd",
+  "copies": []
+ },
+ {
+  "key": "S227",
+  "id": 56,
+  "path": ".agents/skills/studio-mode/SKILL.md",
+  "name": "studio-mode",
+  "group": "开发与维护",
+  "description": "Understand the capabilities and restrictions of each Remotion Studio mode. Use when implementing or reviewing Studio actions, permissions, availability, or UI across interactive, detached, deployed, and browser-based Studios.",
+  "sha256": "5e1ee1ceef212ec1862be40e4e684ecae82e2d6a1fa662e70a12d48d6b4c6d64",
+  "copies": []
+ },
+ {
+  "key": "S228",
+  "id": 56,
+  "path": ".agents/skills/studio-perf/SKILL.md",
+  "name": "studio-perf",
+  "group": "开发与维护",
+  "description": "Optimize Remotion Studio render performance by minimizing frame-reactive component surfaces, preferring imperative timeline state reads, and memoizing stable render boundaries. Use when code reads the current frame with `useTimelinePosition()` or components unnecessaril",
+  "sha256": "fc12db295a923bd27dee1ef6aeeabdb0c1de6d3812ab3fa2e7ebc524a38ad772",
+  "copies": []
+ },
+ {
+  "key": "S229",
+  "id": 56,
+  "path": ".agents/skills/studio/SKILL.md",
+  "name": "studio",
+  "group": "开发与维护",
+  "description": "Start Remotion Studio from packages/example and open it in the Codex browser. Use when the user invokes /studio or $studio, asks to launch the example Studio, or wants the Remotion Studio dev UI available locally.",
+  "sha256": "4527323d5a14519b3aed5425cc6d13d359ef1556eb5aed163da0fe072322ff05",
+  "copies": []
+ },
+ {
+  "key": "S230",
+  "id": 56,
+  "path": ".agents/skills/timeline-layout-reveal/SKILL.md",
+  "name": "timeline-layout-reveal",
+  "group": "开发与维护",
+  "description": "Capture matching 2x Remotion Studio timeline screenshots and make a before/after crop reveal in packages/brand. Use for timeline layout comparison videos, including recapturing a historical layout.",
+  "sha256": "eb28d66ecb1b843db002cb435dae1fbd6e6105bbb8499039c87ab3c6e433c5d4",
+  "copies": []
+ },
+ {
+  "key": "S231",
+  "id": 56,
+  "path": ".agents/skills/triaging-external-prs/SKILL.md",
+  "name": "triaging-external-prs",
+  "group": "开发与维护",
+  "description": "Triage pull requests from contributors without write access to remotion-dev/remotion. Decides whether to review, merge, convert to an issue, or close. Use when asked whether an outside PR is worth merging, is speculative, or comes from high-volume automated contribution",
+  "sha256": "c635ef38a49bb82c192618ec24043cb31b9f61e21f725e3c04d81674772c2859",
+  "copies": []
+ },
+ {
+  "key": "S232",
+  "id": 56,
+  "path": ".agents/skills/update-chrome-binaries-test-region/SKILL.md",
+  "name": "update-chrome-binaries-test-region",
+  "group": "开发与维护",
+  "description": "Publish Remotion Lambda Chrome binaries to the eu-central-1 test region and update hosted layer and Chrome version references. Use when updating Chrome binaries before full regional rollout.",
+  "sha256": "659b086c03cfb5d8710d9bb98b8df213ed737ad0c64005bc261831e344f0e7ff",
+  "copies": []
+ },
+ {
+  "key": "S233",
+  "id": 56,
+  "path": ".agents/skills/update-codex-plugin/SKILL.md",
+  "name": "update-codex-plugin",
+  "group": "开发与维护",
+  "description": "Update Remotion's Codex and ChatGPT directory plugin. Package the tagged Codex release with its listing metadata, artwork and skills, then upload and publish through OpenAI Platform.",
+  "sha256": "0aaafd312893993b9b7cb30fef9b083e8decdab5b5f9427e5baca8c4ad8789c3",
+  "copies": []
+ },
+ {
+  "key": "S234",
+  "id": 56,
+  "path": ".agents/skills/update-ffmpeg/SKILL.md",
+  "name": "update-ffmpeg",
+  "group": "开发与维护",
+  "description": "Update the monorepo FFmpeg archives, regenerate bindings, rebuild compositor binaries, and validate a single Remotion pull request. Use after the seven-platform FFmpeg build completes.",
+  "sha256": "625f2036dfab395eee249ca380dc752339df601ca3729004e071ad34dd44fcc2",
+  "copies": []
+ },
+ {
+  "key": "S235",
+  "id": 56,
+  "path": ".agents/skills/update-from-upstream-main/SKILL.md",
+  "name": "update-from-upstream-main",
+  "group": "开发与维护",
+  "description": "Update the current Remotion branch with the latest canonical main branch. Use when asked to update or sync from upstream main, merge the latest main into a feature branch, fast-forward local main, or bring a pull request branch up to date without rewriting published his",
+  "sha256": "3a7c388c61e32f33f17adf7bb264c19449cd949d0e931ed3e91eb5f010eca335",
+  "copies": []
+ },
+ {
+  "key": "S236",
+  "id": 56,
+  "path": ".agents/skills/update-legal-pdfs/SKILL.md",
+  "name": "update-legal-pdfs",
+  "group": "开发与维护",
+  "description": "Regenerate the downloadable PDF copies of Remotion's Terms, Privacy Policy, DPA Statement, and DPIA Statement after editing their docs pages.",
+  "sha256": "f096f0b7e7319d91edfb6fe3022860033b2e8ef54fd148f130e4b962196e2ad9",
+  "copies": []
+ },
+ {
+  "key": "S237",
+  "id": 56,
+  "path": ".agents/skills/update-stars/SKILL.md",
+  "name": "update-stars",
+  "group": "开发与维护",
+  "description": "Update Remotion homepage GitHub star counts. Use when asked to refresh the displayed GitHub star count and push the change to main.",
+  "sha256": "7003fd8279b2b648997f09f49799323173e36da2d2c231c514436f70d7b13e8b",
+  "copies": []
+ },
+ {
+  "key": "S238",
+  "id": 56,
+  "path": ".agents/skills/update-version/SKILL.md",
+  "name": "update-version",
+  "group": "开发与维护",
+  "description": "Update `AvailableFrom` in a PR to the next Remotion patch version (`main` + `0.0.1`).",
+  "sha256": "253a4f9c950d741d98962f82b990b5c7306ba42216a7d854f8bc1805a2975571",
+  "copies": []
+ },
+ {
+  "key": "S239",
+  "id": 56,
+  "path": ".agents/skills/upgrade-caniuse/SKILL.md",
+  "name": "upgrade-caniuse",
+  "group": "开发与维护",
+  "description": "Upgrade the caniuse-lite override in the Remotion repo. Use when asked to update caniuse-lite to the latest npm version.",
+  "sha256": "c81f95f674cac6136556777e0ea1004e9f59e235316d64970b67bcd5dd745aaa",
+  "copies": []
+ },
+ {
+  "key": "S240",
+  "id": 56,
+  "path": ".agents/skills/upgrade-mediabunny/SKILL.md",
+  "name": "upgrade-mediabunny",
+  "group": "开发与维护",
+  "description": "Upgrade Mediabunny and related @mediabunny packages across the Remotion repo. Use when asked to update Mediabunny to the latest version.",
+  "sha256": "c3fe94c06f60d695c2eee47751541f7a2d74a79624553dfd5cdc0abc706544c9",
+  "copies": []
+ },
+ {
+  "key": "S241",
+  "id": 56,
+  "path": ".agents/skills/upload-element-previews/SKILL.md",
+  "name": "upload-element-previews",
+  "group": "开发与维护",
+  "description": "Upload a Remotion Element's preview assets to remotion.media and replace local preview URLs. Use when given an Element slug, or when exactly one Element's preview assets are present in the current worktree.",
+  "sha256": "bf84ddb31585383622d4bca6e94e56ef0a33dcd281a459cf58ffa6c62cec6826",
+  "copies": []
+ },
+ {
+  "key": "S242",
+  "id": 56,
+  "path": ".agents/skills/upload-r2/SKILL.md",
+  "name": "upload-r2",
+  "group": "开发与维护",
+  "description": "Upload large Remotion repository assets to the Cloudflare R2 bucket behind remotion.media and replace local public/ assets with hosted URLs. Use when a file is too large for Git or when a PR should avoid committing media binaries by hosting them on remotion.media.",
+  "sha256": "6d427c4699461d642bd1b5a1bb694cb9ff5566c1fd67d19b9e727173aacc2b5e",
+  "copies": []
+ },
+ {
+  "key": "S243",
+  "id": 56,
+  "path": ".agents/skills/v5-breaking-changes/SKILL.md",
+  "name": "v5-breaking-changes",
+  "group": "开发与维护",
+  "description": "Implement or review a Remotion 5 breaking change while the v4 and v5 release lines still share code. Use when v4 behavior and public types must remain compatible on main, but flipping the central v5 flag should activate a new runtime behavior, default, or TypeScript API",
+  "sha256": "f3dc37a83fbccada9cf2012a5b830fe8d92248bd37c01ae85d6d91557cc8a329",
+  "copies": []
+ },
+ {
+  "key": "S244",
+  "id": 56,
+  "path": ".agents/skills/vercel/SKILL.md",
+  "name": "vercel",
+  "group": "开发与维护",
+  "description": "Set up a Codex monitor for Vercel deployments and preview URLs. Use when the user invokes /vercel or $vercel, asks Codex to watch or monitor a Vercel deployment, waits for a Vercel preview or PR preview to become ready, or wants to be notified with both the deployment U",
+  "sha256": "3e96113afeb82df56d75dbe62ad1e297eaa2d67bdcc3943e9b1d85148be54a26",
+  "copies": []
+ },
+ {
+  "key": "S245",
+  "id": 56,
+  "path": ".agents/skills/version/SKILL.md",
+  "name": "version",
+  "group": "开发与维护",
+  "description": "The version of Remotion we are working on.",
+  "sha256": "7e5f87e753ec19df64a3285ae67f068a38aa8107f4fe75b71809f8352cd97167",
+  "copies": []
+ },
+ {
+  "key": "S246",
+  "id": 56,
+  "path": ".agents/skills/video-report/SKILL.md",
+  "name": "video-report",
+  "group": "开发与维护",
+  "description": "Generate a report about a video",
+  "sha256": "072d54efab4bdd0cb81a31c1b5802f129a71425391a99badaf9f292b4a8fe7c6",
+  "copies": []
+ },
+ {
+  "key": "S247",
+  "id": 56,
+  "path": ".agents/skills/visual-mode/SKILL.md",
+  "name": "visual-mode",
+  "group": "开发与维护",
+  "description": "Guidance for working on Remotion Studio Visual Mode, sequence identity, node paths, symbolicated stacks, override IDs, and hot reload behavior. Use when implementing or debugging visual editing of Sequences.",
+  "sha256": "e9261db1c179573b56f05997338eee863b40df060cdb93ed8cd8d5592c307a33",
+  "copies": []
+ },
+ {
+  "key": "S248",
+  "id": 56,
+  "path": ".agents/skills/web-renderer-test/SKILL.md",
+  "name": "web-renderer-test",
+  "group": "开发与维护",
+  "description": "Add explicitly requested web renderer tests or update existing ones for implementation changes.",
+  "sha256": "abd292004b37b7d5993d973760a9edfb15e015075c1eef567f76b126417523ee",
+  "copies": []
+ },
+ {
+  "key": "S249",
+  "id": 56,
+  "path": ".agents/skills/writing-docs/SKILL.md",
+  "name": "writing-docs",
+  "group": "开发与维护",
+  "description": "Guides for writing and editing Remotion documentation. Use when adding docs pages, editing MDX files in packages/docs, or writing documentation content.",
+  "sha256": "8d38a4c765242a6f11eb2d41f0ab6087114be7a5c49eeef9d15a21733dd0102c",
+  "copies": []
+ },
+ {
+  "key": "S250",
+  "id": 56,
+  "path": ".agents/skills/writing-tests/SKILL.md",
+  "name": "writing-tests",
+  "group": "开发与维护",
+  "description": "Guidance for explicitly requested new tests and for updating or reviewing existing tests in the Remotion repository.",
+  "sha256": "ca583c4b52bbab2322202ba4ecc0a376a44ed5c70fe5d8a885245202cdb93b6d",
+  "copies": []
+ },
+ {
+  "key": "S251",
+  "id": 56,
+  "path": "packages/skills/skills/remotion-best-practices/SKILL.md",
+  "name": "remotion-best-practices",
+  "group": "整片与模板",
+  "description": "Router for all Remotion skills",
+  "sha256": "80bff4fc94bbb2973c874c7c149a16c6d1d658f770e96ae47dc4ca3cd77cd8ce",
+  "copies": []
+ },
+ {
+  "key": "S252",
+  "id": 56,
+  "path": "packages/skills/skills/remotion-captions/SKILL.md",
+  "name": "remotion-captions",
+  "group": "配音与字幕",
+  "description": "Add and style captions",
+  "sha256": "21e013e3cf3cdd28c64aa3d9b131e0b44ab8172803bd4644d3aaa9e5b11cb424",
+  "copies": []
+ },
+ {
+  "key": "S253",
+  "id": 56,
+  "path": "packages/skills/skills/remotion-create/SKILL.md",
+  "name": "remotion-create",
+  "group": "整片与模板",
+  "description": "Create a new Remotion video",
+  "sha256": "cc38f1517d9d74a0f5c601d150614d8acaf795453cbd6abfc878b2ba1018a928",
+  "copies": []
+ },
+ {
+  "key": "S254",
+  "id": 56,
+  "path": "packages/skills/skills/remotion-docs/SKILL.md",
+  "name": "remotion-docs",
+  "group": "整片与模板",
+  "description": "Search Remotion documentation",
+  "sha256": "e9bcd759d9981c08ef6d0b184dd73a1d61c9c93e873c1018d92b956c2d63ed11",
+  "copies": []
+ },
+ {
+  "key": "S255",
+  "id": 56,
+  "path": "packages/skills/skills/remotion-elements/SKILL.md",
+  "name": "remotion-elements",
+  "group": "整片与模板",
+  "description": "Find and import elements other people have shared",
+  "sha256": "f090f5dd4de4caa4f91f621fefc2eabb1e79940b4a0ccc77c9df2dd353f4f066",
+  "copies": []
+ },
+ {
+  "key": "S256",
+  "id": 56,
+  "path": "packages/skills/skills/remotion-interactivity/SKILL.md",
+  "name": "remotion-interactivity",
+  "group": "整片与模板",
+  "description": "Structure markup so it becomes editable in Remotion Studio",
+  "sha256": "ff3af8beaf0a1a0ea317e0a0c99dbed4e9d07a108cdd725e1a201fb11a305858",
+  "copies": []
+ },
+ {
+  "key": "S257",
+  "id": 56,
+  "path": "packages/skills/skills/remotion-license/SKILL.md",
+  "name": "remotion-license",
+  "group": "开发与维护",
+  "description": "Learn about Remotion's License and buy a Company License",
+  "sha256": "fb22bcf57162106c259fd0311e5746719c2eb93326cb6a7a5c8aad1e488aaf01",
+  "copies": []
+ },
+ {
+  "key": "S258",
+  "id": 56,
+  "path": "packages/skills/skills/remotion-maps/SKILL.md",
+  "name": "remotion-maps",
+  "group": "整片与模板",
+  "description": "Create map videos",
+  "sha256": "ebca11536d9f95e3c3fe46c5bbd4a9a481c2cb94351fe278ce3a0315f0f0450c",
+  "copies": []
+ },
+ {
+  "key": "S259",
+  "id": 56,
+  "path": "packages/skills/skills/remotion-markup/SKILL.md",
+  "name": "remotion-markup",
+  "group": "整片与模板",
+  "description": "Best practices for writing Remotion markup",
+  "sha256": "54f5eda3fdb78bc9a1a16e7750d1fecec80afe77b788a8dd657dfc8a8ebc7abd",
+  "copies": []
+ },
+ {
+  "key": "S260",
+  "id": 56,
+  "path": "packages/skills/skills/remotion-multimedia/SKILL.md",
+  "name": "remotion-multimedia",
+  "group": "剪辑与交付",
+  "description": "Interacting with Mediabunny",
+  "sha256": "8223882fc5fdc7df784e5189c1f2e9844c9cce8265563d22391fb058a7081700",
+  "copies": []
+ },
+ {
+  "key": "S261",
+  "id": 56,
+  "path": "packages/skills/skills/remotion-render/SKILL.md",
+  "name": "remotion-render",
+  "group": "剪辑与交付",
+  "description": "Export as video, audio or still",
+  "sha256": "6330256a0959efe61b6de70afd174d59f8a05f16c5e44e23dfef624b692d1a65",
+  "copies": []
+ },
+ {
+  "key": "S262",
+  "id": 56,
+  "path": "packages/skills/skills/remotion-saas/SKILL.md",
+  "name": "remotion-saas",
+  "group": "开发与维护",
+  "description": "Build an app with Remotion",
+  "sha256": "5da8c0082016b8390a13b057e526e4d899470f6a0ed3068c1cc4c2c09d39197d",
+  "copies": []
+ },
+ {
+  "key": "S263",
+  "id": 56,
+  "path": "packages/skills/skills/remotion-studio/SKILL.md",
+  "name": "remotion-studio",
+  "group": "整片与模板",
+  "description": "Preview and edit your video",
+  "sha256": "c74eddd5e1952d564bcb17a189b63acf2bc818f0f538139fa65287c960d18b11",
+  "copies": []
+ },
+ {
+  "key": "S264",
+  "id": 56,
+  "path": "packages/skills/skills/remotion-upgrade/SKILL.md",
+  "name": "remotion-upgrade",
+  "group": "开发与维护",
+  "description": "Upgrade Remotion and skills",
+  "sha256": "241a3cf8dbfd82d7217eb2cdb568c826e76f6fee377b63194509653c81401e21",
+  "copies": []
+ },
+ {
+  "key": "S265",
+  "id": 58,
+  "path": "_agents/skills/skia-add-test/SKILL.md",
+  "name": "skia-add-test",
+  "group": "开发与维护",
+  "description": "Add a new test to the Skia repository. Use this skill when you need to create a new unit or integration test in the tests/ directory and ensure it's part of the build system.",
+  "sha256": "2a70608cefc98a45e2e5d577b858d8b84a9ccd2fd851c8f90a54364ada8aa821",
+  "copies": []
+ },
+ {
+  "key": "S266",
+  "id": 58,
+  "path": "_agents/skills/skia-gn-workflow/SKILL.md",
+  "name": "skia-gn-workflow",
+  "group": "开发与维护",
+  "description": "MANDATORY: Use this skill for ANY and ALL tasks involving building Skia with GN, Ninja, or compiling any Skia tool. It is the authoritative source for Skia's build workflows and MUST be used whenever compilation is required.",
+  "sha256": "064220b56014dd4c735744aed3e44d152d9697c0c88c2a031a66060bb988bfe1",
+  "copies": []
+ },
+ {
+  "key": "S267",
+  "id": 58,
+  "path": "_agents/skills/skia-style-check/SKILL.md",
+  "name": "skia-style-check",
+  "group": "开发与维护",
+  "description": "Checks that changed code on the current git branch matches Skia's style and formatting requirements defined in site/docs/dev/contrib/style.md. Use this skill when verifying, auditing, or reviewing code changes on the active branch for style compliance before committing ",
+  "sha256": "509207aaf87154fd9034e62b86e9c7068c43fa902e9e2bd78ec8fd7ac4661b54",
+  "copies": []
+ }
+]

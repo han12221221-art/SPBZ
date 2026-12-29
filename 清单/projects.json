@@ -1,0 +1,1387 @@
+[
+ {
+  "id": 1,
+  "repo": "doorlessai/explainer-video",
+  "name": "Explainer Video",
+  "group": "02_整片与视频模板",
+  "use": "机械剖切、分层拆解和三维工程解说",
+  "pages": {
+   "A": 38
+  },
+  "a": 1,
+  "folder": "02_整片与视频模板/01_explainer-video",
+  "commit": "be559f988bb6f46134d199ba865d2df65f42a708",
+  "bytes": 206142412,
+  "count": 1285,
+  "license_files": [
+   "LICENSE"
+  ],
+  "sha256": "c6c0961dda381e89ec2fa72dd09737449c757c21ee32929d6581b572d690fae8",
+  "paths": 1,
+  "pack": "63005bf1c13d9425e8b4d3925371b695e6af7d8839bcdbe7a3c64da7f3fc061e"
+ },
+ {
+  "id": 2,
+  "repo": "heygen-com/hyperframes",
+  "name": "HyperFrames",
+  "group": "02_整片与视频模板",
+  "use": "按时间轴合成网页动画、配音和字幕",
+  "pages": {
+   "A": 38,
+   "B": 28
+  },
+  "a": 2,
+  "b": 25,
+  "test": "让“请协调风管收尾”随口播写进联系函，末尾保留回复请求。",
+  "check": "跳到同一个词，光标和高亮每次都在相同位置。",
+  "warn": "先验证字体、时间轴与导出。核心包和整套编辑器的用途不同。",
+  "license_hint": "Apache-2.0",
+  "folder": "02_整片与视频模板/02_hyperframes",
+  "commit": "805304e79d619f880949bf9d41e0eb5991dd93bf",
+  "bytes": 137267776,
+  "count": 12296,
+  "license_files": [
+   "LICENSE"
+  ],
+  "sha256": "2f49aade244847a3376240b8e3fe095a9de94defc6efc48b1bbe0ebaa4dd20c5",
+  "paths": 31,
+  "pack": "ad05a54a38589c7de757d860e53569bb4c0dea421178282fc4b1a94d959f4f55"
+ },
+ {
+  "id": 3,
+  "repo": "zhenbai123/GPT-code-video-skills",
+  "name": "GPT 代码视频技能包",
+  "group": "01_拆片与分镜",
+  "use": "从参考视频提取可复用的制作步骤",
+  "pages": {
+   "A": 38
+  },
+  "a": 3,
+  "folder": "01_拆片与分镜/03_GPT-code-video-skills",
+  "commit": "331dd75893ce270b69644ecb4a168f0c9a65aaa9",
+  "bytes": 105600,
+  "count": 22,
+  "license_files": [
+   "LICENSE"
+  ],
+  "sha256": "5eeb51d1b6548bbe3bcb245ad6e974d65fac841e49c1f787d29f838f00e35e5f",
+  "paths": 1,
+  "pack": "e9ab6cb52f6f2b8d99cb21c5166e693969d1c543708208604750cc8198570f8c"
+ },
+ {
+  "id": 4,
+  "repo": "feicaiclub/video-spec-builder",
+  "name": "Video Spec Builder",
+  "group": "01_拆片与分镜",
+  "use": "把口播稿拆成逐镜头的分镜与制作清单",
+  "pages": {
+   "A": 38
+  },
+  "a": 4,
+  "folder": "01_拆片与分镜/04_video-spec-builder",
+  "commit": "9e73275b35e827b8f7af4bca900790909d86e63e",
+  "bytes": 196042,
+  "count": 33,
+  "license_files": [
+   "LICENSE"
+  ],
+  "sha256": "45b63966c67169fe2ec1c6d55a1477115258ede4a7d4c092dd45051afc10189a",
+  "paths": 1,
+  "pack": "148ffacd806d847592f02532f227e6ca7326e3e20271b2193df808701477f9b5"
+ },
+ {
+  "id": 5,
+  "repo": "iart-ai/motion-skills",
+  "name": "Motion Skills",
+  "group": "04_动效与图文包装",
+  "use": "制作数字增长、进度、对照和信息图卡",
+  "pages": {
+   "A": 39
+  },
+  "a": 5,
+  "folder": "04_动效与图文包装/05_motion-skills",
+  "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+  "bytes": 1920248,
+  "count": 124,
+  "license_files": [
+   "LICENSE"
+  ],
+  "sha256": "2dffcc7548cf1c4f703a2a5e915e4386aed0cd951b3dca8ba7286b620d7b3b40",
+  "paths": 10,
+  "pack": "2b3827a2e434ce58f555ec9850dc235b09c8037990c6fa49a93a88a4cdaa44e0"
+ },
+ {
+  "id": 6,
+  "repo": "petergyang/video-explainer",
+  "name": "Video Explainer",
+  "group": "02_整片与视频模板",
+  "use": "组织短讲解片的叙事和视觉风格",
+  "pages": {
+   "A": 39
+  },
+  "a": 6,
+  "folder": "02_整片与视频模板/06_video-explainer",
+  "commit": "0bf5a6907661d49cd093d2124a5da7a023ea9dec",
+  "bytes": 1019067,
+  "count": 37,
+  "license_files": [
+   "LICENSE"
+  ],
+  "sha256": "689156597eb4596a06073758e3a332a5e271837a6870c28a2ba1402dfab210c3",
+  "paths": 1,
+  "pack": "2b4c838e71a22268112560cbf9a932956d1f21d3e8a5c00412a4b030f355af43"
+ },
+ {
+  "id": 7,
+  "repo": "nexu-io/html-video",
+  "name": "HTML Video",
+  "group": "02_整片与视频模板",
+  "use": "用网页模板制作场景与成片",
+  "pages": {
+   "A": 39
+  },
+  "a": 7,
+  "folder": "02_整片与视频模板/07_html-video",
+  "commit": "016f888f19478e8a6df374b52f06e566da2e89a3",
+  "bytes": 7464285,
+  "count": 280,
+  "license_files": [
+   "LICENSE"
+  ],
+  "sha256": "452a7fed25e012190bae9041c230ad4480af11fffe655e7e5d0c0f117b12c288",
+  "paths": 14,
+  "pack": "4be0db8de61bef3d2f5e5edb939f1fb19603a29f0de1e2be838eeb9949b8dc58"
+ },
+ {
+  "id": 8,
+  "repo": "JuneYaooo/rea-video",
+  "name": "rea-video",
+  "group": "01_拆片与分镜",
+  "use": "分析镜头节奏、布局变化和转场",
+  "pages": {
+   "A": 39
+  },
+  "a": 8,
+  "folder": "01_拆片与分镜/08_rea-video",
+  "commit": "fc2879f92e7392311aa312bbba2fe5c1a7c30362",
+  "bytes": 75322807,
+  "count": 960,
+  "license_files": [
+   "LICENSE",
+   "NOTICE"
+  ],
+  "sha256": "a4c906888539a4ae221ddac0a4d11390065993ab1ecdbe4b20d81006a9e80aec",
+  "paths": 1,
+  "pack": "b7976e4b8781418e1344e8d8f7240cb11e8329d905370112dcc51d291f0644cb"
+ },
+ {
+  "id": 9,
+  "repo": "Vincentwei1021/video-shotcraft",
+  "name": "Video Shotcraft",
+  "group": "01_拆片与分镜",
+  "use": "挑选景别、镜头角度和运镜",
+  "pages": {
+   "A": 40
+  },
+  "a": 9,
+  "folder": "01_拆片与分镜/09_video-shotcraft",
+  "commit": "ab34074c46f78e9bce3ea8455203d5c684f136eb",
+  "bytes": 47321693,
+  "count": 1233,
+  "license_files": [
+   "LICENSE"
+  ],
+  "sha256": "35ed5d91343a865503cb87d16269bbfdf1f10b53eac3d7101d8b6cbdb38a005c",
+  "paths": 1,
+  "pack": "2316376f914addf5d0eb8b062b60dead06a136611964c4d4d2ea1e5cd63dc3ea"
+ },
+ {
+  "id": 10,
+  "repo": "OpenMontageInc/OpenMontage",
+  "name": "OpenMontage",
+  "group": "02_整片与视频模板",
+  "use": "串联本地素材、配音、字幕和剪辑工作",
+  "pages": {
+   "A": 40
+  },
+  "a": 10,
+  "folder": "02_整片与视频模板/10_OpenMontage",
+  "commit": "cdf36a075870201b164c1d865c00dbf7243c9ac0",
+  "bytes": 77829637,
+  "count": 2314,
+  "license_files": [
+   "LICENSE"
+  ],
+  "sha256": "8f87d4e8b41ee5fcc6b1c9cacbd70e531dc4c49c8d2d88dffdf15ec6221ac4f1",
+  "paths": 141,
+  "pack": "c61e1776048f454e1b04b689fb290eae1cc59e241f758ba30688ec056fd6cf5d"
+ },
+ {
+  "id": 11,
+  "repo": "bangtutorial/bang-motion",
+  "name": "Bang Motion",
+  "group": "04_动效与图文包装",
+  "use": "制作动效标题、片头和字效",
+  "pages": {
+   "A": 40
+  },
+  "a": 11,
+  "folder": "04_动效与图文包装/11_bang-motion",
+  "commit": "2383b228dca8497b6d046f7c215ceeb969b79c8a",
+  "bytes": 6183380,
+  "count": 94,
+  "license_files": [
+   "LICENSE"
+  ],
+  "sha256": "1644262675f12bb6c3d7a0bcccc5022b506fea45e6ec1cdca835b32fedbc4724",
+  "paths": 1,
+  "pack": "65143e2857eacb26c4f35887e6e6c5531dcb146f9679af31dfc5666aebaa736f"
+ },
+ {
+  "id": 12,
+  "repo": "Remocn/remocn",
+  "name": "Remocn",
+  "group": "04_动效与图文包装",
+  "use": "选择可复用的 Remotion 画面组件",
+  "pages": {
+   "A": 40
+  },
+  "a": 12,
+  "folder": "04_动效与图文包装/12_remocn",
+  "commit": "f207d45b46d410ee626d5faf808827fd8de6eb11",
+  "bytes": 53014270,
+  "count": 7446,
+  "license_files": [
+   "LICENSE"
+  ],
+  "sha256": "b13a83dac48de8f4041787e365f914645892a257cff5549d26d3caf06a334c37",
+  "paths": 5,
+  "pack": "d254f84cbc5979c78a516cba11ca36a7f1a1ed68aa5cebde562bf79e92a75e32"
+ },
+ {
+  "id": 13,
+  "repo": "mrdoob/three.js",
+  "name": "Three.js",
+  "group": "03_三维建模与剖切",
+  "use": "给工程模型添加材质、光照和镜头",
+  "pages": {
+   "A": 41,
+   "B": 7
+  },
+  "a": 13,
+  "b": 4,
+  "test": "建立四根蓝管和两根橙管，用同一台相机绕管沟转动。",
+  "check": "转到俯视时，橙管仍在原来一侧，六个管口都能追踪。",
+  "warn": "要控制相机、坐标和资源加载。输出成片还需录制或渲染。",
+  "license_hint": "MIT",
+  "folder": "03_三维建模与剖切/13_three.js",
+  "commit": "efa1b0109c183020f97725f009eea7847d13544a",
+  "bytes": 378841231,
+  "count": 6077,
+  "license_files": [
+   "LICENSE"
+  ],
+  "sha256": "c3b9036f17299574a835478e37744441292d1d04a9d99a5856b21be95be8aabd",
+  "paths": 0
+ },
+ {
+  "id": 14,
+  "repo": "motion-canvas/motion-canvas",
+  "name": "Motion Canvas",
+  "group": "04_动效与图文包装",
+  "use": "控制分步出现、移动和强调",
+  "pages": {
+   "A": 41,
+   "B": 12
+  },
+  "a": 14,
+  "b": 9,
+  "test": "从管口 A 拉出量尺，读到“十二米”时到达 B 点。",
+  "check": "拖动进度条再回到同一秒，读数和尺线端点不变。",
+  "warn": "要写时间轴代码。已有镜头改时长后，需要同步改动画。",
+  "license_hint": "MIT",
+  "folder": "04_动效与图文包装/14_motion-canvas",
+  "commit": "7b91435c301d530351dcf5ebb91dd139c002e405",
+  "bytes": 1694424,
+  "count": 1059,
+  "license_files": [
+   "LICENSE"
+  ],
+  "sha256": "7678d635b78efe10083178ce51b1a619228985cb329397cefe26274fc96651e8",
+  "paths": 0
+ },
+ {
+  "id": 15,
+  "repo": "ManimCommunity/manim",
+  "name": "Manim Community",
+  "group": "04_动效与图文包装",
+  "use": "几何、公式及标尺动画",
+  "pages": {
+   "A": 41,
+   "B": 13
+  },
+  "a": 15,
+  "b": 10,
+  "test": "把六根等长管改写成 6 × 12，再分成 4 × 12 和 2 × 12。",
+  "check": "蓝色的 48 米与橙色的 24 米加起来，仍对应总量 72 米。",
+  "warn": "先测试中文字体。复杂数学排版可能需要另装公式工具。",
+  "license_hint": "MIT",
+  "folder": "04_动效与图文包装/15_manim",
+  "commit": "90884b4ebbd830b3906d89531f63875064998a79",
+  "bytes": 7578852,
+  "count": 1445,
+  "license_files": [
+   "LICENSE",
+   "LICENSE.community"
+  ],
+  "sha256": "6136699042e32888ad13889e1af6818a3783a698fa513cb67f2cbd7cdbffd139",
+  "paths": 0
+ },
+ {
+  "id": 16,
+  "repo": "Agents365-ai/video-podcast-maker",
+  "name": "Video Podcast Maker",
+  "group": "07_配音字幕与口型",
+  "use": "编排中文配音和字幕",
+  "pages": {
+   "A": 41
+  },
+  "a": 16,
+  "folder": "07_配音字幕与口型/16_video-podcast-maker",
+  "commit": "577e462fbd3a7e0b2139cad5b8ae1f744585bb74",
+  "bytes": 929791,
+  "count": 32,
+  "license_files": [
+   "LICENSE"
+  ],
+  "sha256": "2ce642a938964fe6c73641a9180037be6d789971c9d5f46827eda24f8713c628",
+  "paths": 2,
+  "pack": "e1f6f53bef74dab8dec8b5511bff116454de31beb86044326de68bcee150a1aa"
+ },
+ {
+  "id": 17,
+  "repo": "rany2/edge-tts",
+  "name": "edge-tts",
+  "group": "07_配音字幕与口型",
+  "use": "文字转语音",
+  "pages": {
+   "A": 42,
+   "B": 39
+  },
+  "a": 17,
+  "b": 36,
+  "test": "沿用云希，把“你听”后留一点空隙，再放入一次金属咔哒声。",
+  "check": "声音不压住下一句，术语、数量和单位都能听清楚。",
+  "warn": "需要联网，稿件会发往语音服务。敏感项目先做匿名化。",
+  "license_hint": "LGPL-3.0 / MIT",
+  "folder": "07_配音字幕与口型/17_edge-tts",
+  "commit": "e16d3e712235f4a295cfed139b92ae4d1edd877f",
+  "bytes": 305635,
+  "count": 54,
+  "license_files": [
+   "LICENSE"
+  ],
+  "sha256": "1dab74cb2d45b462de7a0954d72adc81ce7aa3fec771b1b516c7c10bab139635",
+  "paths": 0
+ },
+ {
+  "id": 18,
+  "repo": "openai/whisper",
+  "name": "Whisper",
+  "group": "07_配音字幕与口型",
+  "use": "录音转文字并导出字幕",
+  "pages": {
+   "A": 42,
+   "B": 36
+  },
+  "a": 18,
+  "b": 33,
+  "test": "拿模拟语音转写，单独圈出九点、四个人、三层东区和喷淋。",
+  "check": "人名、数字、部位与录音逐个对得上，没说的工时没有出现在稿里。",
+  "warn": "噪声、口音和专有词会引起误识别，结果必须回听。",
+  "license_hint": "MIT",
+  "folder": "07_配音字幕与口型/18_whisper",
+  "commit": "86098128c0b4f24f0e2aa2994de830614b474227",
+  "bytes": 7269491,
+  "count": 45,
+  "license_files": [
+   "LICENSE"
+  ],
+  "sha256": "806bd2d12ffbba7ed4bb2641d67957e6cd7b329d71ddc98c15f4603fd0c7f294",
+  "paths": 0
+ },
+ {
+  "id": 19,
+  "repo": "TMElyralab/MuseTalk",
+  "name": "MuseTalk",
+  "group": "07_配音字幕与口型",
+  "use": "为授权人物素材匹配口型",
+  "pages": {
+   "A": 42
+  },
+  "a": 19,
+  "folder": "07_配音字幕与口型/19_MuseTalk",
+  "commit": "69963839c0cdb66f63a6530c98a329dc3015138b",
+  "bytes": 15975128,
+  "count": 101,
+  "license_files": [
+   "LICENSE",
+   "NOTICE"
+  ],
+  "sha256": "d986311c82684aa8d7197c7f4ca82d001c0763050ca269c71f5ede913b04a553",
+  "paths": 0
+ },
+ {
+  "id": 20,
+  "repo": "harry0703/MoneyPrinterTurbo",
+  "name": "MoneyPrinterTurbo",
+  "group": "02_整片与视频模板",
+  "use": "用素材与旁白组合短视频",
+  "pages": {
+   "A": 42
+  },
+  "a": 20,
+  "folder": "02_整片与视频模板/20_MoneyPrinterTurbo",
+  "commit": "f7045ec6bbfebfcc670db2033c3ba238d96e1f58",
+  "bytes": 143763402,
+  "count": 839,
+  "license_files": [
+   "LICENSE"
+  ],
+  "sha256": "9bf990b1b46f496b893f3638a7dbbcf3497bc4e3ea082b0bf02c836baedb70f3",
+  "paths": 1,
+  "pack": "5c395758ad0a3f124883750178f42c57b54a1f18bbfe760e7f42d27b6bab2a73"
+ },
+ {
+  "id": 21,
+  "repo": "blender/blender",
+  "name": "Blender",
+  "group": "03_三维建模与剖切",
+  "use": "拆开设备，演示内部传动",
+  "pages": {
+   "B": 4
+  },
+  "b": 1,
+  "test": "把外盖、棘轮和棘爪分成三个物件，做一次揭盖和回程。",
+  "check": "镜头不动时，能看清棘爪抬起又落入齿槽。",
+  "warn": "需要搭模型和转轴。漂亮的金属表面不能证明机构正确。",
+  "license_hint": "GNU GPL",
+  "folder": "03_三维建模与剖切/21_blender",
+  "commit": "2911caba9bd77ca8b7d3aada0866957843afea91",
+  "bytes": 95152777,
+  "count": 21247,
+  "license_files": [
+   "COPYING"
+  ],
+  "sha256": "a259d74a97d1a62bb7ea608d65c1b62baa60231f5000cdb065ec12317673da03",
+  "paths": 0
+ },
+ {
+  "id": 22,
+  "repo": "FreeCAD/FreeCAD",
+  "name": "FreeCAD",
+  "group": "03_三维建模与剖切",
+  "use": "用真实尺寸控制零件",
+  "pages": {
+   "B": 5
+  },
+  "b": 2,
+  "test": "以自有图纸为准，画法兰外圆、内孔和一圈八个螺栓孔。",
+  "check": "改一个孔距参数，八个孔一起更新，中心仍然重合。",
+  "warn": "导出网格后会丢失一部分参数信息，保留原始工程。",
+  "license_hint": "LGPL-2.1",
+  "folder": "03_三维建模与剖切/22_FreeCAD",
+  "commit": "5674eae5f2f378fdcb5ad402f7e600d9688df956",
+  "bytes": 89485618,
+  "count": 13387,
+  "license_files": [
+   "LICENSE"
+  ],
+  "sha256": "0c407d24153d6db4c699eb09d6dd01c5e9faaa83a9dfeb969dde45affe88b234",
+  "paths": 0
+ },
+ {
+  "id": 23,
+  "repo": "openscad/openscad",
+  "name": "OpenSCAD",
+  "group": "03_三维建模与剖切",
+  "use": "改一组数字，重画整圈孔",
+  "pages": {
+   "B": 6
+  },
+  "b": 3,
+  "test": "写出孔数、孔径、分布圆直径三个变量，先做八孔示例。",
+  "check": "改成六孔时，孔数和间隔同时更新，外径保持不变。",
+  "warn": "适合规则几何。复杂曲面、写实材质和运镜要另做。",
+  "license_hint": "GPL-2.0，含例外",
+  "folder": "03_三维建模与剖切/23_openscad",
+  "commit": "3ef14748bfda8da4b5c1bdeda8b40ee720a9926a",
+  "bytes": 27637548,
+  "count": 3927,
+  "license_files": [
+   "COPYING"
+  ],
+  "sha256": "609230c6344d153c8a43adfb50a3772a71444de9d7825bb76c6d024ece31ff05",
+  "paths": 0
+ },
+ {
+  "id": 24,
+  "repo": "pmndrs/react-three-fiber",
+  "name": "React Three Fiber",
+  "group": "03_三维建模与剖切",
+  "use": "让按钮和模型同步变化",
+  "pages": {
+   "B": 8
+  },
+  "b": 5,
+  "test": "做一个“已装 40 处”开关，同时改变螺栓显示和剩余量。",
+  "check": "按钮切换后，模型孔位、已装数和库存文字始终一致。",
+  "warn": "需要 React 基础。只做一段固定视频时，先用简单方案。",
+  "license_hint": "MIT",
+  "folder": "03_三维建模与剖切/24_react-three-fiber",
+  "commit": "d23a8b4b6415ba8df3516a37d379c076c5343e28",
+  "bytes": 2530923,
+  "count": 234,
+  "license_files": [
+   "LICENSE"
+  ],
+  "sha256": "20aa47e1b1b689ca4e4fc85a93de3614d8f296164c7fabf146593ceb0896f1ba",
+  "paths": 0
+ },
+ {
+  "id": 25,
+  "repo": "BabylonJS/Babylon.js",
+  "name": "Babylon.js",
+  "group": "03_三维建模与剖切",
+  "use": "让观众点开设备外壳",
+  "pages": {
+   "B": 9
+  },
+  "b": 6,
+  "test": "导入分好部件的扳手，点外盖后抬起，点棘爪后局部放大。",
+  "check": "点错部件不触发拆解，复位后能回到完全相同的视角。",
+  "warn": "合成一个整体的模型无法单独选择零件，先做好分组。",
+  "license_hint": "Apache-2.0",
+  "folder": "03_三维建模与剖切/25_Babylon.js",
+  "commit": "39a1024cb88dcfc4a5f7a271f899e02474a07fa1",
+  "bytes": 553563219,
+  "count": 10367,
+  "license_files": [
+   "NOTICE.md",
+   "license.md"
+  ],
+  "sha256": "6a1a7dcd1b32e7ed374444fbc8aa3ebe69f165d59045437ca6450d10de69b084",
+  "paths": 4,
+  "pack": "b7057281cea66e721ac3f9d70a7d5aa15117154dba22e1d3e046be80ec57ff88"
+ },
+ {
+  "id": 26,
+  "repo": "godotengine/godot",
+  "name": "Godot",
+  "group": "03_三维建模与剖切",
+  "use": "把前推和回拉做成交互教具",
+  "pages": {
+   "B": 10
+  },
+  "b": 7,
+  "test": "设置前推和回拉两个按键，只有前推会改变套筒累计转角。",
+  "check": "连续操作三轮后，手柄回原位，套筒保留三段前进量。",
+  "warn": "互动逻辑和限位要自己定义。引擎不会自动给出机械原理。",
+  "license_hint": "MIT",
+  "folder": "03_三维建模与剖切/26_godot",
+  "commit": "b729a56c899680fdc5093270d727c5c8f31479a9",
+  "bytes": 95943458,
+  "count": 14498,
+  "license_files": [
+   "COPYRIGHT.txt",
+   "LICENSE.txt"
+  ],
+  "sha256": "a4cbe6e434f78e0ed54a8295f163ec9f3b0c6ac52c1ff25c9558ed834907cff4",
+  "paths": 0
+ },
+ {
+  "id": 27,
+  "repo": "CesiumGS/cesium",
+  "name": "CesiumJS",
+  "group": "03_三维建模与剖切",
+  "use": "让观众从总平面找到这段管沟",
+  "pages": {
+   "B": 11
+  },
+  "b": 8,
+  "test": "用虚构坐标标出一段道路，从总平面切到 A、B 两个端点。",
+  "check": "观看者能指出是哪段道路，再接管沟近景时方向不变。",
+  "warn": "要有可用的地理数据。底图、在线服务与代码的许可分开核对。",
+  "license_hint": "Apache-2.0",
+  "folder": "03_三维建模与剖切/27_cesium",
+  "commit": "0ee9f6e35177ed43497831e588863faede0c9969",
+  "bytes": 82462873,
+  "count": 6016,
+  "license_files": [
+   "LICENSE.md"
+  ],
+  "sha256": "5b62936ef276882a533ad7fbb5c57db32c3b6c280662e7d45b7fc7de74caebf2",
+  "paths": 0
+ },
+ {
+  "id": 28,
+  "repo": "juliangarnier/anime",
+  "name": "Anime.js",
+  "group": "04_动效与图文包装",
+  "use": "按顺序点亮六个管口",
+  "pages": {
+   "B": 14
+  },
+  "b": 11,
+  "test": "给六个管口放置编号，前四个跟着“蓝色”，后两个跟着“橙色”。",
+  "check": "暂停在第 4 个时只有四个蓝管已编号，后两个仍未亮。",
+  "warn": "网页连续播放和逐帧渲染要分别测试，尤其注意延时动画。",
+  "license_hint": "MIT",
+  "folder": "04_动效与图文包装/28_anime",
+  "commit": "271ec6787976305647d63cb4d406a8b3ca4fe447",
+  "bytes": 2918876,
+  "count": 546,
+  "license_files": [
+   "LICENSE.md"
+  ],
+  "sha256": "8c6526cb7d00aee538390ed831be67cfb9e93953ce4fef2ee33e372225e5a446",
+  "paths": 0
+ },
+ {
+  "id": 29,
+  "repo": "motiondivision/motion",
+  "name": "Motion",
+  "group": "04_动效与图文包装",
+  "use": "把一条现场语音变成表单",
+  "pages": {
+   "B": 15
+  },
+  "b": 12,
+  "test": "让“上午九点”和“4 人”从语音区进入时间与人员两行。",
+  "check": "画面只有一份有效数据，人数不会滑进“工日”一栏。",
+  "warn": "交互动画依赖网页状态，制作视频前要固定每个动作的时间。",
+  "license_hint": "MIT",
+  "folder": "04_动效与图文包装/29_motion",
+  "commit": "48cb2b27b8ab3d16e41752e0017fd3193d959251",
+  "bytes": 273927293,
+  "count": 3699,
+  "license_files": [
+   "LICENSE.md"
+  ],
+  "sha256": "72deda0bf5f5ce49f0692d1a4c62c46de115d6c1d60d3e2294140f89f4403a1d",
+  "paths": 2,
+  "pack": "a33a06c27ecca3a4dbf06b233ab1eb28313fc1088c5d89521ee3890aee298743"
+ },
+ {
+  "id": 30,
+  "repo": "airbnb/lottie-web",
+  "name": "Lottie Web",
+  "group": "04_动效与图文包装",
+  "use": "把核对章和勾选动作反复用",
+  "pages": {
+   "B": 16
+  },
+  "b": 13,
+  "test": "做一个简短的“待核实”盖章动作，在三处不同空白字段试放。",
+  "check": "只播放一次，停在清楚的终态，中文没有被替换或遮挡。",
+  "warn": "先有符合格式的动画素材才能播放，复杂特效可能有差异。",
+  "license_hint": "MIT",
+  "folder": "04_动效与图文包装/30_lottie-web",
+  "commit": "bede03d25d232826e0c9dca1733d542d8a7754fb",
+  "bytes": 28907357,
+  "count": 337,
+  "license_files": [
+   "LICENSE.md"
+  ],
+  "sha256": "b9370fba53913c783509cacd3848b110cbd1cf7a51de949da347483414b7272d",
+  "paths": 0
+ },
+ {
+  "id": 31,
+  "repo": "pixijs/pixijs",
+  "name": "PixiJS",
+  "group": "04_动效与图文包装",
+  "use": "让水汽在冷管外壁聚成水珠",
+  "pages": {
+   "B": 17
+  },
+  "b": 14,
+  "test": "先画稀疏的小点，让它们靠近管壁，再逐步合成较大的水珠。",
+  "check": "水珠从管外出现。关掉旁白后，观众也能看懂这个结露示例。",
+  "warn": "粒子运动只作示意。要固定随机种子，避免逐帧导出时抖动。",
+  "license_hint": "MIT",
+  "folder": "04_动效与图文包装/31_pixijs",
+  "commit": "faa85b9db4656c4cfcca7ad21a2d0049b18ff85b",
+  "bytes": 36759227,
+  "count": 3940,
+  "license_files": [
+   "LICENSE"
+  ],
+  "sha256": "4fa507831d079437c1f71cf53c839b152f55b22a947935adda6de840f4eaa049",
+  "paths": 1,
+  "pack": "fad6b31f5f30743d1eca96f3f2c903b4384e1663dfe9d72a349e2845b2d881c4"
+ },
+ {
+  "id": 32,
+  "repo": "fabricjs/fabric.js",
+  "name": "Fabric.js",
+  "group": "04_动效与图文包装",
+  "use": "把单据做成可拖动的模板",
+  "pages": {
+   "B": 18
+  },
+  "b": 15,
+  "test": "做一张联系函底图，允许修改人数、位置和核实状态。",
+  "check": "修改人数后原来的列宽、字距和对齐方式保持稳定。",
+  "warn": "要保存可编辑对象和字体配置。只留一张图片就难以改字。",
+  "license_hint": "MIT",
+  "folder": "04_动效与图文包装/32_fabric.js",
+  "commit": "8724ae707e6ce4acc761668cae7d64ac793b1cac",
+  "bytes": 46710374,
+  "count": 2016,
+  "license_files": [
+   "LICENSE"
+  ],
+  "sha256": "4d6d4c1783af7c84a65ca103e3b9599291d65fc22e569650760fc136192f862d",
+  "paths": 1,
+  "pack": "f84eca1be81d94c67bde501d2d0d4eb61c80578c742706377ad05770eab8f361"
+ },
+ {
+  "id": 33,
+  "repo": "konvajs/konva",
+  "name": "Konva",
+  "group": "04_动效与图文包装",
+  "use": "把标注拖到机构的接触点",
+  "pages": {
+   "B": 19
+  },
+  "b": 16,
+  "test": "把圆圈拖到棘爪接触点，自动连到旁边的“接触点”文字。",
+  "check": "缩放画面时线头仍指在同一个齿面，拖动不会误移底图。",
+  "warn": "二维标记不会天然跟踪三维对象，需要每帧更新对应坐标。",
+  "license_hint": "MIT",
+  "folder": "04_动效与图文包装/33_konva",
+  "commit": "2e31c02b71ee76f034e808897e91cc85721aeaad",
+  "bytes": 805466,
+  "count": 173,
+  "license_files": [
+   "LICENSE"
+  ],
+  "sha256": "3a1ad6b900ab1de8c604b521e7c53db3e9a62c00745e789e2e15ecc02719e969",
+  "paths": 0
+ },
+ {
+  "id": 34,
+  "repo": "excalidraw/excalidraw",
+  "name": "Excalidraw",
+  "group": "05_流程与数据图表",
+  "use": "先把水滴的来路画明白",
+  "pages": {
+   "B": 20
+  },
+  "b": 17,
+  "test": "画出冷水管、板缝和桌面，标出先湿点与滴水点。",
+  "check": "把图给新手看，他能从桌面反向指出水迹最早出现的位置。",
+  "warn": "草图表达方向和关系，不提供现场尺寸或诊断结论。",
+  "license_hint": "MIT",
+  "folder": "05_流程与数据图表/34_excalidraw",
+  "commit": "65d0ecd9010eb5aaba3e504ca7c5bf851e36489e",
+  "bytes": 38696589,
+  "count": 1483,
+  "license_files": [
+   "LICENSE"
+  ],
+  "sha256": "60ad6b7b6ecfa4c1aa07b496920cdc322cd43929f15d5538fde155c5651eb7d8",
+  "paths": 0
+ },
+ {
+  "id": 35,
+  "repo": "jgraph/drawio",
+  "name": "draw.io",
+  "group": "05_流程与数据图表",
+  "use": "把工序交接画成流程图",
+  "pages": {
+   "B": 21
+  },
+  "b": 18,
+  "test": "把“风管收尾、移交工作面、喷淋进场”排成三步并标出待回复项。",
+  "check": "换一个工序的位置，线仍连接正确，待确认时间没有被写成事实。",
+  "warn": "适合画流程。做精确平面定位还要回到设计图纸。",
+  "license_hint": "Apache-2.0",
+  "folder": "05_流程与数据图表/35_drawio",
+  "commit": "c469b6c967fa21b18da2ceb4124e20587dcbdc23",
+  "bytes": 57720359,
+  "count": 3351,
+  "license_files": [
+   "LICENSE"
+  ],
+  "sha256": "fe680515cca802aef921aaaf64e51618bd475f0520938314f9060e808b2bf67d",
+  "paths": 0
+ },
+ {
+  "id": 36,
+  "repo": "mermaid-js/mermaid",
+  "name": "Mermaid",
+  "group": "05_流程与数据图表",
+  "use": "把排查顺序写成可更新的图",
+  "pages": {
+   "B": 22
+  },
+  "b": 19,
+  "test": "写下“看水印、找先湿点、查冷凝或渗漏”，再加一个分支。",
+  "check": "增加分支后不需要手动重画每条箭头，手机上还能看清字。",
+  "warn": "自动排版不一定适合竖屏，分支太多要拆成两张图。",
+  "license_hint": "MIT",
+  "folder": "05_流程与数据图表/36_mermaid",
+  "commit": "8816152368322bfe6c617ceeafe4269b9c83e7ee",
+  "bytes": 39278250,
+  "count": 17427,
+  "license_files": [
+   "LICENSE"
+  ],
+  "sha256": "ca7941d081b82be6c04f5fcd195679e89f41e6b0aa1c092c5050cbc3755558ba",
+  "paths": 6,
+  "pack": "8a120c06d603cecf55e3b3475f28b8f659c9b4cf1a430e958d3f99eb9d7b9566"
+ },
+ {
+  "id": 37,
+  "repo": "apache/echarts",
+  "name": "Apache ECharts",
+  "group": "05_流程与数据图表",
+  "use": "看哪种库存最先用完",
+  "pages": {
+   "B": 23
+  },
+  "b": 20,
+  "test": "先把库存换成可装接口数，再按 0 到 60 的相同刻度画三条横柱。",
+  "check": "三条柱长对应 50、60、40，最短一条代表螺栓。",
+  "warn": "不要直接比较不同单位的原始库存，先统一统计口径。",
+  "license_hint": "Apache-2.0",
+  "folder": "05_流程与数据图表/37_echarts",
+  "commit": "bd490448c3859f90ed204e5894f25f804c643b79",
+  "bytes": 26026170,
+  "count": 2199,
+  "license_files": [
+   "LICENSE",
+   "NOTICE"
+  ],
+  "sha256": "6ff88367bfeda7d51a4a4f2b7eaa23090ddbd048bf4c8278ca34426577c16f26",
+  "paths": 0
+ },
+ {
+  "id": 38,
+  "repo": "chartjs/Chart.js",
+  "name": "Chart.js",
+  "group": "05_流程与数据图表",
+  "use": "快速做一张简单进度图",
+  "pages": {
+   "B": 24
+  },
+  "b": 21,
+  "test": "做一张横向配套图，先显示法兰和垫片，最后揭晓螺栓。",
+  "check": "把库存改为 400 套后，螺栓一栏应变为 50 处，纵轴顺序不变。",
+  "warn": "只做常规图可先用它。复杂的自定义标注要花额外时间。",
+  "license_hint": "MIT",
+  "folder": "05_流程与数据图表/38_Chart.js",
+  "commit": "66e2ac84bcaa228c17adf8f797021012e63faec6",
+  "bytes": 13978874,
+  "count": 1914,
+  "license_files": [
+   "LICENSE.md"
+  ],
+  "sha256": "6466165ee77f0de1892e4276c80d7eef3583456dc224913fb1c66dd1a7d6e55e",
+  "paths": 0
+ },
+ {
+  "id": 39,
+  "repo": "d3/d3",
+  "name": "D3",
+  "group": "05_流程与数据图表",
+  "use": "让每一套螺栓都对应一个孔位",
+  "pages": {
+   "B": 25
+  },
+  "b": 22,
+  "test": "生成 8 个等角度孔位，让装入数量从 0 走到 8。",
+  "check": "计数到 5 时恰好还剩 3 个空孔，反向拖动也不会重复计数。",
+  "warn": "需要懂坐标、数据绑定和网页绘图。普通柱形图不必从头写。",
+  "license_hint": "ISC",
+  "folder": "05_流程与数据图表/39_d3",
+  "commit": "04628441044a8259892ea722146872eb7c58a41e",
+  "bytes": 749622,
+  "count": 175,
+  "license_files": [
+   "LICENSE"
+  ],
+  "sha256": "9c51e089abe19de5852980d922f78e3b2a6c785ebada5f47f44149f5140b553d",
+  "paths": 0
+ },
+ {
+  "id": 40,
+  "repo": "xyflow/xyflow",
+  "name": "React Flow",
+  "group": "05_流程与数据图表",
+  "use": "把每个检查步骤做成可点击节点",
+  "pages": {
+   "B": 26
+  },
+  "b": 23,
+  "test": "做一条“水迹位置、管壁状态、待排查原因”的分支路线。",
+  "check": "点击一个节点只显示对应线索，未核实的分支保持开放。",
+  "warn": "要写网页和判断逻辑。节点之间连上了线，不代表因果成立。",
+  "license_hint": "MIT",
+  "folder": "05_流程与数据图表/40_xyflow",
+  "commit": "69efc8ec49fd8521326898377a568ece0870da7b",
+  "bytes": 1397055,
+  "count": 1121,
+  "license_files": [
+   "LICENSE"
+  ],
+  "sha256": "c27dc3e28c9c4d8e2c0895724b2e35405b92181864b417bd989a5d154427141f",
+  "paths": 0
+ },
+ {
+  "id": 41,
+  "repo": "rough-stuff/rough",
+  "name": "Rough.js",
+  "group": "05_流程与数据图表",
+  "use": "给工程图加上手绘圈注",
+  "pages": {
+   "B": 27
+  },
+  "b": 24,
+  "test": "在冰杯外画一个手绘圈，再用引线指出杯外的水珠。",
+  "check": "暂停和重播时笔触保持稳定，箭头没有盖住水珠。",
+  "warn": "只负责线条和形状，水彩材质或写实杯子需要另备素材。",
+  "license_hint": "MIT",
+  "folder": "05_流程与数据图表/41_rough",
+  "commit": "56a2762171b1294d643501e8d14f120db6b27bd7",
+  "bytes": 313004,
+  "count": 79,
+  "license_files": [
+   "LICENSE"
+  ],
+  "sha256": "3d4f9b9547ffb25c2c23980091b238e9703cfba9e22645c8f07e9dfd5303303b",
+  "paths": 0
+ },
+ {
+  "id": 42,
+  "repo": "FFmpeg/FFmpeg",
+  "name": "FFmpeg",
+  "group": "06_剪辑录屏与导出",
+  "use": "把画面、配音和字幕合成一个文件",
+  "pages": {
+   "B": 29
+  },
+  "b": 26,
+  "test": "把一小段扳手镜头、男声和金属声输出成一条 MP4。",
+  "check": "检查首帧、最后一个字和落齿声，再确认画面与音轨时长。",
+  "warn": "不同构建支持的编码器和许可不同。初次测试另存小样。",
+  "license_hint": "LGPL / GPL，依构建",
+  "folder": "06_剪辑录屏与导出/42_FFmpeg",
+  "commit": "d54a7f72202e186fa0e575fd24f6a083a4140938",
+  "bytes": 25502365,
+  "count": 12950,
+  "license_files": [
+   "COPYING.GPLv2",
+   "COPYING.GPLv3",
+   "COPYING.LGPLv2.1",
+   "COPYING.LGPLv3",
+   "LICENSE.md"
+  ],
+  "sha256": "2f8f9f3594f21333fea05968cf5f72d338053f94a7ab9cece49922e8dcfe9307",
+  "paths": 0
+ },
+ {
+  "id": 43,
+  "repo": "Zulko/moviepy",
+  "name": "MoviePy",
+  "group": "06_剪辑录屏与导出",
+  "use": "把多个小镜头自动拼成一期",
+  "pages": {
+   "B": 30
+  },
+  "b": 27,
+  "test": "把“看两张表、下管沟、揭表头”三段按指定顺序拼接。",
+  "check": "替换中间片段后，前后标题不丢，音轨衔接没有重叠。",
+  "warn": "第 2 版与旧教程有接口差异。先确定示例和安装版本相符。",
+  "license_hint": "MIT",
+  "folder": "06_剪辑录屏与导出/43_moviepy",
+  "commit": "211e4b15f6ce4f34a6a9efbfff40590e43a68f77",
+  "bytes": 95441910,
+  "count": 426,
+  "license_files": [
+   "LICENCE.txt"
+  ],
+  "sha256": "a37377912cb6aad9a884cb7218b75c804726baf6a54184fb72217d9c93163624",
+  "paths": 0
+ },
+ {
+  "id": 44,
+  "repo": "obsproject/obs-studio",
+  "name": "OBS Studio",
+  "group": "06_剪辑录屏与导出",
+  "use": "把电脑里的演示过程录下来",
+  "pages": {
+   "B": 31
+  },
+  "b": 28,
+  "test": "只录项目窗口，演示两张表切换和放大表头的过程。",
+  "check": "播放时看清字段和鼠标，录音没有回声，画面没有其他窗口消息。",
+  "warn": "素材清晰度取决于源窗口。真实项目要先替换客户信息。",
+  "license_hint": "GPL-2.0",
+  "folder": "06_剪辑录屏与导出/44_obs-studio",
+  "commit": "1aa92f2402ef4ef79c867e412a57ddc2f344e276",
+  "bytes": 19035920,
+  "count": 5286,
+  "license_files": [
+   "COPYING"
+  ],
+  "sha256": "4cf853357521b6e77e4bcfbd113290cb4a72091aba850c973abdceb1ca30a10b",
+  "paths": 0
+ },
+ {
+  "id": 45,
+  "repo": "mifi/lossless-cut",
+  "name": "LosslessCut",
+  "group": "06_剪辑录屏与导出",
+  "use": "先从长片里挑出有用的几秒",
+  "pages": {
+   "B": 32
+  },
+  "b": 29,
+  "test": "从棘轮片里保留抬爪、越齿、落入下一齿槽的连续镜头。",
+  "check": "开头要看见抬起，末尾要听到咔哒，切点附近没有旧画面。",
+  "warn": "免转码切点可能受关键帧限制，不能默认每次都精确到指定帧。",
+  "license_hint": "GPL-2.0",
+  "folder": "06_剪辑录屏与导出/45_lossless-cut",
+  "commit": "89a3d70d40ef6deaae8b7e72c283917b2289374e",
+  "bytes": 3141369,
+  "count": 400,
+  "license_files": [
+   "LICENSE"
+  ],
+  "sha256": "9b556bd82674b0428b182cd64670e3790d1b53ca01d92de84f7d27d2647b7738",
+  "paths": 0
+ },
+ {
+  "id": 46,
+  "repo": "HandBrake/HandBrake",
+  "name": "HandBrake",
+  "group": "06_剪辑录屏与导出",
+  "use": "给手机审片留一个小文件",
+  "pages": {
+   "B": 33
+  },
+  "b": 30,
+  "test": "从 4K 成片另存一个小文件，挑管壁水珠和细字都出现的片段。",
+  "check": "缩小后“保温缺口”和水珠边界仍清楚，原始 4K 文件还在。",
+  "warn": "压缩过强会抹掉细线和字幕，不能用文件最小作为唯一标准。",
+  "license_hint": "主要为 GPL-2.0",
+  "folder": "06_剪辑录屏与导出/46_HandBrake",
+  "commit": "9b306487100d7f0c8c241f4f89aa86fcc0666349",
+  "bytes": 14248872,
+  "count": 2404,
+  "license_files": [
+   "COPYING",
+   "LICENSE"
+  ],
+  "sha256": "be14051420377238074a0efef85a3d18291b6bd7256f578cc11e109a71cf1eac",
+  "paths": 0
+ },
+ {
+  "id": 47,
+  "repo": "OpenCut-app/editor",
+  "name": "OpenCut",
+  "group": "06_剪辑录屏与导出",
+  "use": "看懂一个剪辑器怎样组织素材",
+  "pages": {
+   "B": 34
+  },
+  "b": 31,
+  "test": "先在经典版导入模拟语音与一张草稿图，试一次剪切和预览。",
+  "check": "确认能完成导入、排时和导出，再决定是否值得参考它的界面。",
+  "warn": "别把重写路线图当成已发布功能。先从经典版入口验证。",
+  "license_hint": "MIT",
+  "folder": "06_剪辑录屏与导出/47_editor",
+  "commit": "e668010778568641babef2cc40be4703ae6916d6",
+  "bytes": 279571,
+  "count": 130,
+  "license_files": [
+   "LICENSE"
+  ],
+  "sha256": "a5307af227ea28756c8a27ef3503ef70090f0e133373ca844d410c35ea609e79",
+  "paths": 0
+ },
+ {
+  "id": 48,
+  "repo": "opencv/opencv",
+  "name": "OpenCV",
+  "group": "06_剪辑录屏与导出",
+  "use": "让程序帮你检查画面有没有漏画",
+  "pages": {
+   "B": 35
+  },
+  "b": 32,
+  "test": "在正对管口的一帧圈出检查区，分别找四个蓝口和两个橙口。",
+  "check": "换两帧复查，遮挡或反光导致计数变化时交给人工确认。",
+  "warn": "阈值依赖光线和角度。不能用一次自动计数替代现场验收。",
+  "license_hint": "Apache-2.0",
+  "folder": "06_剪辑录屏与导出/48_opencv",
+  "commit": "f7b7576188f56055e9f9fcf06c5a0b26eb8456ec",
+  "bytes": 88706072,
+  "count": 7508,
+  "license_files": [
+   "COPYRIGHT",
+   "LICENSE"
+  ],
+  "sha256": "ad0efa308912b451f009cf8dc37864b9237a2f6dc406726a9c2c7cebb8f48b4a",
+  "paths": 0
+ },
+ {
+  "id": 49,
+  "repo": "SYSTRAN/faster-whisper",
+  "name": "faster-whisper",
+  "group": "07_配音字幕与口型",
+  "use": "把多段口播排队转成文字",
+  "pages": {
+   "B": 37
+  },
+  "b": 34,
+  "test": "取保护管片的一小段，对照字幕核对 72、24、48 三个数。",
+  "check": "用同一段音频对比 33 的耗时和错字数，优先选错字少的一种。",
+  "warn": "不同设备和设置的速度不同。先确认驱动与运行库能配合。",
+  "license_hint": "MIT",
+  "folder": "07_配音字幕与口型/49_faster-whisper",
+  "commit": "619594221564e7928c830db85773aa407a047dcc",
+  "bytes": 21387709,
+  "count": 40,
+  "license_files": [
+   "LICENSE"
+  ],
+  "sha256": "46cb9c1ed66fd24b93932163bfe72e079c7721ab3020a15a701f8f158c9ae372",
+  "paths": 0
+ },
+ {
+  "id": 50,
+  "repo": "SubtitleEdit/subtitleedit",
+  "name": "Subtitle Edit",
+  "group": "07_配音字幕与口型",
+  "use": "让字幕的断句贴合人说话的节奏",
+  "pages": {
+   "B": 38
+  },
+  "b": 35,
+  "test": "打开上一批的 SRT，找到“等了多久”和“有没有去干别的活”。",
+  "check": "两个问题分开出现，前一个字不被切掉，末句读完再消失。",
+  "warn": "已烧进画面的字不能靠改 SRT 消除。需从未烧字底片重新输出。",
+  "license_hint": "MIT",
+  "folder": "07_配音字幕与口型/50_subtitleedit",
+  "commit": "451d6b18d72ee7166f239fc6f681d39c5632c6ef",
+  "bytes": 31630251,
+  "count": 6447,
+  "license_files": [
+   "LICENSE"
+  ],
+  "sha256": "15dc0537240f4e3e5d027d8ca3a36c0e93de122210aad67dabad13ad6cd23871",
+  "paths": 1,
+  "pack": "eac12a1c246b2ec2e2eeac9c1fcf6ce1afde780aa7bb50809eb144d60c02f17c"
+ },
+ {
+  "id": 51,
+  "repo": "QwenLM/Qwen3-TTS",
+  "name": "Qwen3-TTS",
+  "group": "07_配音字幕与口型",
+  "use": "比较两种中文讲解语气",
+  "pages": {
+   "B": 40
+  },
+  "b": 37,
+  "test": "用同一句“天花板往下滴水”分别试平缓说明和带疑问的语气。",
+  "check": "盲听能辨出重点，数字读对，句尾没有吞字，再比较生成耗时。",
+  "warn": "要准备模型和运行环境。先做短句，显存和速度以本机实测为准。",
+  "license_hint": "Apache-2.0",
+  "folder": "07_配音字幕与口型/51_Qwen3-TTS",
+  "commit": "022e286b98fbec7e1e916cb940cdf532cd9f488e",
+  "bytes": 7201883,
+  "count": 37,
+  "license_files": [
+   "LICENSE"
+  ],
+  "sha256": "05292fe5ac92491606d58c3add48edf1b0ea461eaf3b2f056b4d2c693f5ce4a4",
+  "paths": 0
+ },
+ {
+  "id": 52,
+  "repo": "Comfy-Org/ComfyUI",
+  "name": "ComfyUI",
+  "group": "08_AI画面生成",
+  "use": "把图像生成的步骤保存下来",
+  "pages": {
+   "B": 41
+  },
+  "b": 38,
+  "test": "固定同一段水管构图，只改变配色和质感，对比两张图。",
+  "check": "能保存流程并再次打开，知道哪个参数改变了画面。",
+  "warn": "模型与扩展要另选。画出的轴心、孔位和叶片数量仍需人工复核。",
+  "license_hint": "GPL-3.0",
+  "folder": "08_AI画面生成/52_ComfyUI",
+  "commit": "cf82f2ac9899a04303c1b7cdbbfb17e5c74d0733",
+  "bytes": 14031244,
+  "count": 1423,
+  "license_files": [
+   "LICENSE"
+  ],
+  "sha256": "b86d6de0d0a5df14f95ba5896513b4328dea5154de03ae14e2136f7b8b12150d",
+  "paths": 0
+ },
+ {
+  "id": 53,
+  "repo": "huggingface/diffusers",
+  "name": "Diffusers",
+  "group": "08_AI画面生成",
+  "use": "固定构图，批量试三种画风",
+  "pages": {
+   "B": 42
+  },
+  "b": 39,
+  "test": "固定冷水管底图、尺寸和随机种子，分别测试冷色、暖色与线稿。",
+  "check": "把模型名、参数和出图放在一起，可以追溯每个版本改了什么。",
+  "warn": "两套工具的节点和参数未必一一对应。模型权重另有许可。",
+  "license_hint": "Apache-2.0",
+  "folder": "08_AI画面生成/53_diffusers",
+  "commit": "c15a6b0ebf732d8e2aa43784943769f1b8b14670",
+  "bytes": 15441106,
+  "count": 3106,
+  "license_files": [
+   "LICENSE"
+  ],
+  "sha256": "0a575c7c41ad115259611d0fa6e0d8838662d3c1fc4762a314f0e1b3f07264c9",
+  "paths": 4,
+  "pack": "4cce7d820c487e65357a29843061ed349ffb341c9e88ba66153b00d815d49788"
+ },
+ {
+  "id": 54,
+  "repo": "Wan-Video/Wan2.1",
+  "name": "Wan2.1",
+  "group": "08_AI画面生成",
+  "use": "给讲解补一小段环境镜头",
+  "pages": {
+   "B": 43
+  },
+  "b": 40,
+  "test": "只生成几秒水滴下落的气氛镜头，再接自己画的吊顶剖面。",
+  "check": "水滴方向和桌面位置连贯，管线没有凭空变形，再考虑采用。",
+  "warn": "本机显卡约 8 GB。官方 1.3B 示例约需 8.19 GB，先评估显存。",
+  "license_hint": "Apache-2.0",
+  "folder": "08_AI画面生成/54_Wan2.1",
+  "commit": "9737cba9c1c3c4d04b33fcad41c111989865d315",
+  "bytes": 10437208,
+  "count": 59,
+  "license_files": [
+   "LICENSE.txt"
+  ],
+  "sha256": "db2abbadbc0eee4398f7c2fc1494ad2cd64a8a59d9e1258dad816832b7b3418d",
+  "paths": 0
+ },
+ {
+  "id": 55,
+  "repo": "OpenCut-app/opencut-classic",
+  "name": "OpenCut Classic",
+  "group": "09_配套引擎与旧版",
+  "use": "试用经典版的素材导入与剪辑",
+  "pages": {
+   "B": 34
+  },
+  "extra": true,
+  "folder": "09_配套引擎与旧版/55_opencut-classic",
+  "commit": "cf5e79e919144200294fb9fed22a222592a0aeea",
+  "bytes": 4513621,
+  "count": 1128,
+  "license_files": [
+   "LICENSE"
+  ],
+  "sha256": "b99145fec1a6ad25987a1e6e9b554a194c7fdbb05ad68f46dde3137eba0f268b",
+  "paths": 0
+ },
+ {
+  "id": 56,
+  "repo": "remotion-dev/remotion",
+  "name": "Remotion",
+  "group": "09_配套引擎与旧版",
+  "use": "React 视频渲染，配合 Remocn 和口播项目",
+  "pages": {
+   "A": 22
+  },
+  "extra": true,
+  "folder": "09_配套引擎与旧版/56_remotion",
+  "commit": "fb252502fd68475967bfbacca749dda48ad2080a",
+  "bytes": 364441438,
+  "count": 15580,
+  "license_files": [
+   "LICENSE.md"
+  ],
+  "sha256": "e96b065f97ccd82c78eea20c21ef619441d1dc49c8c5d07fc22863409f12b478",
+  "paths": 84,
+  "pack": "dcd0de4b57f010fd4f7c8974a4da0ccd4e5b6d6deda507a5b1e5f88b32068d69"
+ },
+ {
+  "id": 57,
+  "repo": "greensock/GSAP",
+  "name": "GSAP",
+  "group": "09_配套引擎与旧版",
+  "use": "网页动画的关键帧、缓动和时间轴",
+  "pages": {
+   "B": 28
+  },
+  "extra": true,
+  "folder": "09_配套引擎与旧版/57_GSAP",
+  "commit": "5e6c35ff8eedea12d4f229129def635277d8b0f2",
+  "bytes": 1861423,
+  "count": 180,
+  "license_files": [],
+  "sha256": "bdde1871311f755f6d92093136e6e75521f7c38557f2b7abd301845c3b875a90",
+  "paths": 0
+ },
+ {
+  "id": 58,
+  "repo": "google/skia",
+  "name": "Skia",
+  "group": "09_配套引擎与旧版",
+  "use": "二维图形绘制与渲染引擎",
+  "pages": {
+   "B": 28
+  },
+  "extra": true,
+  "folder": "09_配套引擎与旧版/58_skia",
+  "commit": "c451e57df41f8621ed03fe2c333367b9ce9b445c",
+  "bytes": 86512387,
+  "count": 12574,
+  "license_files": [
+   "LICENSE"
+  ],
+  "sha256": "add116fa3abcfdca39fcb723ba9796acca7052f262891196904eb624ba5df557",
+  "paths": 3,
+  "pack": "263143d19b2c958697a1dcfacdde649f08dd10447a977dc85260a8c422adb7df"
+ },
+ {
+  "id": 59,
+  "repo": "OpenNMT/CTranslate2",
+  "name": "CTranslate2",
+  "group": "09_配套引擎与旧版",
+  "use": "为语音转写提供模型推理支持",
+  "pages": {
+   "B": 37
+  },
+  "extra": true,
+  "folder": "09_配套引擎与旧版/59_CTranslate2",
+  "commit": "af106cd6e425bb3e18ee166805ff469ec8a819a7",
+  "bytes": 4199358,
+  "count": 743,
+  "license_files": [
+   "LICENSE"
+  ],
+  "sha256": "9a295c21c9022807696f45f2bf80cb0607f1127602aa42d066606032b42fd3fa",
+  "paths": 0
+ }
+]

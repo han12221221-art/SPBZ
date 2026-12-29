@@ -1,0 +1,17 @@
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/视频包装.html
+!/分类/
+!/清单/
+!/技能包/
+!/skills/
+!/scripts/
+!/环境/
+**/__pycache__/
+*.pyc
+**/.env
+**/.env.*
+**/node_modules/
+**/.venv/
