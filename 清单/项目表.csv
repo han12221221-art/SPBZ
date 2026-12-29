@@ -1,0 +1,60 @@
+﻿编号,分类,项目,用途,课程页,40 选页,技能说明路径数,本机状态,说明,本地相对目录,项目地址,固定提交
+P01,02_整片与视频模板,Explainer Video,机械剖切、分层拆解和三维工程解说,38,,1,依赖已配置,P01 的项目依赖已装在原源码目录。渲染前需确认浏览器路径。,源码/02_整片与视频模板/01_explainer-video,https://github.com/doorlessai/explainer-video,be559f988bb6f46134d199ba865d2df65f42a708
+P02,02_整片与视频模板,HyperFrames,按时间轴合成网页动画、配音和字幕,38,28,31,依赖已配置,命令行安装在 运行环境/hyperframes/node_modules/.bin，使用前核对浏览器、字体和渲染依赖。,源码/02_整片与视频模板/02_hyperframes,https://github.com/heygen-com/hyperframes,805304e79d619f880949bf9d41e0eb5991dd93bf
+P03,01_拆片与分镜,GPT 代码视频技能包,从参考视频提取可复用的制作步骤,38,,1,技能已收录,可以按编号读取技能。若需调用渲染器、素材或外部服务，先检查该项目要求。,源码/01_拆片与分镜/03_GPT-code-video-skills,https://github.com/zhenbai123/GPT-code-video-skills,331dd75893ce270b69644ecb4a168f0c9a65aaa9
+P04,01_拆片与分镜,Video Spec Builder,把口播稿拆成逐镜头的分镜与制作清单,38,,1,技能已收录,可以按编号读取技能。若需调用渲染器、素材或外部服务，先检查该项目要求。,源码/01_拆片与分镜/04_video-spec-builder,https://github.com/feicaiclub/video-spec-builder,9e73275b35e827b8f7af4bca900790909d86e63e
+P05,04_动效与图文包装,Motion Skills,制作数字增长、进度、对照和信息图卡,39,,10,技能已收录,可以按编号读取技能。若需调用渲染器、素材或外部服务，先检查该项目要求。,源码/04_动效与图文包装/05_motion-skills,https://github.com/iart-ai/motion-skills,eaa73411fc299ef205c89ada88f0d74f018378d1
+P06,02_整片与视频模板,Video Explainer,组织短讲解片的叙事和视觉风格,39,,1,技能已收录,可以按编号读取技能。若需调用渲染器、素材或外部服务，先检查该项目要求。,源码/02_整片与视频模板/06_video-explainer,https://github.com/petergyang/video-explainer,0bf5a6907661d49cd093d2124a5da7a023ea9dec
+P07,02_整片与视频模板,HTML Video,用网页模板制作场景与成片,39,,14,技能已收录,可以按编号读取技能。若需调用渲染器、素材或外部服务，先检查该项目要求。,源码/02_整片与视频模板/07_html-video,https://github.com/nexu-io/html-video,016f888f19478e8a6df374b52f06e566da2e89a3
+P08,01_拆片与分镜,rea-video,分析镜头节奏、布局变化和转场,39,,1,技能已收录,可以按编号读取技能。若需调用渲染器、素材或外部服务，先检查该项目要求。,源码/01_拆片与分镜/08_rea-video,https://github.com/JuneYaooo/rea-video,fc2879f92e7392311aa312bbba2fe5c1a7c30362
+P09,01_拆片与分镜,Video Shotcraft,挑选景别、镜头角度和运镜,40,,1,技能已收录,可以按编号读取技能。若需调用渲染器、素材或外部服务，先检查该项目要求。,源码/01_拆片与分镜/09_video-shotcraft,https://github.com/Vincentwei1021/video-shotcraft,ab34074c46f78e9bce3ea8455203d5c684f136eb
+P10,02_整片与视频模板,OpenMontage,串联本地素材、配音、字幕和剪辑工作,40,,141,技能已收录,可以按编号读取技能。若需调用渲染器、素材或外部服务，先检查该项目要求。,源码/02_整片与视频模板/10_OpenMontage,https://github.com/OpenMontageInc/OpenMontage,cdf36a075870201b164c1d865c00dbf7243c9ac0
+P11,04_动效与图文包装,Bang Motion,制作动效标题、片头和字效,40,,1,技能已收录,可以按编号读取技能。若需调用渲染器、素材或外部服务，先检查该项目要求。,源码/04_动效与图文包装/11_bang-motion,https://github.com/bangtutorial/bang-motion,2383b228dca8497b6d046f7c215ceeb969b79c8a
+P12,04_动效与图文包装,Remocn,选择可复用的 Remotion 画面组件,40,,5,技能已收录,可以按编号读取技能。若需调用渲染器、素材或外部服务，先检查该项目要求。,源码/04_动效与图文包装/12_remocn,https://github.com/Remocn/remocn,f207d45b46d410ee626d5faf808827fd8de6eb11
+P13,03_三维建模与剖切,Three.js,给工程模型添加材质、光照和镜头,41,7,0,本机已验证,运行环境/web 内已装 three 0.188.0。源码版本另行固定。,源码/03_三维建模与剖切/13_three.js,https://github.com/mrdoob/three.js,efa1b0109c183020f97725f009eea7847d13544a
+P14,04_动效与图文包装,Motion Canvas,控制分步出现、移动和强调,41,12,0,已装 JS 库,运行环境/web 内已装 @motion-canvas/2d 3.17.2。源码版本另行固定。,源码/04_动效与图文包装/14_motion-canvas,https://github.com/motion-canvas/motion-canvas,7b91435c301d530351dcf5ebb91dd139c002e405
+P15,04_动效与图文包装,Manim Community,几何、公式及标尺动画,41,13,0,本机已验证,运行环境/py 内已装 Manim Community，使用该目录的 Python。,源码/04_动效与图文包装/15_manim,https://github.com/ManimCommunity/manim,90884b4ebbd830b3906d89531f63875064998a79
+P16,07_配音字幕与口型,Video Podcast Maker,编排中文配音和字幕,41,,2,技能已收录,包含在线服务或配音环节，使用前确认账号、费用与待发送内容。,源码/07_配音字幕与口型/16_video-podcast-maker,https://github.com/Agents365-ai/video-podcast-maker,577e462fbd3a7e0b2139cad5b8ae1f744585bb74
+P17,07_配音字幕与口型,edge-tts,文字转语音,42,39,0,已装 Python 库,运行环境/py 内已装 edge-tts，使用该目录的 Python。配音需要联网，未发送文本。,源码/07_配音字幕与口型/17_edge-tts,https://github.com/rany2/edge-tts,e16d3e712235f4a295cfed139b92ae4d1edd877f
+P18,07_配音字幕与口型,Whisper,录音转文字并导出字幕,42,36,0,需模型或环境,原版 Whisper 源码已留存。离线字幕可以直接用 P49 的本地模型。,源码/07_配音字幕与口型/18_whisper,https://github.com/openai/whisper,86098128c0b4f24f0e2aa2994de830614b474227
+P19,07_配音字幕与口型,MuseTalk,为授权人物素材匹配口型,42,,0,需模型或环境,已解压程序源码。权重、驱动和运行依赖要另行核对，未自动启动推理。,源码/07_配音字幕与口型/19_MuseTalk,https://github.com/TMElyralab/MuseTalk,69963839c0cdb66f63a6530c98a329dc3015138b
+P20,02_整片与视频模板,MoneyPrinterTurbo,用素材与旁白组合短视频,42,,1,技能已收录,包含在线服务或配音环节，使用前确认账号、费用与待发送内容。,源码/02_整片与视频模板/20_MoneyPrinterTurbo,https://github.com/harry0703/MoneyPrinterTurbo,f7045ec6bbfebfcc670db2033c3ba238d96e1f58
+P21,03_三维建模与剖切,Blender,拆开设备，演示内部传动,,4,0,本机已验证,Blender 5.3.1 的 bpy 引擎在 运行环境/bpy 中，已验证生成指定长度的圆柱。独立桌面界面未安装。,源码/03_三维建模与剖切/21_blender,https://github.com/blender/blender,2911caba9bd77ca8b7d3aada0866957843afea91
+P22,03_三维建模与剖切,FreeCAD,用真实尺寸控制零件,,5,0,桌面软件源码,源码已解压。如需操作界面，先确认本机安装情况或准备发行版。,源码/03_三维建模与剖切/22_FreeCAD,https://github.com/FreeCAD/FreeCAD,5674eae5f2f378fdcb5ad402f7e600d9688df956
+P23,03_三维建模与剖切,OpenSCAD,改一组数字，重画整圈孔,,6,0,桌面软件源码,源码已解压。如需操作界面，先确认本机安装情况或准备发行版。,源码/03_三维建模与剖切/23_openscad,https://github.com/openscad/openscad,3ef14748bfda8da4b5c1bdeda8b40ee720a9926a
+P24,03_三维建模与剖切,React Three Fiber,让按钮和模型同步变化,,8,0,已装 JS 库,运行环境/web 内已装 @react-three/fiber 9.8.2。源码版本另行固定。,源码/03_三维建模与剖切/24_react-three-fiber,https://github.com/pmndrs/react-three-fiber,d23a8b4b6415ba8df3516a37d379c076c5343e28
+P25,03_三维建模与剖切,Babylon.js,让观众点开设备外壳,,9,4,已装 JS 库,运行环境/web 内已装 @babylonjs/core 9.40.0。源码版本另行固定。,源码/03_三维建模与剖切/25_Babylon.js,https://github.com/BabylonJS/Babylon.js,39a1024cb88dcfc4a5f7a271f899e02474a07fa1
+P26,03_三维建模与剖切,Godot,把前推和回拉做成交互教具,,10,0,桌面软件源码,源码已解压。如需操作界面，先确认本机安装情况或准备发行版。,源码/03_三维建模与剖切/26_godot,https://github.com/godotengine/godot,b729a56c899680fdc5093270d727c5c8f31479a9
+P27,03_三维建模与剖切,CesiumJS,让观众从总平面找到这段管沟,,11,0,已装 JS 库,运行环境/web 内已装 cesium 1.148.1。源码版本另行固定。,源码/03_三维建模与剖切/27_cesium,https://github.com/CesiumGS/cesium,0ee9f6e35177ed43497831e588863faede0c9969
+P28,04_动效与图文包装,Anime.js,按顺序点亮六个管口,,14,0,已装 JS 库,运行环境/web 内已装 animejs 5.1.0。源码版本另行固定。,源码/04_动效与图文包装/28_anime,https://github.com/juliangarnier/anime,271ec6787976305647d63cb4d406a8b3ca4fe447
+P29,04_动效与图文包装,Motion,把一条现场语音变成表单,,15,2,已装 JS 库,运行环境/web 内已装 motion 15.0.3。源码版本另行固定。,源码/04_动效与图文包装/29_motion,https://github.com/motiondivision/motion,48cb2b27b8ab3d16e41752e0017fd3193d959251
+P30,04_动效与图文包装,Lottie Web,把核对章和勾选动作反复用,,16,0,已装 JS 库,运行环境/web 内已装 lottie-web 5.13.0。源码版本另行固定。,源码/04_动效与图文包装/30_lottie-web,https://github.com/airbnb/lottie-web,bede03d25d232826e0c9dca1733d542d8a7754fb
+P31,04_动效与图文包装,PixiJS,让水汽在冷管外壁聚成水珠,,17,1,已装 JS 库,运行环境/web 内已装 pixi.js 8.24.0。源码版本另行固定。,源码/04_动效与图文包装/31_pixijs,https://github.com/pixijs/pixijs,faa85b9db4656c4cfcca7ad21a2d0049b18ff85b
+P32,04_动效与图文包装,Fabric.js,把单据做成可拖动的模板,,18,1,已装 JS 库,运行环境/web 内已装 fabric 7.4.0。源码版本另行固定。,源码/04_动效与图文包装/32_fabric.js,https://github.com/fabricjs/fabric.js,8724ae707e6ce4acc761668cae7d64ac793b1cac
+P33,04_动效与图文包装,Konva,把标注拖到机构的接触点,,19,0,已装 JS 库,运行环境/web 内已装 konva 10.14.0。源码版本另行固定。,源码/04_动效与图文包装/33_konva,https://github.com/konvajs/konva,2e31c02b71ee76f034e808897e91cc85721aeaad
+P34,05_流程与数据图表,Excalidraw,先把水滴的来路画明白,,20,0,已装 JS 库,运行环境/web 内已装 @excalidraw/excalidraw 0.18.1。源码版本另行固定。这里安装的是可嵌入的绘图库。,源码/05_流程与数据图表/34_excalidraw,https://github.com/excalidraw/excalidraw,65d0ecd9010eb5aaba3e504ca7c5bf851e36489e
+P35,05_流程与数据图表,draw.io,把工序交接画成流程图,,21,0,桌面软件源码,源码已解压。如需操作界面，先确认本机安装情况或准备发行版。,源码/05_流程与数据图表/35_drawio,https://github.com/jgraph/drawio,c469b6c967fa21b18da2ceb4124e20587dcbdc23
+P36,05_流程与数据图表,Mermaid,把排查顺序写成可更新的图,,22,6,已装 JS 库,运行环境/web 内已装 mermaid 13.0.0。源码版本另行固定。,源码/05_流程与数据图表/36_mermaid,https://github.com/mermaid-js/mermaid,8816152368322bfe6c617ceeafe4269b9c83e7ee
+P37,05_流程与数据图表,Apache ECharts,看哪种库存最先用完,,23,0,本机已验证,运行环境/web 内已装 echarts 6.1.0。源码版本另行固定。,源码/05_流程与数据图表/37_echarts,https://github.com/apache/echarts,bd490448c3859f90ed204e5894f25f804c643b79
+P38,05_流程与数据图表,Chart.js,快速做一张简单进度图,,24,0,已装 JS 库,运行环境/web 内已装 chart.js 4.6.4。源码版本另行固定。,源码/05_流程与数据图表/38_Chart.js,https://github.com/chartjs/Chart.js,66e2ac84bcaa228c17adf8f797021012e63faec6
+P39,05_流程与数据图表,D3,让每一套螺栓都对应一个孔位,,25,0,已装 JS 库,运行环境/web 内已装 d3 7.9.2。源码版本另行固定。,源码/05_流程与数据图表/39_d3,https://github.com/d3/d3,04628441044a8259892ea722146872eb7c58a41e
+P40,05_流程与数据图表,React Flow,把每个检查步骤做成可点击节点,,26,0,已装 JS 库,运行环境/web 内已装 @xyflow/react 13.1.0。源码版本另行固定。,源码/05_流程与数据图表/40_xyflow,https://github.com/xyflow/xyflow,69efc8ec49fd8521326898377a568ece0870da7b
+P41,05_流程与数据图表,Rough.js,给工程图加上手绘圈注,,27,0,已装 JS 库,运行环境/web 内已装 roughjs 4.6.6。源码版本另行固定。,源码/05_流程与数据图表/41_rough,https://github.com/rough-stuff/rough,56a2762171b1294d643501e8d14f120db6b27bd7
+P42,06_剪辑录屏与导出,FFmpeg,把画面、配音和字幕合成一个文件,,29,0,本机已验证,已使用系统 FFmpeg 和 FFprobe 验证 H.264 编码、帧数和尺寸。,源码/06_剪辑录屏与导出/42_FFmpeg,https://github.com/FFmpeg/FFmpeg,d54a7f72202e186fa0e575fd24f6a083a4140938
+P43,06_剪辑录屏与导出,MoviePy,把多个小镜头自动拼成一期,,30,0,本机已验证,运行环境/py 内已装 MoviePy，使用该目录的 Python。,源码/06_剪辑录屏与导出/43_moviepy,https://github.com/Zulko/moviepy,211e4b15f6ce4f34a6a9efbfff40590e43a68f77
+P44,06_剪辑录屏与导出,OBS Studio,把电脑里的演示过程录下来,,31,0,桌面软件源码,源码已解压。如需操作界面，先确认本机安装情况或准备发行版。,源码/06_剪辑录屏与导出/44_obs-studio,https://github.com/obsproject/obs-studio,1aa92f2402ef4ef79c867e412a57ddc2f344e276
+P45,06_剪辑录屏与导出,LosslessCut,先从长片里挑出有用的几秒,,32,0,桌面软件源码,源码已解压。如需操作界面，先确认本机安装情况或准备发行版。,源码/06_剪辑录屏与导出/45_lossless-cut,https://github.com/mifi/lossless-cut,89a3d70d40ef6deaae8b7e72c283917b2289374e
+P46,06_剪辑录屏与导出,HandBrake,给手机审片留一个小文件,,33,0,桌面软件源码,源码已解压。如需操作界面，先确认本机安装情况或准备发行版。,源码/06_剪辑录屏与导出/46_HandBrake,https://github.com/HandBrake/HandBrake,9b306487100d7f0c8c241f4f89aa86fcc0666349
+P47,06_剪辑录屏与导出,OpenCut,看懂一个剪辑器怎样组织素材,,34,0,源码已下载,已解压源码，单独运行前请查看本项目的构建和依赖说明。,源码/06_剪辑录屏与导出/47_editor,https://github.com/OpenCut-app/editor,e668010778568641babef2cc40be4703ae6916d6
+P48,06_剪辑录屏与导出,OpenCV,让程序帮你检查画面有没有漏画,,35,0,本机已验证,运行环境/py 内已装 OpenCV，使用该目录的 Python。,源码/06_剪辑录屏与导出/48_opencv,https://github.com/opencv/opencv,f7b7576188f56055e9f9fcf06c5a0b26eb8456ec
+P49,07_配音字幕与口型,faster-whisper,把多段口播排队转成文字,,37,0,本机已验证,运行环境/py 内已装 faster-whisper，使用该目录的 Python。多语种 base 模型已离线加载测试，路径为 运行环境/models/faster-whisper-base。,源码/07_配音字幕与口型/49_faster-whisper,https://github.com/SYSTRAN/faster-whisper,619594221564e7928c830db85773aa407a047dcc
+P50,07_配音字幕与口型,Subtitle Edit,让字幕的断句贴合人说话的节奏,,38,1,桌面软件源码,源码已解压。如需操作界面，先确认本机安装情况或准备发行版。,源码/07_配音字幕与口型/50_subtitleedit,https://github.com/SubtitleEdit/subtitleedit,451d6b18d72ee7166f239fc6f681d39c5632c6ef
+P51,07_配音字幕与口型,Qwen3-TTS,比较两种中文讲解语气,,40,0,需模型或环境,已解压程序源码。权重、驱动和运行依赖要另行核对，未自动启动推理。,源码/07_配音字幕与口型/51_Qwen3-TTS,https://github.com/QwenLM/Qwen3-TTS,022e286b98fbec7e1e916cb940cdf532cd9f488e
+P52,08_AI画面生成,ComfyUI,把图像生成的步骤保存下来,,41,0,需模型或环境,已解压程序源码。权重、驱动和运行依赖要另行核对，未自动启动推理。,源码/08_AI画面生成/52_ComfyUI,https://github.com/Comfy-Org/ComfyUI,cf82f2ac9899a04303c1b7cdbbfb17e5c74d0733
+P53,08_AI画面生成,Diffusers,固定构图，批量试三种画风,,42,4,需模型或环境,已解压程序源码。权重、驱动和运行依赖要另行核对，未自动启动推理。,源码/08_AI画面生成/53_diffusers,https://github.com/huggingface/diffusers,c15a6b0ebf732d8e2aa43784943769f1b8b14670
+P54,08_AI画面生成,Wan2.1,给讲解补一小段环境镜头,,43,0,需模型或环境,已解压程序源码。权重、驱动和运行依赖要另行核对，未自动启动推理。,源码/08_AI画面生成/54_Wan2.1,https://github.com/Wan-Video/Wan2.1,9737cba9c1c3c4d04b33fcad41c111989865d315
+P55,09_配套引擎与旧版,OpenCut Classic,试用经典版的素材导入与剪辑,,34,0,源码已下载,已解压源码，单独运行前请查看本项目的构建和依赖说明。,源码/09_配套引擎与旧版/55_opencut-classic,https://github.com/OpenCut-app/opencut-classic,cf5e79e919144200294fb9fed22a222592a0aeea
+P56,09_配套引擎与旧版,Remotion,React 视频渲染，配合 Remocn 和口播项目,22,,84,已装 JS 库,运行环境/web 内已装 remotion 4.0.552。源码版本另行固定。含 Remotion CLI，使用前请核对许可。,源码/09_配套引擎与旧版/56_remotion,https://github.com/remotion-dev/remotion,fb252502fd68475967bfbacca749dda48ad2080a
+P57,09_配套引擎与旧版,GSAP,网页动画的关键帧、缓动和时间轴,,28,0,已装 JS 库,运行环境/web 内已装 gsap 3.15.1。源码版本另行固定。,源码/09_配套引擎与旧版/57_GSAP,https://github.com/greensock/GSAP,5e6c35ff8eedea12d4f229129def635277d8b0f2
+P58,09_配套引擎与旧版,Skia,二维图形绘制与渲染引擎,,28,3,源码已下载,已解压源码，单独运行前请查看本项目的构建和依赖说明。,源码/09_配套引擎与旧版/58_skia,https://github.com/google/skia,c451e57df41f8621ed03fe2c333367b9ce9b445c
+P59,09_配套引擎与旧版,CTranslate2,为语音转写提供模型推理支持,,37,0,已装 Python 库,运行环境/py 内已装 CTranslate2，使用该目录的 Python。,源码/09_配套引擎与旧版/59_CTranslate2,https://github.com/OpenNMT/CTranslate2,af106cd6e425bb3e18ee166805ff469ec8a819a7

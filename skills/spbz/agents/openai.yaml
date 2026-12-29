@@ -1,0 +1,4 @@
+interface:
+  display_name: "SPBZ 视频包装"
+  short_description: "检索工程短视频技能与本机工具，按分镜选择三维、图卡、配音和剪辑流程"
+  default_prompt: "请用 $spbz 查找适合这期工程视频的本机技能，按镜头制作并检查成片。"

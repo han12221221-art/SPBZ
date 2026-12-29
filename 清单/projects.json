@@ -18,7 +18,15 @@
   ],
   "sha256": "c6c0961dda381e89ec2fa72dd09737449c757c21ee32929d6581b572d690fae8",
   "paths": 1,
-  "pack": "63005bf1c13d9425e8b4d3925371b695e6af7d8839bcdbe7a3c64da7f3fc061e"
+  "pack": "63005bf1c13d9425e8b4d3925371b695e6af7d8839bcdbe7a3c64da7f3fc061e",
+  "code": "P01",
+  "location": "源码/02_整片与视频模板/01_explainer-video",
+  "unique": 1,
+  "state": "依赖已配置",
+  "detail": "P01 的项目依赖已装在原源码目录。渲染前需确认浏览器路径。",
+  "test": "把路面、土层和管道独立建模，只移走上面两层。",
+  "unpacked": 1285,
+  "archive_only": 0
  },
  {
   "id": 2,
@@ -45,7 +53,14 @@
   ],
   "sha256": "2f49aade244847a3376240b8e3fe095a9de94defc6efc48b1bbe0ebaa4dd20c5",
   "paths": 31,
-  "pack": "ad05a54a38589c7de757d860e53569bb4c0dea421178282fc4b1a94d959f4f55"
+  "pack": "ad05a54a38589c7de757d860e53569bb4c0dea421178282fc4b1a94d959f4f55",
+  "code": "P02",
+  "location": "源码/02_整片与视频模板/02_hyperframes",
+  "unique": 25,
+  "state": "依赖已配置",
+  "detail": "命令行安装在 运行环境/hyperframes/node_modules/.bin，使用前核对浏览器、字体和渲染依赖。",
+  "unpacked": 12294,
+  "archive_only": 2
  },
  {
   "id": 3,
@@ -66,7 +81,15 @@
   ],
   "sha256": "5eeb51d1b6548bbe3bcb245ad6e974d65fac841e49c1f787d29f838f00e35e5f",
   "paths": 1,
-  "pack": "e9ab6cb52f6f2b8d99cb21c5166e693969d1c543708208604750cc8198570f8c"
+  "pack": "e9ab6cb52f6f2b8d99cb21c5166e693969d1c543708208604750cc8198570f8c",
+  "code": "P03",
+  "location": "源码/01_拆片与分镜/03_GPT-code-video-skills",
+  "unique": 1,
+  "state": "技能已收录",
+  "detail": "可以按编号读取技能。若需调用渲染器、素材或外部服务，先检查该项目要求。",
+  "test": "从授权参考片提取景别、节奏和画面职责，重写工程镜头。",
+  "unpacked": 22,
+  "archive_only": 0
  },
  {
   "id": 4,
@@ -87,7 +110,15 @@
   ],
   "sha256": "45b63966c67169fe2ec1c6d55a1477115258ede4a7d4c092dd45051afc10189a",
   "paths": 1,
-  "pack": "148ffacd806d847592f02532f227e6ca7326e3e20271b2193df808701477f9b5"
+  "pack": "148ffacd806d847592f02532f227e6ca7326e3e20271b2193df808701477f9b5",
+  "code": "P04",
+  "location": "源码/01_拆片与分镜/04_video-spec-builder",
+  "unique": 1,
+  "state": "技能已收录",
+  "detail": "可以按编号读取技能。若需调用渲染器、素材或外部服务，先检查该项目要求。",
+  "test": "将十秒讲稿分成四个镜头，标注动作、时长与验收点。",
+  "unpacked": 33,
+  "archive_only": 0
  },
  {
   "id": 5,
@@ -108,7 +139,15 @@
   ],
   "sha256": "2dffcc7548cf1c4f703a2a5e915e4386aed0cd951b3dca8ba7286b620d7b3b40",
   "paths": 10,
-  "pack": "2b3827a2e434ce58f555ec9850dc235b09c8037990c6fa49a93a88a4cdaa44e0"
+  "pack": "2b3827a2e434ce58f555ec9850dc235b09c8037990c6fa49a93a88a4cdaa44e0",
+  "code": "P05",
+  "location": "源码/04_动效与图文包装/05_motion-skills",
+  "unique": 10,
+  "state": "技能已收录",
+  "detail": "可以按编号读取技能。若需调用渲染器、素材或外部服务，先检查该项目要求。",
+  "test": "让新增根数和新增长度同屏出现，数字从同一参数表读取。",
+  "unpacked": 124,
+  "archive_only": 0
  },
  {
   "id": 6,
@@ -129,7 +168,15 @@
   ],
   "sha256": "689156597eb4596a06073758e3a332a5e271837a6870c28a2ba1402dfab210c3",
   "paths": 1,
-  "pack": "2b4c838e71a22268112560cbf9a932956d1f21d3e8a5c00412a4b030f355af43"
+  "pack": "2b4c838e71a22268112560cbf9a932956d1f21d3e8a5c00412a4b030f355af43",
+  "code": "P06",
+  "location": "源码/02_整片与视频模板/06_video-explainer",
+  "unique": 1,
+  "state": "技能已收录",
+  "detail": "可以按编号读取技能。若需调用渲染器、素材或外部服务，先检查该项目要求。",
+  "test": "把一个误区写成提问、演示和结论三段。",
+  "unpacked": 37,
+  "archive_only": 0
  },
  {
   "id": 7,
@@ -150,7 +197,15 @@
   ],
   "sha256": "452a7fed25e012190bae9041c230ad4480af11fffe655e7e5d0c0f117b12c288",
   "paths": 14,
-  "pack": "4be0db8de61bef3d2f5e5edb939f1fb19603a29f0de1e2be838eeb9949b8dc58"
+  "pack": "4be0db8de61bef3d2f5e5edb939f1fb19603a29f0de1e2be838eeb9949b8dc58",
+  "code": "P07",
+  "location": "源码/02_整片与视频模板/07_html-video",
+  "unique": 14,
+  "state": "技能已收录",
+  "detail": "可以按编号读取技能。若需调用渲染器、素材或外部服务，先检查该项目要求。",
+  "test": "用竖屏模板做一张结算卡，检查手机字号。",
+  "unpacked": 280,
+  "archive_only": 0
  },
  {
   "id": 8,
@@ -172,7 +227,15 @@
   ],
   "sha256": "a4c906888539a4ae221ddac0a4d11390065993ab1ecdbe4b20d81006a9e80aec",
   "paths": 1,
-  "pack": "b7976e4b8781418e1344e8d8f7240cb11e8329d905370112dcc51d291f0644cb"
+  "pack": "b7976e4b8781418e1344e8d8f7240cb11e8329d905370112dcc51d291f0644cb",
+  "code": "P08",
+  "location": "源码/01_拆片与分镜/08_rea-video",
+  "unique": 1,
+  "state": "技能已收录",
+  "detail": "可以按编号读取技能。若需调用渲染器、素材或外部服务，先检查该项目要求。",
+  "test": "标出参考片最明显的三个转折点。",
+  "unpacked": 960,
+  "archive_only": 0
  },
  {
   "id": 9,
@@ -193,7 +256,15 @@
   ],
   "sha256": "35ed5d91343a865503cb87d16269bbfdf1f10b53eac3d7101d8b6cbdb38a005c",
   "paths": 1,
-  "pack": "2316376f914addf5d0eb8b062b60dead06a136611964c4d4d2ea1e5cd63dc3ea"
+  "pack": "2316376f914addf5d0eb8b062b60dead06a136611964c4d4d2ea1e5cd63dc3ea",
+  "code": "P09",
+  "location": "源码/01_拆片与分镜/09_video-shotcraft",
+  "unique": 1,
+  "state": "技能已收录",
+  "detail": "可以按编号读取技能。若需调用渲染器、素材或外部服务，先检查该项目要求。",
+  "test": "对比管口特写与俯视量尺镜头。",
+  "unpacked": 1232,
+  "archive_only": 1
  },
  {
   "id": 10,
@@ -214,7 +285,15 @@
   ],
   "sha256": "8f87d4e8b41ee5fcc6b1c9cacbd70e531dc4c49c8d2d88dffdf15ec6221ac4f1",
   "paths": 141,
-  "pack": "c61e1776048f454e1b04b689fb290eae1cc59e241f758ba30688ec056fd6cf5d"
+  "pack": "c61e1776048f454e1b04b689fb290eae1cc59e241f758ba30688ec056fd6cf5d",
+  "code": "P10",
+  "location": "源码/02_整片与视频模板/10_OpenMontage",
+  "unique": 97,
+  "state": "技能已收录",
+  "detail": "可以按编号读取技能。若需调用渲染器、素材或外部服务，先检查该项目要求。",
+  "test": "把已有旁白、底片和字幕整理为本地剪辑方案。",
+  "unpacked": 2314,
+  "archive_only": 0
  },
  {
   "id": 11,
@@ -235,7 +314,15 @@
   ],
   "sha256": "1644262675f12bb6c3d7a0bcccc5022b506fea45e6ec1cdca835b32fedbc4724",
   "paths": 1,
-  "pack": "65143e2857eacb26c4f35887e6e6c5531dcb146f9679af31dfc5666aebaa736f"
+  "pack": "65143e2857eacb26c4f35887e6e6c5531dcb146f9679af31dfc5666aebaa736f",
+  "code": "P11",
+  "location": "源码/04_动效与图文包装/11_bang-motion",
+  "unique": 1,
+  "state": "技能已收录",
+  "detail": "可以按编号读取技能。若需调用渲染器、素材或外部服务，先检查该项目要求。",
+  "test": "让标题在两秒内分两级出现并停稳。",
+  "unpacked": 94,
+  "archive_only": 0
  },
  {
   "id": 12,
@@ -256,7 +343,15 @@
   ],
   "sha256": "b13a83dac48de8f4041787e365f914645892a257cff5549d26d3caf06a334c37",
   "paths": 5,
-  "pack": "d254f84cbc5979c78a516cba11ca36a7f1a1ed68aa5cebde562bf79e92a75e32"
+  "pack": "d254f84cbc5979c78a516cba11ca36a7f1a1ed68aa5cebde562bf79e92a75e32",
+  "code": "P12",
+  "location": "源码/04_动效与图文包装/12_remocn",
+  "unique": 5,
+  "state": "技能已收录",
+  "detail": "可以按编号读取技能。若需调用渲染器、素材或外部服务，先检查该项目要求。",
+  "test": "做一张手机上可读的上下对比卡。",
+  "unpacked": 7446,
+  "archive_only": 0
  },
  {
   "id": 13,
@@ -282,7 +377,14 @@
    "LICENSE"
   ],
   "sha256": "c3b9036f17299574a835478e37744441292d1d04a9d99a5856b21be95be8aabd",
-  "paths": 0
+  "paths": 0,
+  "code": "P13",
+  "location": "源码/03_三维建模与剖切/13_three.js",
+  "unique": 0,
+  "state": "本机已验证",
+  "detail": "运行环境/web 内已装 three 0.188.0。源码版本另行固定。",
+  "unpacked": 6077,
+  "archive_only": 0
  },
  {
   "id": 14,
@@ -308,7 +410,14 @@
    "LICENSE"
   ],
   "sha256": "7678d635b78efe10083178ce51b1a619228985cb329397cefe26274fc96651e8",
-  "paths": 0
+  "paths": 0,
+  "code": "P14",
+  "location": "源码/04_动效与图文包装/14_motion-canvas",
+  "unique": 0,
+  "state": "已装 JS 库",
+  "detail": "运行环境/web 内已装 @motion-canvas/2d 3.17.2。源码版本另行固定。",
+  "unpacked": 1059,
+  "archive_only": 0
  },
  {
   "id": 15,
@@ -335,7 +444,14 @@
    "LICENSE.community"
   ],
   "sha256": "6136699042e32888ad13889e1af6818a3783a698fa513cb67f2cbd7cdbffd139",
-  "paths": 0
+  "paths": 0,
+  "code": "P15",
+  "location": "源码/04_动效与图文包装/15_manim",
+  "unique": 0,
+  "state": "本机已验证",
+  "detail": "运行环境/py 内已装 Manim Community，使用该目录的 Python。",
+  "unpacked": 1444,
+  "archive_only": 1
  },
  {
   "id": 16,
@@ -356,7 +472,15 @@
   ],
   "sha256": "2ce642a938964fe6c73641a9180037be6d789971c9d5f46827eda24f8713c628",
   "paths": 2,
-  "pack": "e1f6f53bef74dab8dec8b5511bff116454de31beb86044326de68bcee150a1aa"
+  "pack": "e1f6f53bef74dab8dec8b5511bff116454de31beb86044326de68bcee150a1aa",
+  "code": "P16",
+  "location": "源码/07_配音字幕与口型/16_video-podcast-maker",
+  "unique": 2,
+  "state": "技能已收录",
+  "detail": "包含在线服务或配音环节，使用前确认账号、费用与待发送内容。",
+  "test": "将数字与单位转为中文读法，先核对文本。",
+  "unpacked": 32,
+  "archive_only": 0
  },
  {
   "id": 17,
@@ -382,7 +506,14 @@
    "LICENSE"
   ],
   "sha256": "1dab74cb2d45b462de7a0954d72adc81ce7aa3fec771b1b516c7c10bab139635",
-  "paths": 0
+  "paths": 0,
+  "code": "P17",
+  "location": "源码/07_配音字幕与口型/17_edge-tts",
+  "unique": 0,
+  "state": "已装 Python 库",
+  "detail": "运行环境/py 内已装 edge-tts，使用该目录的 Python。配音需要联网，未发送文本。",
+  "unpacked": 54,
+  "archive_only": 0
  },
  {
   "id": 18,
@@ -408,7 +539,14 @@
    "LICENSE"
   ],
   "sha256": "806bd2d12ffbba7ed4bb2641d67957e6cd7b329d71ddc98c15f4603fd0c7f294",
-  "paths": 0
+  "paths": 0,
+  "code": "P18",
+  "location": "源码/07_配音字幕与口型/18_whisper",
+  "unique": 0,
+  "state": "需模型或环境",
+  "detail": "原版 Whisper 源码已留存。离线字幕可以直接用 P49 的本地模型。",
+  "unpacked": 45,
+  "archive_only": 0
  },
  {
   "id": 19,
@@ -429,7 +567,15 @@
    "NOTICE"
   ],
   "sha256": "d986311c82684aa8d7197c7f4ca82d001c0763050ca269c71f5ede913b04a553",
-  "paths": 0
+  "paths": 0,
+  "code": "P19",
+  "location": "源码/07_配音字幕与口型/19_MuseTalk",
+  "unique": 0,
+  "state": "需模型或环境",
+  "detail": "已解压程序源码。权重、驱动和运行依赖要另行核对，未自动启动推理。",
+  "test": "仅用已授权人物和声音核对同步效果。",
+  "unpacked": 101,
+  "archive_only": 0
  },
  {
   "id": 20,
@@ -450,7 +596,15 @@
   ],
   "sha256": "9bf990b1b46f496b893f3638a7dbbcf3497bc4e3ea082b0bf02c836baedb70f3",
   "paths": 1,
-  "pack": "5c395758ad0a3f124883750178f42c57b54a1f18bbfe760e7f42d27b6bab2a73"
+  "pack": "5c395758ad0a3f124883750178f42c57b54a1f18bbfe760e7f42d27b6bab2a73",
+  "code": "P20",
+  "location": "源码/02_整片与视频模板/20_MoneyPrinterTurbo",
+  "unique": 1,
+  "state": "技能已收录",
+  "detail": "包含在线服务或配音环节，使用前确认账号、费用与待发送内容。",
+  "test": "先检查选用素材能否对应同一处工程。",
+  "unpacked": 839,
+  "archive_only": 0
  },
  {
   "id": 21,
@@ -474,7 +628,14 @@
    "COPYING"
   ],
   "sha256": "a259d74a97d1a62bb7ea608d65c1b62baa60231f5000cdb065ec12317673da03",
-  "paths": 0
+  "paths": 0,
+  "code": "P21",
+  "location": "源码/03_三维建模与剖切/21_blender",
+  "unique": 0,
+  "state": "本机已验证",
+  "detail": "Blender 5.3.1 的 bpy 引擎在 运行环境/bpy 中，已验证生成指定长度的圆柱。独立桌面界面未安装。",
+  "unpacked": 21246,
+  "archive_only": 1
  },
  {
   "id": 22,
@@ -498,7 +659,14 @@
    "LICENSE"
   ],
   "sha256": "0c407d24153d6db4c699eb09d6dd01c5e9faaa83a9dfeb969dde45affe88b234",
-  "paths": 0
+  "paths": 0,
+  "code": "P22",
+  "location": "源码/03_三维建模与剖切/22_FreeCAD",
+  "unique": 0,
+  "state": "桌面软件源码",
+  "detail": "源码已解压。如需操作界面，先确认本机安装情况或准备发行版。",
+  "unpacked": 13387,
+  "archive_only": 0
  },
  {
   "id": 23,
@@ -522,7 +690,14 @@
    "COPYING"
   ],
   "sha256": "609230c6344d153c8a43adfb50a3772a71444de9d7825bb76c6d024ece31ff05",
-  "paths": 0
+  "paths": 0,
+  "code": "P23",
+  "location": "源码/03_三维建模与剖切/23_openscad",
+  "unique": 0,
+  "state": "桌面软件源码",
+  "detail": "源码已解压。如需操作界面，先确认本机安装情况或准备发行版。",
+  "unpacked": 3927,
+  "archive_only": 0
  },
  {
   "id": 24,
@@ -546,7 +721,14 @@
    "LICENSE"
   ],
   "sha256": "20aa47e1b1b689ca4e4fc85a93de3614d8f296164c7fabf146593ceb0896f1ba",
-  "paths": 0
+  "paths": 0,
+  "code": "P24",
+  "location": "源码/03_三维建模与剖切/24_react-three-fiber",
+  "unique": 0,
+  "state": "已装 JS 库",
+  "detail": "运行环境/web 内已装 @react-three/fiber 9.8.2。源码版本另行固定。",
+  "unpacked": 234,
+  "archive_only": 0
  },
  {
   "id": 25,
@@ -572,7 +754,14 @@
   ],
   "sha256": "6a1a7dcd1b32e7ed374444fbc8aa3ebe69f165d59045437ca6450d10de69b084",
   "paths": 4,
-  "pack": "b7057281cea66e721ac3f9d70a7d5aa15117154dba22e1d3e046be80ec57ff88"
+  "pack": "b7057281cea66e721ac3f9d70a7d5aa15117154dba22e1d3e046be80ec57ff88",
+  "code": "P25",
+  "location": "源码/03_三维建模与剖切/25_Babylon.js",
+  "unique": 4,
+  "state": "已装 JS 库",
+  "detail": "运行环境/web 内已装 @babylonjs/core 9.40.0。源码版本另行固定。",
+  "unpacked": 10367,
+  "archive_only": 0
  },
  {
   "id": 26,
@@ -597,7 +786,14 @@
    "LICENSE.txt"
   ],
   "sha256": "a4cbe6e434f78e0ed54a8295f163ec9f3b0c6ac52c1ff25c9558ed834907cff4",
-  "paths": 0
+  "paths": 0,
+  "code": "P26",
+  "location": "源码/03_三维建模与剖切/26_godot",
+  "unique": 0,
+  "state": "桌面软件源码",
+  "detail": "源码已解压。如需操作界面，先确认本机安装情况或准备发行版。",
+  "unpacked": 14498,
+  "archive_only": 0
  },
  {
   "id": 27,
@@ -621,7 +817,14 @@
    "LICENSE.md"
   ],
   "sha256": "5b62936ef276882a533ad7fbb5c57db32c3b6c280662e7d45b7fc7de74caebf2",
-  "paths": 0
+  "paths": 0,
+  "code": "P27",
+  "location": "源码/03_三维建模与剖切/27_cesium",
+  "unique": 0,
+  "state": "已装 JS 库",
+  "detail": "运行环境/web 内已装 cesium 1.148.1。源码版本另行固定。",
+  "unpacked": 6016,
+  "archive_only": 0
  },
  {
   "id": 28,
@@ -645,7 +848,14 @@
    "LICENSE.md"
   ],
   "sha256": "8c6526cb7d00aee538390ed831be67cfb9e93953ce4fef2ee33e372225e5a446",
-  "paths": 0
+  "paths": 0,
+  "code": "P28",
+  "location": "源码/04_动效与图文包装/28_anime",
+  "unique": 0,
+  "state": "已装 JS 库",
+  "detail": "运行环境/web 内已装 animejs 5.1.0。源码版本另行固定。",
+  "unpacked": 546,
+  "archive_only": 0
  },
  {
   "id": 29,
@@ -670,7 +880,14 @@
   ],
   "sha256": "72deda0bf5f5ce49f0692d1a4c62c46de115d6c1d60d3e2294140f89f4403a1d",
   "paths": 2,
-  "pack": "a33a06c27ecca3a4dbf06b233ab1eb28313fc1088c5d89521ee3890aee298743"
+  "pack": "a33a06c27ecca3a4dbf06b233ab1eb28313fc1088c5d89521ee3890aee298743",
+  "code": "P29",
+  "location": "源码/04_动效与图文包装/29_motion",
+  "unique": 2,
+  "state": "已装 JS 库",
+  "detail": "运行环境/web 内已装 motion 15.0.3。源码版本另行固定。",
+  "unpacked": 3699,
+  "archive_only": 0
  },
  {
   "id": 30,
@@ -694,7 +911,14 @@
    "LICENSE.md"
   ],
   "sha256": "b9370fba53913c783509cacd3848b110cbd1cf7a51de949da347483414b7272d",
-  "paths": 0
+  "paths": 0,
+  "code": "P30",
+  "location": "源码/04_动效与图文包装/30_lottie-web",
+  "unique": 0,
+  "state": "已装 JS 库",
+  "detail": "运行环境/web 内已装 lottie-web 5.13.0。源码版本另行固定。",
+  "unpacked": 337,
+  "archive_only": 0
  },
  {
   "id": 31,
@@ -719,7 +943,14 @@
   ],
   "sha256": "4fa507831d079437c1f71cf53c839b152f55b22a947935adda6de840f4eaa049",
   "paths": 1,
-  "pack": "fad6b31f5f30743d1eca96f3f2c903b4384e1663dfe9d72a349e2845b2d881c4"
+  "pack": "fad6b31f5f30743d1eca96f3f2c903b4384e1663dfe9d72a349e2845b2d881c4",
+  "code": "P31",
+  "location": "源码/04_动效与图文包装/31_pixijs",
+  "unique": 1,
+  "state": "已装 JS 库",
+  "detail": "运行环境/web 内已装 pixi.js 8.24.0。源码版本另行固定。",
+  "unpacked": 3940,
+  "archive_only": 0
  },
  {
   "id": 32,
@@ -744,7 +975,14 @@
   ],
   "sha256": "4d6d4c1783af7c84a65ca103e3b9599291d65fc22e569650760fc136192f862d",
   "paths": 1,
-  "pack": "f84eca1be81d94c67bde501d2d0d4eb61c80578c742706377ad05770eab8f361"
+  "pack": "f84eca1be81d94c67bde501d2d0d4eb61c80578c742706377ad05770eab8f361",
+  "code": "P32",
+  "location": "源码/04_动效与图文包装/32_fabric.js",
+  "unique": 1,
+  "state": "已装 JS 库",
+  "detail": "运行环境/web 内已装 fabric 7.4.0。源码版本另行固定。",
+  "unpacked": 2015,
+  "archive_only": 1
  },
  {
   "id": 33,
@@ -768,7 +1006,14 @@
    "LICENSE"
   ],
   "sha256": "3a1ad6b900ab1de8c604b521e7c53db3e9a62c00745e789e2e15ecc02719e969",
-  "paths": 0
+  "paths": 0,
+  "code": "P33",
+  "location": "源码/04_动效与图文包装/33_konva",
+  "unique": 0,
+  "state": "已装 JS 库",
+  "detail": "运行环境/web 内已装 konva 10.14.0。源码版本另行固定。",
+  "unpacked": 173,
+  "archive_only": 0
  },
  {
   "id": 34,
@@ -792,7 +1037,14 @@
    "LICENSE"
   ],
   "sha256": "60ad6b7b6ecfa4c1aa07b496920cdc322cd43929f15d5538fde155c5651eb7d8",
-  "paths": 0
+  "paths": 0,
+  "code": "P34",
+  "location": "源码/05_流程与数据图表/34_excalidraw",
+  "unique": 0,
+  "state": "已装 JS 库",
+  "detail": "运行环境/web 内已装 @excalidraw/excalidraw 0.18.1。源码版本另行固定。这里安装的是可嵌入的绘图库。",
+  "unpacked": 1483,
+  "archive_only": 0
  },
  {
   "id": 35,
@@ -816,7 +1068,14 @@
    "LICENSE"
   ],
   "sha256": "fe680515cca802aef921aaaf64e51618bd475f0520938314f9060e808b2bf67d",
-  "paths": 0
+  "paths": 0,
+  "code": "P35",
+  "location": "源码/05_流程与数据图表/35_drawio",
+  "unique": 0,
+  "state": "桌面软件源码",
+  "detail": "源码已解压。如需操作界面，先确认本机安装情况或准备发行版。",
+  "unpacked": 3351,
+  "archive_only": 0
  },
  {
   "id": 36,
@@ -841,7 +1100,14 @@
   ],
   "sha256": "ca7941d081b82be6c04f5fcd195679e89f41e6b0aa1c092c5050cbc3755558ba",
   "paths": 6,
-  "pack": "8a120c06d603cecf55e3b3475f28b8f659c9b4cf1a430e958d3f99eb9d7b9566"
+  "pack": "8a120c06d603cecf55e3b3475f28b8f659c9b4cf1a430e958d3f99eb9d7b9566",
+  "code": "P36",
+  "location": "源码/05_流程与数据图表/36_mermaid",
+  "unique": 6,
+  "state": "已装 JS 库",
+  "detail": "运行环境/web 内已装 mermaid 13.0.0。源码版本另行固定。",
+  "unpacked": 17427,
+  "archive_only": 0
  },
  {
   "id": 37,
@@ -866,7 +1132,14 @@
    "NOTICE"
   ],
   "sha256": "6ff88367bfeda7d51a4a4f2b7eaa23090ddbd048bf4c8278ca34426577c16f26",
-  "paths": 0
+  "paths": 0,
+  "code": "P37",
+  "location": "源码/05_流程与数据图表/37_echarts",
+  "unique": 0,
+  "state": "本机已验证",
+  "detail": "运行环境/web 内已装 echarts 6.1.0。源码版本另行固定。",
+  "unpacked": 2199,
+  "archive_only": 0
  },
  {
   "id": 38,
@@ -890,7 +1163,14 @@
    "LICENSE.md"
   ],
   "sha256": "6466165ee77f0de1892e4276c80d7eef3583456dc224913fb1c66dd1a7d6e55e",
-  "paths": 0
+  "paths": 0,
+  "code": "P38",
+  "location": "源码/05_流程与数据图表/38_Chart.js",
+  "unique": 0,
+  "state": "已装 JS 库",
+  "detail": "运行环境/web 内已装 chart.js 4.6.4。源码版本另行固定。",
+  "unpacked": 1914,
+  "archive_only": 0
  },
  {
   "id": 39,
@@ -914,7 +1194,14 @@
    "LICENSE"
   ],
   "sha256": "9c51e089abe19de5852980d922f78e3b2a6c785ebada5f47f44149f5140b553d",
-  "paths": 0
+  "paths": 0,
+  "code": "P39",
+  "location": "源码/05_流程与数据图表/39_d3",
+  "unique": 0,
+  "state": "已装 JS 库",
+  "detail": "运行环境/web 内已装 d3 7.9.2。源码版本另行固定。",
+  "unpacked": 175,
+  "archive_only": 0
  },
  {
   "id": 40,
@@ -938,7 +1225,14 @@
    "LICENSE"
   ],
   "sha256": "c27dc3e28c9c4d8e2c0895724b2e35405b92181864b417bd989a5d154427141f",
-  "paths": 0
+  "paths": 0,
+  "code": "P40",
+  "location": "源码/05_流程与数据图表/40_xyflow",
+  "unique": 0,
+  "state": "已装 JS 库",
+  "detail": "运行环境/web 内已装 @xyflow/react 13.1.0。源码版本另行固定。",
+  "unpacked": 1121,
+  "archive_only": 0
  },
  {
   "id": 41,
@@ -962,7 +1256,14 @@
    "LICENSE"
   ],
   "sha256": "3d4f9b9547ffb25c2c23980091b238e9703cfba9e22645c8f07e9dfd5303303b",
-  "paths": 0
+  "paths": 0,
+  "code": "P41",
+  "location": "源码/05_流程与数据图表/41_rough",
+  "unique": 0,
+  "state": "已装 JS 库",
+  "detail": "运行环境/web 内已装 roughjs 4.6.6。源码版本另行固定。",
+  "unpacked": 79,
+  "archive_only": 0
  },
  {
   "id": 42,
@@ -990,7 +1291,14 @@
    "LICENSE.md"
   ],
   "sha256": "2f8f9f3594f21333fea05968cf5f72d338053f94a7ab9cece49922e8dcfe9307",
-  "paths": 0
+  "paths": 0,
+  "code": "P42",
+  "location": "源码/06_剪辑录屏与导出/42_FFmpeg",
+  "unique": 0,
+  "state": "本机已验证",
+  "detail": "已使用系统 FFmpeg 和 FFprobe 验证 H.264 编码、帧数和尺寸。",
+  "unpacked": 12950,
+  "archive_only": 0
  },
  {
   "id": 43,
@@ -1014,7 +1322,14 @@
    "LICENCE.txt"
   ],
   "sha256": "a37377912cb6aad9a884cb7218b75c804726baf6a54184fb72217d9c93163624",
-  "paths": 0
+  "paths": 0,
+  "code": "P43",
+  "location": "源码/06_剪辑录屏与导出/43_moviepy",
+  "unique": 0,
+  "state": "本机已验证",
+  "detail": "运行环境/py 内已装 MoviePy，使用该目录的 Python。",
+  "unpacked": 426,
+  "archive_only": 0
  },
  {
   "id": 44,
@@ -1038,7 +1353,14 @@
    "COPYING"
   ],
   "sha256": "4cf853357521b6e77e4bcfbd113290cb4a72091aba850c973abdceb1ca30a10b",
-  "paths": 0
+  "paths": 0,
+  "code": "P44",
+  "location": "源码/06_剪辑录屏与导出/44_obs-studio",
+  "unique": 0,
+  "state": "桌面软件源码",
+  "detail": "源码已解压。如需操作界面，先确认本机安装情况或准备发行版。",
+  "unpacked": 5279,
+  "archive_only": 7
  },
  {
   "id": 45,
@@ -1062,7 +1384,14 @@
    "LICENSE"
   ],
   "sha256": "9b556bd82674b0428b182cd64670e3790d1b53ca01d92de84f7d27d2647b7738",
-  "paths": 0
+  "paths": 0,
+  "code": "P45",
+  "location": "源码/06_剪辑录屏与导出/45_lossless-cut",
+  "unique": 0,
+  "state": "桌面软件源码",
+  "detail": "源码已解压。如需操作界面，先确认本机安装情况或准备发行版。",
+  "unpacked": 400,
+  "archive_only": 0
  },
  {
   "id": 46,
@@ -1087,7 +1416,14 @@
    "LICENSE"
   ],
   "sha256": "be14051420377238074a0efef85a3d18291b6bd7256f578cc11e109a71cf1eac",
-  "paths": 0
+  "paths": 0,
+  "code": "P46",
+  "location": "源码/06_剪辑录屏与导出/46_HandBrake",
+  "unique": 0,
+  "state": "桌面软件源码",
+  "detail": "源码已解压。如需操作界面，先确认本机安装情况或准备发行版。",
+  "unpacked": 2404,
+  "archive_only": 0
  },
  {
   "id": 47,
@@ -1111,7 +1447,14 @@
    "LICENSE"
   ],
   "sha256": "a5307af227ea28756c8a27ef3503ef70090f0e133373ca844d410c35ea609e79",
-  "paths": 0
+  "paths": 0,
+  "code": "P47",
+  "location": "源码/06_剪辑录屏与导出/47_editor",
+  "unique": 0,
+  "state": "源码已下载",
+  "detail": "已解压源码，单独运行前请查看本项目的构建和依赖说明。",
+  "unpacked": 130,
+  "archive_only": 0
  },
  {
   "id": 48,
@@ -1136,7 +1479,14 @@
    "LICENSE"
   ],
   "sha256": "ad0efa308912b451f009cf8dc37864b9237a2f6dc406726a9c2c7cebb8f48b4a",
-  "paths": 0
+  "paths": 0,
+  "code": "P48",
+  "location": "源码/06_剪辑录屏与导出/48_opencv",
+  "unique": 0,
+  "state": "本机已验证",
+  "detail": "运行环境/py 内已装 OpenCV，使用该目录的 Python。",
+  "unpacked": 7508,
+  "archive_only": 0
  },
  {
   "id": 49,
@@ -1160,7 +1510,14 @@
    "LICENSE"
   ],
   "sha256": "46cb9c1ed66fd24b93932163bfe72e079c7721ab3020a15a701f8f158c9ae372",
-  "paths": 0
+  "paths": 0,
+  "code": "P49",
+  "location": "源码/07_配音字幕与口型/49_faster-whisper",
+  "unique": 0,
+  "state": "本机已验证",
+  "detail": "运行环境/py 内已装 faster-whisper，使用该目录的 Python。多语种 base 模型已离线加载测试，路径为 运行环境/models/faster-whisper-base。",
+  "unpacked": 40,
+  "archive_only": 0
  },
  {
   "id": 50,
@@ -1185,7 +1542,14 @@
   ],
   "sha256": "15dc0537240f4e3e5d027d8ca3a36c0e93de122210aad67dabad13ad6cd23871",
   "paths": 1,
-  "pack": "eac12a1c246b2ec2e2eeac9c1fcf6ce1afde780aa7bb50809eb144d60c02f17c"
+  "pack": "eac12a1c246b2ec2e2eeac9c1fcf6ce1afde780aa7bb50809eb144d60c02f17c",
+  "code": "P50",
+  "location": "源码/07_配音字幕与口型/50_subtitleedit",
+  "unique": 1,
+  "state": "桌面软件源码",
+  "detail": "源码已解压。如需操作界面，先确认本机安装情况或准备发行版。",
+  "unpacked": 6447,
+  "archive_only": 0
  },
  {
   "id": 51,
@@ -1209,7 +1573,14 @@
    "LICENSE"
   ],
   "sha256": "05292fe5ac92491606d58c3add48edf1b0ea461eaf3b2f056b4d2c693f5ce4a4",
-  "paths": 0
+  "paths": 0,
+  "code": "P51",
+  "location": "源码/07_配音字幕与口型/51_Qwen3-TTS",
+  "unique": 0,
+  "state": "需模型或环境",
+  "detail": "已解压程序源码。权重、驱动和运行依赖要另行核对，未自动启动推理。",
+  "unpacked": 37,
+  "archive_only": 0
  },
  {
   "id": 52,
@@ -1233,7 +1604,14 @@
    "LICENSE"
   ],
   "sha256": "b86d6de0d0a5df14f95ba5896513b4328dea5154de03ae14e2136f7b8b12150d",
-  "paths": 0
+  "paths": 0,
+  "code": "P52",
+  "location": "源码/08_AI画面生成/52_ComfyUI",
+  "unique": 0,
+  "state": "需模型或环境",
+  "detail": "已解压程序源码。权重、驱动和运行依赖要另行核对，未自动启动推理。",
+  "unpacked": 1423,
+  "archive_only": 0
  },
  {
   "id": 53,
@@ -1258,7 +1636,14 @@
   ],
   "sha256": "0a575c7c41ad115259611d0fa6e0d8838662d3c1fc4762a314f0e1b3f07264c9",
   "paths": 4,
-  "pack": "4cce7d820c487e65357a29843061ed349ffb341c9e88ba66153b00d815d49788"
+  "pack": "4cce7d820c487e65357a29843061ed349ffb341c9e88ba66153b00d815d49788",
+  "code": "P53",
+  "location": "源码/08_AI画面生成/53_diffusers",
+  "unique": 4,
+  "state": "需模型或环境",
+  "detail": "已解压程序源码。权重、驱动和运行依赖要另行核对，未自动启动推理。",
+  "unpacked": 3102,
+  "archive_only": 4
  },
  {
   "id": 54,
@@ -1282,7 +1667,14 @@
    "LICENSE.txt"
   ],
   "sha256": "db2abbadbc0eee4398f7c2fc1494ad2cd64a8a59d9e1258dad816832b7b3418d",
-  "paths": 0
+  "paths": 0,
+  "code": "P54",
+  "location": "源码/08_AI画面生成/54_Wan2.1",
+  "unique": 0,
+  "state": "需模型或环境",
+  "detail": "已解压程序源码。权重、驱动和运行依赖要另行核对，未自动启动推理。",
+  "unpacked": 59,
+  "archive_only": 0
  },
  {
   "id": 55,
@@ -1302,7 +1694,14 @@
    "LICENSE"
   ],
   "sha256": "b99145fec1a6ad25987a1e6e9b554a194c7fdbb05ad68f46dde3137eba0f268b",
-  "paths": 0
+  "paths": 0,
+  "code": "P55",
+  "location": "源码/09_配套引擎与旧版/55_opencut-classic",
+  "unique": 0,
+  "state": "源码已下载",
+  "detail": "已解压源码，单独运行前请查看本项目的构建和依赖说明。",
+  "unpacked": 1128,
+  "archive_only": 0
  },
  {
   "id": 56,
@@ -1323,7 +1722,14 @@
   ],
   "sha256": "e96b065f97ccd82c78eea20c21ef619441d1dc49c8c5d07fc22863409f12b478",
   "paths": 84,
-  "pack": "dcd0de4b57f010fd4f7c8974a4da0ccd4e5b6d6deda507a5b1e5f88b32068d69"
+  "pack": "dcd0de4b57f010fd4f7c8974a4da0ccd4e5b6d6deda507a5b1e5f88b32068d69",
+  "code": "P56",
+  "location": "源码/09_配套引擎与旧版/56_remotion",
+  "unique": 84,
+  "state": "已装 JS 库",
+  "detail": "运行环境/web 内已装 remotion 4.0.552。源码版本另行固定。含 Remotion CLI，使用前请核对许可。",
+  "unpacked": 15550,
+  "archive_only": 30
  },
  {
   "id": 57,
@@ -1341,7 +1747,14 @@
   "count": 180,
   "license_files": [],
   "sha256": "bdde1871311f755f6d92093136e6e75521f7c38557f2b7abd301845c3b875a90",
-  "paths": 0
+  "paths": 0,
+  "code": "P57",
+  "location": "源码/09_配套引擎与旧版/57_GSAP",
+  "unique": 0,
+  "state": "已装 JS 库",
+  "detail": "运行环境/web 内已装 gsap 3.15.1。源码版本另行固定。",
+  "unpacked": 180,
+  "archive_only": 0
  },
  {
   "id": 58,
@@ -1362,7 +1775,14 @@
   ],
   "sha256": "add116fa3abcfdca39fcb723ba9796acca7052f262891196904eb624ba5df557",
   "paths": 3,
-  "pack": "263143d19b2c958697a1dcfacdde649f08dd10447a977dc85260a8c422adb7df"
+  "pack": "263143d19b2c958697a1dcfacdde649f08dd10447a977dc85260a8c422adb7df",
+  "code": "P58",
+  "location": "源码/09_配套引擎与旧版/58_skia",
+  "unique": 3,
+  "state": "源码已下载",
+  "detail": "已解压源码，单独运行前请查看本项目的构建和依赖说明。",
+  "unpacked": 12573,
+  "archive_only": 1
  },
  {
   "id": 59,
@@ -1382,6 +1802,13 @@
    "LICENSE"
   ],
   "sha256": "9a295c21c9022807696f45f2bf80cb0607f1127602aa42d066606032b42fd3fa",
-  "paths": 0
+  "paths": 0,
+  "code": "P59",
+  "location": "源码/09_配套引擎与旧版/59_CTranslate2",
+  "unique": 0,
+  "state": "已装 Python 库",
+  "detail": "运行环境/py 内已装 CTranslate2，使用该目录的 Python。",
+  "unpacked": 743,
+  "archive_only": 0
  }
 ]

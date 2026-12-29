@@ -1,0 +1,268 @@
+﻿技能编号,用途,类别,原名,上游项目,原始路径,相同内容的其他位置数
+S001,三维机械剖切与分层讲解,三维与剖切,explainer-video,doorlessai/explainer-video,源码/02_整片与视频模板/01_explainer-video/skills/explainer-video/SKILL.md,0
+S002,口播字幕叠加,配音与字幕,captions-overlay,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/.agents/skills/captions-overlay/SKILL.md,1
+S003,更新日志视频,整片与模板,changelog-video,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/.agents/skills/changelog-video/SKILL.md,1
+S004,按动作曲线剪辑,动效与包装,cut-the-curve,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/.agents/skills/cut-the-curve/SKILL.md,1
+S005,画面运动原则,动效与包装,motion-doctrine,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/.agents/skills/motion-doctrine/SKILL.md,1
+S006,放大光标演示,动效与包装,oversized-cursor,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/.agents/skills/oversized-cursor/SKILL.md,1
+S007,镜头衔接与转场,动效与包装,seam-craft,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/.agents/skills/seam-craft/SKILL.md,1
+S008,章节大标题,动效与包装,canopy-part-title,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/registry/blocks/canopy-part-title/SKILL.md,0
+S009,代码切片标题,动效与包装,code-slice-hero,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/registry/blocks/code-slice-hero/SKILL.md,0
+S010,立方体轮播,动效与包装,cuboid-carousel,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/registry/blocks/cuboid-carousel/SKILL.md,0
+S011,环绕镜头序列,动效与包装,frost-sequence-camera-orbit,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/registry/blocks/frost-sequence-camera-orbit/SKILL.md,0
+S012,玻璃碎片标题,动效与包装,glass-shard-title,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/registry/blocks/glass-shard-title/SKILL.md,0
+S013,环绕卡片,动效与包装,orbit-card,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/registry/blocks/orbit-card/SKILL.md,0
+S014,线框穿梭标题,动效与包装,wireframe-portal-title,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/registry/blocks/wireframe-portal-title/SKILL.md,0
+S015,注册表命令测试样例,开发与维护,registry-pinned-command,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/scripts/fixtures/registry-pinned-command/SKILL.md,0
+S016,年度回顾卡片,整片与模板,agent-wrapped,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/skills/community/agent-wrapped/SKILL.md,0
+S017,Figma 设计接入,整片与模板,figma,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/skills/figma/SKILL.md,0
+S018,网页视频命令行,整片与模板,hyperframes-cli,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/skills/hyperframes-cli/SKILL.md,0
+S019,素材与组件注册表,整片与模板,hyperframes-registry,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/skills/hyperframes-registry/SKILL.md,0
+S020,网页动画合成与渲染,整片与模板,hyperframes,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/skills/hyperframes/SKILL.md,0
+S021,媒体素材处理,剪辑与交付,media-use,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/skills/media-use/SKILL.md,0
+S022,Remotion 转网页视频,整片与模板,remotion-to-hyperframes,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/skills/remotion-to-hyperframes/SKILL.md,0
+S023,参考片拆解,拆片与分镜,reverse-any-video,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/skills/reverse-any-video/SKILL.md,0
+S024,幻灯片转视频,整片与模板,slideshow,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/skills/slideshow/SKILL.md,0
+S025,提取参考画面风格,拆片与分镜,style-sampling,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/skills/style-sampling/SKILL.md,0
+S026,HyperFrames 文档查询,整片与模板,hyperframes-docs,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/docs/skill.md,0
+S027,参考视频分析与代码视频,拆片与分镜,video-code-studio,zhenbai123/GPT-code-video-skills,源码/01_拆片与分镜/03_GPT-code-video-skills/SKILL.md,0
+S028,口播稿转分镜表,拆片与分镜,video-spec-builder,feicaiclub/video-spec-builder,源码/01_拆片与分镜/04_video-spec-builder/SKILL.md,0
+S029,计数卡与信息图,数据与图解,animated-infographic,iart-ai/motion-skills,源码/04_动效与图文包装/05_motion-skills/skills/animated-infographic/SKILL.md,0
+S030,动画运动规律,动效与包装,animation-principles,iart-ai/motion-skills,源码/04_动效与图文包装/05_motion-skills/skills/animation-principles/SKILL.md,0
+S031,动态图表与数字变化,数据与图解,chart-animation,iart-ai/motion-skills,源码/04_动效与图文包装/05_motion-skills/skills/chart-animation/SKILL.md,0
+S032,二维讲解动画,动效与包装,explainer-video,iart-ai/motion-skills,源码/04_动效与图文包装/05_motion-skills/skills/explainer-video/SKILL.md,0
+S033,JavaScript 动效,动效与包装,javascript-animation,iart-ai/motion-skills,源码/04_动效与图文包装/05_motion-skills/skills/javascript-animation/SKILL.md,0
+S034,人物条与底部信息栏,动效与包装,lower-thirds,iart-ai/motion-skills,源码/04_动效与图文包装/05_motion-skills/skills/lower-thirds/SKILL.md,0
+S035,动效美术指导,动效与包装,motion-art-direction,iart-ai/motion-skills,源码/04_动效与图文包装/05_motion-skills/skills/motion-art-direction/SKILL.md,0
+S036,Remotion 动效制作,动效与包装,remotion-video,iart-ai/motion-skills,源码/04_动效与图文包装/05_motion-skills/skills/remotion-video/SKILL.md,0
+S037,项目发布短片,动效与包装,repo-launch-video,iart-ai/motion-skills,源码/04_动效与图文包装/05_motion-skills/skills/repo-launch-video/SKILL.md,0
+S038,口播补画面,动效与包装,talking-head-b-roll,iart-ai/motion-skills,源码/04_动效与图文包装/05_motion-skills/skills/talking-head-b-roll/SKILL.md,0
+S039,短时长讲解片,整片与模板,video-explainer,petergyang/video-explainer,源码/02_整片与视频模板/06_video-explainer/skills/video-explainer/SKILL.md,0
+S040,粗体海报,动效与包装,frame-bold-poster,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-bold-poster/SKILL.md,0
+S041,醒目标题,动效与包装,frame-bold-signal,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-bold-signal/SKILL.md,0
+S042,极简搭建过程,动效与包装,frame-build-minimal,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-build-minimal/SKILL.md,0
+S043,创意电光标题,动效与包装,frame-creative-voltage,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-creative-voltage/SKILL.md,0
+S044,新闻数据图表,数据与图解,frame-data-chart-nyt,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-data-chart-nyt/SKILL.md,0
+S045,数字滚动卡片,数据与图解,frame-data-rollup,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-data-rollup/SKILL.md,0
+S046,电子风标题,动效与包装,frame-electric-studio,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-electric-studio/SKILL.md,0
+S047,故障风标题,动效与包装,frame-glitch-title,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-glitch-title/SKILL.md,0
+S048,电影漏光转场,动效与包装,frame-light-leak-cinema,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-light-leak-cinema/SKILL.md,0
+S049,流动背景开场,动效与包装,frame-liquid-bg-hero,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-liquid-bg-hero/SKILL.md,0
+S050,标志片尾,动效与包装,frame-logo-outro,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-logo-outro/SKILL.md,0
+S051,统计大字卡,数据与图解,frame-pentagram-stat,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-pentagram-stat/SKILL.md,0
+S052,自然形态动画,动效与包装,frame-takram-organic,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-takram-organic/SKILL.md,0
+S053,打字光标特效,动效与包装,vfx-text-cursor,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/vfx-text-cursor/SKILL.md,0
+S054,镜头节奏分析,拆片与分镜,rea-video,JuneYaooo/rea-video,源码/01_拆片与分镜/08_rea-video/skills/rea-video/SKILL.md,0
+S055,景别与运镜参考,拆片与分镜,video-shotcraft,Vincentwei1021/video-shotcraft,源码/01_拆片与分镜/09_video-shotcraft/SKILL.md,0
+S056,三维资产生成,三维与剖切,3d-asset-generation,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/3d-asset-generation/SKILL.md,0
+S057,生成音乐,配音与字幕,acestep,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/acestep/SKILL.md,1
+S058,智能体开发,开发与维护,agents,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/agents/SKILL.md,1
+S059,AI 视频生成,AI 与服务,ai-video-gen,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/ai-video-gen/SKILL.md,0
+S060,Atlas 云服务,AI 与服务,atlas-cloud,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/atlas-cloud/SKILL.md,0
+S061,数字人口播,AI 与服务,avatar-video,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/avatar-video/SKILL.md,1
+S062,Azure 语音识别,配音与字幕,azure-speech-to-text,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/azure-speech-to-text/SKILL.md,1
+S063,Azure 语音合成,配音与字幕,azure-text-to-speech,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/azure-text-to-speech/SKILL.md,1
+S064,Mermaid 流程图,数据与图解,beautiful-mermaid,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/beautiful-mermaid/SKILL.md,1
+S065,BFL 图像接口,AI 与服务,bfl-api,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/bfl-api/SKILL.md,1
+S066,Canvas 程序动画,动效与包装,canvas-procedural-animation,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/canvas-procedural-animation/SKILL.md,0
+S067,角色动作检查,动效与包装,character-animation-qa,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/character-animation-qa/SKILL.md,0
+S068,角色骨骼绑定,动效与包装,character-rigging,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/character-rigging/SKILL.md,0
+S069,ComfyUI 节点工作流,AI 与服务,comfyui,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/comfyui/SKILL.md,0
+S070,整片编排,整片与模板,create-video,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/create-video/SKILL.md,1
+S071,D3 数据可视化,数据与图解,d3-viz,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/d3-viz/SKILL.md,0
+S072,通义模型服务,AI 与服务,dashscope,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/dashscope/SKILL.md,0
+S073,豆包配音,配音与字幕,doubao-tts,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/doubao-tts/SKILL.md,0
+S074,ElevenLabs 语音,配音与字幕,elevenlabs,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/elevenlabs/SKILL.md,0
+S075,人像素材处理,AI 与服务,faceswap,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/faceswap/SKILL.md,1
+S076,FFmpeg 音画合成与转码,剪辑与交付,ffmpeg,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/ffmpeg/SKILL.md,1
+S077,Fish Audio 配音,配音与字幕,fish-audio-tts,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/fish-audio-tts/SKILL.md,0
+S078,FLUX 图像生成,AI 与服务,flux-best-practices,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/flux-best-practices/SKILL.md,1
+S079,组件动画,动效与包装,framer-motion,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/framer-motion/SKILL.md,1
+S080,Gemini 多模态服务,AI 与服务,gemini-omni,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/gemini-omni/SKILL.md,0
+S081,Grok 媒体生成,AI 与服务,grok-media,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/grok-media/SKILL.md,0
+S082,GSAP 核心动画,动效与包装,gsap-core,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/gsap-core/SKILL.md,0
+S083,GSAP 框架接入,动效与包装,gsap-frameworks,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/gsap-frameworks/SKILL.md,0
+S084,GSAP 性能优化,动效与包装,gsap-performance,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/gsap-performance/SKILL.md,0
+S085,GSAP 插件,动效与包装,gsap-plugins,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/gsap-plugins/SKILL.md,0
+S086,GSAP 与 React,动效与包装,gsap-react,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/gsap-react/SKILL.md,0
+S087,滚动触发动画,动效与包装,gsap-scrolltrigger,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/gsap-scrolltrigger/SKILL.md,0
+S088,GSAP 时间轴,动效与包装,gsap-timeline,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/gsap-timeline/SKILL.md,0
+S089,GSAP 工具集,动效与包装,gsap-utils,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/gsap-utils/SKILL.md,0
+S090,HeyGen 数字人,AI 与服务,heygen,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/heygen/SKILL.md,1
+S091,HyperFrames 动画,动效与包装,hyperframes-animation,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/hyperframes-animation/SKILL.md,0
+S092,HyperFrames 命令行,整片与模板,hyperframes-cli,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/hyperframes-cli/SKILL.md,0
+S093,HyperFrames 合成原理,整片与模板,hyperframes-core,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/hyperframes-core/SKILL.md,0
+S094,HyperFrames 创意设计,整片与模板,hyperframes-creative,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/hyperframes-creative/SKILL.md,0
+S095,HyperFrames 媒体处理,剪辑与交付,hyperframes-media,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/hyperframes-media/SKILL.md,0
+S096,HyperFrames 素材注册,整片与模板,hyperframes-registry,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/hyperframes-registry/SKILL.md,0
+S097,HyperFrames 整片编排,整片与模板,hyperframes,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/hyperframes/SKILL.md,0
+S098,可灵视频,AI 与服务,kling-official,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/kling-official/SKILL.md,0
+S099,Lottie 矢量动画,动效与包装,lottie-bodymovin,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/lottie-bodymovin/SKILL.md,1
+S100,LTX 视频生成,AI 与服务,ltx2,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/ltx2/SKILL.md,1
+S101,Lyria 音乐,配音与字幕,lyria,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/lyria/SKILL.md,0
+S102,Manim 场景组织,数据与图解,manim-composer,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/manim-composer/SKILL.md,1
+S103,Manim 社区版动画,数据与图解,manimce-best-practices,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/manimce-best-practices/SKILL.md,1
+S104,ManimGL 动画,数据与图解,manimgl-best-practices,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/manimgl-best-practices/SKILL.md,1
+S105,媒体素材处理,剪辑与交付,media-use,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/media-use/SKILL.md,0
+S106,海螺视频,AI 与服务,minimax-h3,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/minimax-h3/SKILL.md,0
+S107,动态图形,动效与包装,motion-graphics,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/motion-graphics/SKILL.md,0
+S108,音乐卡点视频,配音与字幕,music-to-video,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/music-to-video/SKILL.md,0
+S109,配乐制作,配音与字幕,music,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/music/SKILL.md,1
+S110,Pika 视频,AI 与服务,pika-h3-flex,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/pika-h3-flex/SKILL.md,0
+S111,网页录屏,剪辑与交付,playwright-recording,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/playwright-recording/SKILL.md,1
+S112,动作姿势库,动效与包装,pose-library-design,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/pose-library-design/SKILL.md,0
+S113,项目维护 · provider model refresh,开发与维护,provider-model-refresh,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/provider-model-refresh/SKILL.md,0
+S114,项目维护 · provider refresh oct23,开发与维护,provider-refresh-oct23,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/provider-refresh-oct23/SKILL.md,0
+S115,Remotion 制作规范,整片与模板,remotion-best-practices,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/remotion-best-practices/SKILL.md,0
+S116,转为 HyperFrames,整片与模板,remotion-to-hyperframes,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/remotion-to-hyperframes/SKILL.md,0
+S117,Remotion 合成,整片与模板,remotion,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/remotion/SKILL.md,1
+S118,Seedance 2.0 视频,AI 与服务,seedance-2-0,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/seedance-2-0/SKILL.md,0
+S119,Seedance 2.5 视频,AI 与服务,seedance-2-5,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/seedance-2-5/SKILL.md,0
+S120,接口配置,开发与维护,setup-api-key,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/setup-api-key/SKILL.md,1
+S121,音效与拟音,配音与字幕,sound-effects,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/sound-effects/SKILL.md,1
+S122,语音识别转字幕,配音与字幕,speech-to-text,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/speech-to-text/SKILL.md,1
+S123,SVG 角色动画,动效与包装,svg-character-animation,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/svg-character-animation/SKILL.md,0
+S124,模拟屏幕操作,剪辑与交付,synthetic-screen-recording,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/synthetic-screen-recording/SKILL.md,0
+S125,网页视觉样式,整片与模板,tailwind-design-system,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/tailwind-design-system/SKILL.md,1
+S126,文本转语音,配音与字幕,text-to-speech,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/text-to-speech/SKILL.md,0
+S127,三维运动与镜头,三维与剖切,threejs-animation,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/threejs-animation/SKILL.md,1
+S128,三维场景基础,三维与剖切,threejs-fundamentals,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/threejs-fundamentals/SKILL.md,1
+S129,三维几何与管道建模,三维与剖切,threejs-geometry,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/threejs-geometry/SKILL.md,1
+S130,三维交互,三维与剖切,threejs-interaction,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/threejs-interaction/SKILL.md,1
+S131,灯光照明,三维与剖切,threejs-lighting,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/threejs-lighting/SKILL.md,1
+S132,加载模型,三维与剖切,threejs-loaders,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/threejs-loaders/SKILL.md,1
+S133,表面材质,三维与剖切,threejs-materials,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/threejs-materials/SKILL.md,1
+S134,后期效果,三维与剖切,threejs-postprocessing,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/threejs-postprocessing/SKILL.md,1
+S135,着色器,三维与剖切,threejs-shaders,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/threejs-shaders/SKILL.md,1
+S136,贴图纹理,三维与剖切,threejs-textures,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/threejs-textures/SKILL.md,1
+S137,三维环境搭建,三维与剖切,threejs-world-generation,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/threejs-world-generation/SKILL.md,0
+S138,项目维护 · vercel composition patterns,开发与维护,vercel-composition-patterns,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/vercel-composition-patterns/SKILL.md,1
+S139,项目维护 · vercel react best practices,开发与维护,vercel-react-best-practices,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/vercel-react-best-practices/SKILL.md,1
+S140,获取授权视频素材,剪辑与交付,video-download,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/video-download/SKILL.md,1
+S141,视频剪辑,剪辑与交付,video-edit,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/video-edit/SKILL.md,1
+S142,视频处理工具,剪辑与交付,video-toolkit,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/video-toolkit/SKILL.md,1
+S143,视频翻译与字幕,配音与字幕,video-translate,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/video-translate/SKILL.md,1
+S144,视频内容分析,拆片与分镜,video-understand,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/video-understand/SKILL.md,1
+S145,画面风格,动效与包装,visual-style,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/visual-style/SKILL.md,1
+S146,网页设计规范,开发与维护,web-design-guidelines,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/web-design-guidelines/SKILL.md,1
+S147,网页转视频,整片与模板,website-to-video,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/website-to-video/SKILL.md,0
+S148,AI 视频生成,AI 与服务,ai-video-gen,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.claude/skills/ai-video-gen/SKILL.md,0
+S149,D3 数据可视化,数据与图解,d3-viz,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.claude/skills/d3-viz/SKILL.md,0
+S150,ElevenLabs 语音,配音与字幕,elevenlabs,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.claude/skills/elevenlabs/SKILL.md,0
+S151,Remotion 制作规范,整片与模板,remotion-best-practices,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.claude/skills/remotion-best-practices/SKILL.md,0
+S152,文本转语音,配音与字幕,text-to-speech,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.claude/skills/text-to-speech/SKILL.md,0
+S153,文字动效与片头,动效与包装,bang-motion,bangtutorial/bang-motion,源码/04_动效与图文包装/11_bang-motion/SKILL.md,0
+S154,添加 Remocn 组件,动效与包装,add,Remocn/remocn,源码/04_动效与图文包装/12_remocn/plugins/remocn/skills/add/SKILL.md,0
+S155,版本变更,开发与维护,changelog,Remocn/remocn,源码/04_动效与图文包装/12_remocn/plugins/remocn/skills/changelog/SKILL.md,0
+S156,Remocn 组件库,动效与包装,remocn,Remocn/remocn,源码/04_动效与图文包装/12_remocn/plugins/remocn/skills/remocn/SKILL.md,0
+S157,组件环境准备,动效与包装,setup,Remocn/remocn,源码/04_动效与图文包装/12_remocn/plugins/remocn/skills/setup/SKILL.md,0
+S158,组件视频制作,动效与包装,video,Remocn/remocn,源码/04_动效与图文包装/12_remocn/plugins/remocn/skills/video/SKILL.md,0
+S159,分镜与口播导演,拆片与分镜,video-director,Agents365-ai/video-podcast-maker,源码/07_配音字幕与口型/16_video-podcast-maker/skills/video-director/SKILL.md,0
+S160,轻量口播制作,配音与字幕,video-podcast-maker-lite,Agents365-ai/video-podcast-maker,源码/07_配音字幕与口型/16_video-podcast-maker/skills/video-podcast-maker-lite/SKILL.md,0
+S161,素材拼接成片,整片与模板,moneyprinterturbo-video,harry0703/MoneyPrinterTurbo,源码/02_整片与视频模板/20_MoneyPrinterTurbo/docs/skill/SKILL.md,0
+S162,项目维护 · code review,开发与维护,code-review,BabylonJS/Babylon.js,源码/03_三维建模与剖切/25_Babylon.js/.github/skills/code-review/SKILL.md,0
+S163,项目维护 · create pr,开发与维护,create-pr,BabylonJS/Babylon.js,源码/03_三维建模与剖切/25_Babylon.js/.github/skills/create-pr/SKILL.md,0
+S164,项目维护 · monitor pr,开发与维护,monitor-pr,BabylonJS/Babylon.js,源码/03_三维建模与剖切/25_Babylon.js/.github/skills/monitor-pr/SKILL.md,0
+S165,项目维护 · porting tools to fluent,开发与维护,porting-tools-to-fluent,BabylonJS/Babylon.js,源码/03_三维建模与剖切/25_Babylon.js/.github/skills/porting-tools-to-fluent/SKILL.md,0
+S166,项目维护 · fix,开发与维护,fix,motiondivision/motion,源码/04_动效与图文包装/29_motion/.agents/skills/fix/SKILL.md,0
+S167,项目维护 · improve,开发与维护,improve,motiondivision/motion,源码/04_动效与图文包装/29_motion/.agents/skills/improve/SKILL.md,0
+S168,PixiJS 二维绘制,动效与包装,pixijs,pixijs/pixijs,源码/04_动效与图文包装/31_pixijs/skills/pixijs/SKILL.md,0
+S169,项目维护 · fabricjs open pr,开发与维护,fabricjs-open-pr,fabricjs/fabric.js,源码/04_动效与图文包装/32_fabric.js/.agents/skills/fabricjs-open-pr/SKILL.md,0
+S170,项目维护 · migrate pr v13,开发与维护,migrate-pr-v13,mermaid-js/mermaid,源码/05_流程与数据图表/36_mermaid/.agents/skills/migrate-pr-v13/SKILL.md,0
+S171,项目维护 · review pr,开发与维护,review-pr,mermaid-js/mermaid,源码/05_流程与数据图表/36_mermaid/.agents/skills/review-pr/SKILL.md,0
+S172,项目维护 · migrate pr v13,开发与维护,migrate-pr-v13,mermaid-js/mermaid,源码/05_流程与数据图表/36_mermaid/.claude/skills/migrate-pr-v13/SKILL.md,0
+S173,项目维护 · port diagram v13,开发与维护,port-diagram-v13,mermaid-js/mermaid,源码/05_流程与数据图表/36_mermaid/.claude/skills/port-diagram-v13/SKILL.md,0
+S174,项目维护 · pr perf review,开发与维护,pr-perf-review,mermaid-js/mermaid,源码/05_流程与数据图表/36_mermaid/.claude/skills/pr-perf-review/SKILL.md,0
+S175,项目维护 · review pr,开发与维护,review-pr,mermaid-js/mermaid,源码/05_流程与数据图表/36_mermaid/.claude/skills/review-pr/SKILL.md,0
+S176,项目维护 · subtitleedit ai contributor guidelines,开发与维护,subtitleedit-ai-contributor-guidelines,SubtitleEdit/subtitleedit,源码/07_配音字幕与口型/50_subtitleedit/.github/skills/subtitleedit-ai-contributor-guidelines/SKILL.md,0
+S177,项目维护 · custom blocks,开发与维护,custom-blocks,huggingface/diffusers,源码/08_AI画面生成/53_diffusers/.ai/skills/custom-blocks/SKILL.md,0
+S178,Diffusers 生成命令行,AI 与服务,diffusers-cli,huggingface/diffusers,源码/08_AI画面生成/53_diffusers/.ai/skills/diffusers-cli/SKILL.md,0
+S179,项目维护 · model integration,开发与维护,model-integration,huggingface/diffusers,源码/08_AI画面生成/53_diffusers/.ai/skills/model-integration/SKILL.md,0
+S180,项目维护 · self review,开发与维护,self-review,huggingface/diffusers,源码/08_AI画面生成/53_diffusers/.ai/skills/self-review/SKILL.md,0
+S181,项目维护 · accept web renderer prs,开发与维护,accept-web-renderer-prs,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/accept-web-renderer-prs/SKILL.md,0
+S182,项目维护 · add bug,开发与维护,add-bug,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/add-bug/SKILL.md,0
+S183,项目维护 · add cli option,开发与维护,add-cli-option,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/add-cli-option/SKILL.md,0
+S184,项目维护 · add effect,开发与维护,add-effect,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/add-effect/SKILL.md,0
+S185,项目维护 · add expert,开发与维护,add-expert,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/add-expert/SKILL.md,0
+S186,项目维护 · add new package,开发与维护,add-new-package,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/add-new-package/SKILL.md,0
+S187,项目维护 · add sfx,开发与维护,add-sfx,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/add-sfx/SKILL.md,0
+S188,项目维护 · add webcodecs bug,开发与维护,add-webcodecs-bug,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/add-webcodecs-bug/SKILL.md,0
+S189,项目维护 · canvas capture extension,开发与维护,canvas-capture-extension,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/canvas-capture-extension/SKILL.md,0
+S190,项目维护 · checkout,开发与维护,checkout,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/checkout/SKILL.md,0
+S191,项目维护 · convert,开发与维护,convert,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/convert/SKILL.md,0
+S192,项目维护 · deprecate api,开发与维护,deprecate-api,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/deprecate-api/SKILL.md,0
+S193,项目维护 · docs demo,开发与维护,docs-demo,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/docs-demo/SKILL.md,0
+S194,项目维护 · docs,开发与维护,docs,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/docs/SKILL.md,0
+S195,项目维护 · experts,开发与维护,experts,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/experts/SKILL.md,0
+S196,项目维护 · find unplanned issues,开发与维护,find-unplanned-issues,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/find-unplanned-issues/SKILL.md,0
+S197,项目维护 · fix dependabot,开发与维护,fix-dependabot,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/fix-dependabot/SKILL.md,0
+S198,项目维护 · fix root cause,开发与维护,fix-root-cause,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/fix-root-cause/SKILL.md,0
+S199,项目维护 · flake,开发与维护,flake,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/flake/SKILL.md,0
+S200,项目维护 · formatting,开发与维护,formatting,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/formatting/SKILL.md,0
+S201,项目维护 · gh stack,开发与维护,gh-stack,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/gh-stack/SKILL.md,0
+S202,项目维护 · homepage video assets,开发与维护,homepage-video-assets,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/homepage-video-assets/SKILL.md,0
+S203,项目维护 · import canvas capture,开发与维护,import-canvas-capture,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/import-canvas-capture/SKILL.md,0
+S204,项目维护 · interactivity best practices,开发与维护,interactivity-best-practices,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/interactivity-best-practices/SKILL.md,0
+S205,项目维护 · issue management,开发与维护,issue-management,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/issue-management/SKILL.md,0
+S206,项目维护 · issue,开发与维护,issue,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/issue/SKILL.md,0
+S207,项目维护 · merge,开发与维护,merge,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/merge/SKILL.md,0
+S208,项目维护 · no comments,开发与维护,no-comments,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/no-comments/SKILL.md,0
+S209,项目维护 · no pointer,开发与维护,no-pointer,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/no-pointer/SKILL.md,0
+S210,项目维护 · nullable new params,开发与维护,nullable-new-params,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/nullable-new-params/SKILL.md,0
+S211,项目维护 · offload r2,开发与维护,offload-r2,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/offload-r2/SKILL.md,0
+S212,项目维护 · player example,开发与维护,player-example,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/player-example/SKILL.md,0
+S213,项目维护 · pr name,开发与维护,pr-name,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/pr-name/SKILL.md,0
+S214,项目维护 · pr ready,开发与维护,pr-ready,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/pr-ready/SKILL.md,0
+S215,项目维护 · pr,开发与维护,pr,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/pr/SKILL.md,0
+S216,项目维护 · product recording,开发与维护,product-recording,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/product-recording/SKILL.md,0
+S217,项目维护 · react scan,开发与维护,react-scan,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/react-scan/SKILL.md,0
+S218,项目维护 · release,开发与维护,release,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/release/SKILL.md,0
+S219,项目维护 · remotion new markup,开发与维护,remotion-new-markup,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/remotion-new-markup/SKILL.md,0
+S220,项目维护 · sign windows,开发与维护,sign-windows,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/sign-windows/SKILL.md,0
+S221,项目维护 · skill locations,开发与维护,skill-locations,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/skill-locations/SKILL.md,0
+S222,项目维护 · studio checklist,开发与维护,studio-checklist,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/studio-checklist/SKILL.md,0
+S223,项目维护 · studio config option lifecycle,开发与维护,studio-config-option-lifecycle,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/studio-config-option-lifecycle/SKILL.md,0
+S224,项目维护 · studio css reset,开发与维护,studio-css-reset,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/studio-css-reset/SKILL.md,0
+S225,项目维护 · studio diagnostics,开发与维护,studio-diagnostics,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/studio-diagnostics/SKILL.md,0
+S226,项目维护 · studio loop,开发与维护,studio-loop,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/studio-loop/SKILL.md,0
+S227,项目维护 · studio mode,开发与维护,studio-mode,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/studio-mode/SKILL.md,0
+S228,项目维护 · studio perf,开发与维护,studio-perf,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/studio-perf/SKILL.md,0
+S229,项目维护 · studio,开发与维护,studio,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/studio/SKILL.md,0
+S230,项目维护 · timeline layout reveal,开发与维护,timeline-layout-reveal,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/timeline-layout-reveal/SKILL.md,0
+S231,项目维护 · triaging external prs,开发与维护,triaging-external-prs,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/triaging-external-prs/SKILL.md,0
+S232,项目维护 · update chrome binaries test region,开发与维护,update-chrome-binaries-test-region,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/update-chrome-binaries-test-region/SKILL.md,0
+S233,项目维护 · update codex plugin,开发与维护,update-codex-plugin,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/update-codex-plugin/SKILL.md,0
+S234,项目维护 · update ffmpeg,开发与维护,update-ffmpeg,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/update-ffmpeg/SKILL.md,0
+S235,项目维护 · update from upstream main,开发与维护,update-from-upstream-main,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/update-from-upstream-main/SKILL.md,0
+S236,项目维护 · update legal pdfs,开发与维护,update-legal-pdfs,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/update-legal-pdfs/SKILL.md,0
+S237,项目维护 · update stars,开发与维护,update-stars,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/update-stars/SKILL.md,0
+S238,项目维护 · update version,开发与维护,update-version,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/update-version/SKILL.md,0
+S239,项目维护 · upgrade caniuse,开发与维护,upgrade-caniuse,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/upgrade-caniuse/SKILL.md,0
+S240,项目维护 · upgrade mediabunny,开发与维护,upgrade-mediabunny,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/upgrade-mediabunny/SKILL.md,0
+S241,项目维护 · upload element previews,开发与维护,upload-element-previews,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/upload-element-previews/SKILL.md,0
+S242,项目维护 · upload r2,开发与维护,upload-r2,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/upload-r2/SKILL.md,0
+S243,项目维护 · v5 breaking changes,开发与维护,v5-breaking-changes,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/v5-breaking-changes/SKILL.md,0
+S244,项目维护 · vercel,开发与维护,vercel,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/vercel/SKILL.md,0
+S245,项目维护 · version,开发与维护,version,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/version/SKILL.md,0
+S246,项目维护 · video report,开发与维护,video-report,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/video-report/SKILL.md,0
+S247,项目维护 · visual mode,开发与维护,visual-mode,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/visual-mode/SKILL.md,0
+S248,项目维护 · web renderer test,开发与维护,web-renderer-test,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/web-renderer-test/SKILL.md,0
+S249,项目维护 · writing docs,开发与维护,writing-docs,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/writing-docs/SKILL.md,0
+S250,项目维护 · writing tests,开发与维护,writing-tests,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/writing-tests/SKILL.md,0
+S251,Remotion 官方制作规范,整片与模板,remotion-best-practices,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-best-practices/SKILL.md,0
+S252,Remotion 字幕,配音与字幕,remotion-captions,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-captions/SKILL.md,0
+S253,新建视频工程,整片与模板,remotion-create,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-create/SKILL.md,0
+S254,Remotion 文档,整片与模板,remotion-docs,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-docs/SKILL.md,0
+S255,视频元素库,整片与模板,remotion-elements,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-elements/SKILL.md,0
+S256,交互视频,整片与模板,remotion-interactivity,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-interactivity/SKILL.md,0
+S257,框架许可,开发与维护,remotion-license,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-license/SKILL.md,0
+S258,地图动画,整片与模板,remotion-maps,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-maps/SKILL.md,0
+S259,标记与排版,整片与模板,remotion-markup,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-markup/SKILL.md,0
+S260,媒体素材合成,剪辑与交付,remotion-multimedia,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-multimedia/SKILL.md,0
+S261,视频导出,剪辑与交付,remotion-render,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-render/SKILL.md,0
+S262,云端部署,开发与维护,remotion-saas,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-saas/SKILL.md,0
+S263,可视化编辑器,整片与模板,remotion-studio,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-studio/SKILL.md,0
+S264,项目维护 · remotion upgrade,开发与维护,remotion-upgrade,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-upgrade/SKILL.md,0
+S265,项目维护 · skia add test,开发与维护,skia-add-test,google/skia,源码/09_配套引擎与旧版/58_skia/_agents/skills/skia-add-test/SKILL.md,0
+S266,项目维护 · skia gn workflow,开发与维护,skia-gn-workflow,google/skia,源码/09_配套引擎与旧版/58_skia/_agents/skills/skia-gn-workflow/SKILL.md,0
+S267,项目维护 · skia style check,开发与维护,skia-style-check,google/skia,源码/09_配套引擎与旧版/58_skia/_agents/skills/skia-style-check/SKILL.md,0
