@@ -1,0 +1,17 @@
+﻿[Script Info]
+Title: C12 打字显现
+ScriptType: v4.00+
+PlayResX: 540
+PlayResY: 960
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,LXGW 975 Hei SC 400W,64,&H00FFFFFF,&H00FFFFFF,&H00321A07,&H80000000,-1,0,0,0,100,100,0,0,1,2,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:02.30,Main,,0,0,0,,{\an5\pos(270,725)\fs60\bord2.46\shad0.00\1c&HFFFFFF&\3c&H321A07&\1c&HFFFBCC&\2a&HFF&}{\ko31}先{\ko31}看{\ko31}指{\ko31}针{\ko31}位{\ko31}置
+Dialogue: 1,0:00:02.30,0:00:04.80,Main,,0,0,0,,{\an5\pos(270,725)\fs56\bord2.30\shad0.00\1c&HFFFFFF&\3c&H321A07&\1c&HFFFBCC&\2a&HFF&}{\ko17}压{\ko17}力{\ko16}升{\ko17}至{\ko17} {\ko17}0{\ko17}.{\ko17}6{\ko17} {\ko16}M{\ko17}P{\ko17}a

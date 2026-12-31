@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' file:; style-src 'unsafe-inline'; img-src data: file: 'self'; font-src 'self' file: data:; media-src 'self' file: blob:; base-uri 'none'; form-action 'none'">
+<title>视频包装工作台 · SPBZ</title>
+<style>/*CSS*/</style>
+</head>
+<body>
+<header>
+ <div class="logo"><svg viewBox="0 0 32 32" width="29" height="29"><path fill="#4fe4cf" d="m2 7 13-6 15 7-6 3-9-4-7 3 15 7-7 3-14-7z"/><path fill="#19bfae" d="m30 25-13 6L2 24l6-3 9 4 7-3-15-7 7-3 14 7z"/></svg>SPBZ</div>
+ <h1>视频包装工作台</h1>
+ <span id="stat"></span>
+ <div class="grow"></div>
+ <a href="./视频包装·清单版.html" id="legacy">清单版</a>
+ <button id="favs" title="我的收藏"></button>
+ <button id="make" class="accent">生成调用指令</button>
+</header>
+<nav id="tabs" aria-label="工具分类"></nav>
+<main>
+ <section id="catalog">
+  <div id="tools"><label class="search"><span id="lens"></span><input type="search" id="query" placeholder="搜全库效果或编号" aria-label="搜索全部卡片"><kbd>/</kbd></label>
+  <select id="level" aria-label="卡片状态"><option value="">全部状态</option><option value="tested">实测通过</option><option value="installed">已有环境</option><option value="guide">技能说明</option><option value="source">需配置</option></select></div>
+  <div id="choices"><aside id="groups"></aside><div id="results">
+  <div id="subhead"><strong id="count"></strong><span class="grow"></span><span id="miniTip"></span></div>
+  <div id="grid"></div><button id="more" hidden>载入更多</button><div id="nothing" hidden></div>
+  </div></div>
+ </section>
+ <section id="viewer">
+  <div class="strip"><strong>播放器</strong><span id="viewKind"></span><span class="grow"></span><button id="ratio" title="切换横屏和竖屏">16∶9</button><button id="expand" title="放大预览" aria-label="放大预览"></button></div>
+  <div id="backdrop">
+   <div id="screen">
+    <div id="slate"><span></span>机电讲堂</div>
+    <span id="synth">AI 合成配音</span>
+    <div id="fxLayer"></div><div id="captions"></div>
+   </div>
+  </div>
+  <div id="sampleRow"><label for="sample">试字</label><input id="sample" type="text" placeholder="输入你的文案看字形" maxlength="56"><button id="original">还原</button></div>
+  <div id="controls"><button id="play" aria-label="播放或暂停"></button><span id="clock">00:00</span><input id="seek" aria-label="播放位置" type="range" min="0" max="1000" value="0"><span id="duration"></span><button id="mute" title="静音或恢复" aria-label="静音或恢复"></button><button id="repeat" title="循环预览" aria-label="循环预览"></button></div>
+ </section>
+ <section id="inspect"><div class="strip"><strong>卡片详情</strong><span class="grow"></span><button id="save" aria-label="收藏当前卡片"></button></div>
+  <div id="details"></div>
+  <div id="pending"><div id="delta"></div><div class="row"><button id="put" class="accent"></button><button id="copyOne" title="只复制当前卡片的使用要求">复制单项</button></div></div>
+ </section>
+</main>
+<footer>
+ <div class="strip"><strong>本期方案</strong><span id="planNote"></span><span class="grow"></span><button id="undo">撤销</button><button id="reset">恢复默认</button><button id="clear">清空</button></div>
+ <div id="trackbox"><div id="ruler"></div><div id="tracks"></div><div id="cursor"></div></div>
+</footer>
+<dialog id="prompt"><div class="row"><h2>本期视频调用指令</h2><button class="close">关闭 ×</button></div><p>确认下方编号，复制到制作视频的聊天。保留的项目只使用已经加入轨道的选择。</p><textarea spellcheck="false" aria-label="调用指令"></textarea><div class="row"><small id="copyhint"></small><button class="accent" id="copy">复制指令</button></div></dialog>
+<dialog id="clip"><div class="row"><h2>本机实渲样片</h2><button class="close">关闭 ×</button></div><video controls playsinline></video></dialog>
+<div id="toast" role="status"></div>
+<script>const baseCards=/*CARDS*/,scenes=/*MIXES*/;</script>
+<script src="./本机配置/Overlay助手/catalog.js"></script>
+<script>/*CODE*/</script>
+</body></html>

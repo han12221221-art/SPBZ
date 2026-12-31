@@ -6,65 +6,211 @@ def locate():
     for p in paths:
         if p and (Path(p)/'清单/cards.json').is_file():return Path(p)
     raise SystemExit('未找到新版清单。请把 SPBZ_HOME 指向含 清单/cards.json 的目录。')
-def read(p):return json.loads(p.read_text('utf-8-sig'))
-def main():
-    arg=argparse.ArgumentParser(description='SPBZ 工具和效果检索。可查单一用途、多组关键词，或直接给编号。')
-    arg.add_argument('keys',nargs='*');arg.add_argument('--all',action='store_true',help='含开发与维护')
-    arg.add_argument('--json',action='store_true');arg.add_argument('--limit',type=int,default=15)
-    arg.add_argument('--scene',help='精确选择场景名，例如 工程剖切 或 离线中文女声')
-    arg.add_argument('--scenes',action='store_true');arg.add_argument('--tested',action='store_true')
-    args=arg.parse_args();base=locate()
-    kits=read(base/'清单/scenes.json')
-    if args.scenes:
-        if args.json:print(json.dumps(kits,ensure_ascii=False,indent=1))
+
+
+ALIASES = {
+    '剖切': 'L01 S001 S129 P13 P21',
+    '计数': 'S029 S031 L01',
+    '算量': 'S029 S103 P15 S001',
+    '配音': 'V02 K058 K003 V09 V01 K025 V10 V11 V12 A043',
+    '三维': 'S001 P13 S127 S129 S131',
+    '包装': 'L04 S029 S034 S153 S020',
+    '字幕': 'C01 C02 C05 C03 C04 C06 C07 C08 C09 C10 C11 C12 V04 F005 O01 O27 R02 R03',
+    '分镜': 'S028 S027 S055',
+    '运镜': 'S055 S127 S011',
+    '管沟': 'L01 S001 S129 S029',
+    '图表': 'S031 P37 P38 P39',
+    '剪辑': 'P63 P42 P43 P151 P46 L03',
+    '转场': 'S007 S048 S004',
+    '导出': 'P42 S076 S261',
+    '封面': 'S001 S040 S041',
+    '口播': 'S159 S160 V02 V04 P49 L02',
+    '片头': 'S153 S008 S012',
+    '声音': 'V02 V01 V05 V07 V06 V08 S121 L05 P138',
+    '拆片': 'P63 S054 S027 S023',
+    '流程图': 'P36 S064 P40',
+    '蓝图': 'L01 S001 S014',
+    '核对': 'P48 P42',
+    '台词': 'S028 P49',
+    '转换': 'P42 P46',
+    '标注': 'L01 S034 P41',
+    '旁白': 'V02 V01 V04 V03 V07',
+    '云希': 'V02 P17 L02',
+    '混音': 'V07 V05 V06 P42 P138',
+    '拟音': 'L05 S121 P132 P133',
+    '工程': 'L01 L05 S001 S129',
+    '动效': 'L04 O01 O06 O12 O15 O16 O22',
+    '配乐': 'V07 V08 P129 P133 P130 S109',
+    '音效': 'L05 P132 S121 P133',
+    '转写': 'V04 P49 P148 V03 P141',
+    '离线配音': 'K058 K003 K061 K025 V01 A043 P150',
+    '模板': 'L04 O01 O12 O27',
+    'overlay': 'L04 O01 O06 O12 O15 O16 O22 O27',
+    '音色': 'V02 K058 K003 K061 K025 V01 V09 V10 V11 V12 A043',
+    '字体': 'T01 T02 T03 T06 T05 T07 T08 T04 T09 T10 T11 T12 T13 T14',
+    '字幕字体': 'T01 T02 T03 T05 T06 T07 T04',
+    '逐字': 'C02 C12 F005 F002',
+    '工程字幕': 'C01 C02 C05 T01 T03 V04',
+    '字幕动效': 'C02 C03 C04 C05 C08 C09 C11 C12 F005 F018 F019 O01 O27',
+}
+
+CARD_ID = re.compile(r"[pslovfkatcr][0-9]{2,4}", re.I)
+SCENE_ID = re.compile(r"M[0-9]+", re.I)
+HOT = "L01 L02 L04 L05 S027 S028 S001 S055 S029 V02 V01 V04 P49 S020 P42".split()
+DETAILS = (
+    "use", "input", "output", "how", "avoid", "tags", "parent", "template",
+    "params", "command", "url", "detail", "origin", "project", "model", "gender",
+    "sid", "family", "weight", "pitch", "pace", "variation", "pitchHz", "duration",
+    "sampleRate", "version", "license", "font_missing", "script", "engine",
+)
+
+
+def read(p):
+    return json.loads(p.read_text("utf-8-sig"))
+
+
+def scene_terms(kits, selectors, parser):
+    """Expand workbench IDs into ordered card IDs. A scheme is not a card."""
+    lookup = {s["key"].casefold(): s for s in kits}
+    lookup.update({s["name"].casefold(): s for s in kits})
+    result = []
+    for value, required in selectors:
+        word = value.strip().casefold()
+        if required or SCENE_ID.fullmatch(word):
+            scene = lookup.get(word)
+            if scene is None:
+                parser.error(f"没有方案 {value}，请用 --scenes 查看名称与编号。")
+            result.extend(k.casefold() for k in scene["keys"])
+        elif word:
+            result.append(word)
+    return list(dict.fromkeys(result))
+
+
+def make_aliases(kits):
+    # Keep curated recommendations ahead of scene members for free-text searches.
+    result = {name: ids.split() for name, ids in ALIASES.items()}
+    for scene in kits:
+        name = scene["name"].casefold()
+        result[name] = list(dict.fromkeys(result.get(name, []) + scene["keys"]))
+    return result
+
+
+def score(item, terms, exact_order, aliases, list_all):
+    k = item["key"]
+    kid = k.casefold()
+    if exact_order:
+        return exact_order.get(kid, 0)
+    if not terms:
+        return 100 - HOT.index(k) if k in HOT else int(list_all)
+    fields = [str(item.get(t, "")).casefold() for t in (
+        "zh", "name", "tags", "use", "repo", "group", "input", "output", "how",
+        "template", "detail", "state", "family", "gender", "pitch", "pace", "model",
+    )]
+    total = 0
+    for i, word in enumerate(terms):
+        extra = aliases.get(word, [])
+        if word == kid:
+            total += 10000 - i
+        elif CARD_ID.fullmatch(word):
+            continue
+        elif word == fields[1]:
+            total += 700
+        elif k in extra:
+            total += 550 - extra.index(k)
         else:
-            for m in kits:print(m['group'],m['name'],' '.join(m['keys']),m['how'])
+            total += max((180 - 10*j for j, text in enumerate(fields) if word in text), default=0)
+    if not total:
+        return 0
+    return total + int(item.get("level") == "tested") * 18 + int(not k.startswith("F")) * 5
+
+
+def resolve_card(base, item, local):
+    k = item["key"]
+    entry = local.get("where") or item.get("where") or item.get("file")
+    path = base / entry if entry else None
+    if path and not path.exists() and k.startswith("S") and item.get("file"):
+        source = Path(item["file"])
+        if source.is_relative_to("源码"):
+            path = base / "技能" / source.relative_to("源码")
+    ready = bool(path and path.exists())
+    state = item.get("state", "本机模板") if ready else ("需本机配置" if k[0] in "LOVF" else "需还原")
+    rec = dict(key=k, title=item["zh"], name=item["name"], source=item.get("repo", "本机"),
+               state=state, path=str(path or ""), group=item["group"])
+    rec.update((field, item[field]) for field in DETAILS if item.get(field) or field == "sid" and field in item)
+    for field, missing in (("runtime", "需配置运行环境"), ("script", "需恢复脚本"), ("engine", "需配置语音环境")):
+        if not item.get(field):
+            continue
+        target = base / item[field]
+        if field == "runtime":
+            rec[field] = str(target)
+        if not (target.exists() if field == "runtime" else target.is_file()):
+            ready = False
+            rec["state"] = missing
+    if item.get("demo"):
+        sample = base / item["demo"]
+        rec.update(demo=str(sample), has_demo=sample.is_file())
+        if not rec["has_demo"]:
+            if ready:
+                rec["state"] = "需恢复样例"
+            ready = False
+    return rec, ready
+
+
+def main():
+    parser = argparse.ArgumentParser(description="检索 SPBZ。可混查方案和单卡编号，例如 M01 K058 T01 C05。")
+    parser.add_argument("keys", nargs="*")
+    parser.add_argument("--all", action="store_true", help="含开发与维护")
+    parser.add_argument("--json", action="store_true")
+    parser.add_argument("--limit", type=int, help="默认显示前 15 个搜索结果，精确编号默认全部显示。0 表示不限。")
+    parser.add_argument("--scene", action="append", default=[], help="指定方案编号或名称，例如 M01 或 工程剖切。可重复。")
+    parser.add_argument("--scenes", action="store_true", help="按工作台顺序列出方案编号与所含单卡。")
+    parser.add_argument("--tested", action="store_true", help="仅列出已实测且本机所列资源齐备的卡片。")
+    args = parser.parse_intermixed_args()
+    if args.limit is not None and args.limit < 0:
+        parser.error("--limit 不能为负数。")
+    base = locate()
+    kits = [dict(s, key=f"M{i:02}") for i, s in enumerate(read(base / "清单/scenes.json"), 1)]
+    if args.scenes:
+        if args.json:
+            print(json.dumps(kits, ensure_ascii=False, indent=1))
+        else:
+            for m in kits:
+                print(m["key"], m["group"], m["name"], " ".join(m["keys"]), m["how"])
         return
-    if args.scene:
-        match=next((m for m in kits if m['name']==args.scene),None)
-        if not match:arg.error('场景不存在，请用 --scenes 查询。')
-        args.keys=match['keys']
-    root=base/'本机配置';loc=root/'local.json';ov=root/'Overlay助手/catalog.json'
-    personal={p['key']:p for p in (read(loc) if loc.exists() else [])}
-    cards=read(base/'清单/cards.json')
-    if ov.exists():cards.extend(read(ov))
-    alias={'剖切': 'L01 S001 S129 P13 P21', '计数': 'S029 S031 L01', '算量': 'S029 S103 P15 S001', '配音': 'V02 V01 V09 V10 V11 V12 P17 P150 V04 V05 V07 V06 S126 P51 P123 P124 P125 P126 P127 P128', '三维': 'S001 P13 S127 S129 S131', '包装': 'L04 S029 S034 S153 S020', '字幕': 'V04 P49 L04 O01 O27 S002 S252 P50', '分镜': 'S028 S027 S055', '运镜': 'S055 S127 S011', '管沟': 'L01 S001 S129 S029', '图表': 'S031 P37 P38 P39', '剪辑': 'P63 P42 P43 P151 P46 L03', '转场': 'S007 S048 S004', '导出': 'P42 S076 S261', '封面': 'S001 S040 S041', '口播': 'S159 S160 V02 V04 P49 L02', '片头': 'S153 S008 S012', '声音': 'V02 V01 V05 V07 V06 V08 S121 L05 P138', '拆片': 'P63 S054 S027 S023', '流程图': 'P36 S064 P40', '蓝图': 'L01 S001 S014', '核对': 'P48 P42', '台词': 'S028 P49', '转换': 'P42 P46', '标注': 'L01 S034 P41', '旁白': 'V02 V01 V04 V03 V07', '云希': 'V02 P17 L02', '混音': 'V07 V05 V06 P42 P138', '拟音': 'L05 S121 P132 P133', '工程': 'L01 L05 S001 S129', '动效': 'L04 O01 O06 O12 O15 O16 O22', '配乐': 'V07 V08 P129 P133 P130 S109', '音效': 'L05 P132 S121 P133', '转写': 'V04 P49 P148 V03 P141', '离线配音': 'V01 P150', '模板': 'L04 O01 O12 O27', 'overlay': 'L04 O01 O06 O12 O15 O16 O22 O27'}
-    for s in kits:alias[s['name']]=' '.join(s['keys'])
-    terms=[w.casefold() for w in args.keys];matches=[]
-    exact=terms and all(re.fullmatch('[pslovf][0-9]{2,4}',word) for word in terms)
-    hot='L01 L02 L04 L05 S027 S028 S001 S055 S029 V02 V01 V04 P49 S020 P42'.split()
+    terms = scene_terms(kits, [(x, True) for x in args.scene] + [(x, False) for x in args.keys], parser)
+    exact = bool(terms) and all(CARD_ID.fullmatch(word) for word in terms)
+    order = {key: len(terms) - i for i, key in enumerate(terms)} if exact else {}
+    aliases = make_aliases(kits)
+    config = base / "本机配置/local.json"
+    personal = {p["key"]: p for p in read(config)} if config.exists() else {}
+    cards = read(base / "清单/cards.json")
+    for source in (base / "清单/studio.json", base / "本机配置/Overlay助手/catalog.json"):
+        if source.exists():
+            cards.extend(read(source))
+    matches = []
     for item in cards:
-        k=item['key'];kid=k.casefold();local=personal.get(k,{})
-        if exact and kid not in terms:continue
-        if item.get('type')=='开发维护' and not args.all and kid not in terms:continue
-        if args.tested and item.get('level')!='tested':continue
-        fields=[item.get(t,'') for t in ('zh','name','tags','use','repo','group','input','output','how','template','detail','state')]
-        rank=0
-        if not terms:rank=100-hot.index(k) if k in hot else 1 if args.all or args.tested else 0
-        for i,word in enumerate(terms):
-            extra=alias.get(word,'').split()
-            if word==kid:v=10000-i
-            elif word==item['name'].casefold():v=700
-            elif k in extra:v=550-extra.index(k)
-            else:v=max([180-10*j for j,t in enumerate(fields) if word in str(t).casefold()]+[0])
-            rank+=v
-        if not rank:continue
-        if not exact and terms:rank+=int(item.get('level')=='tested')*18+int(not k.startswith('F'))*5
-        entry=local.get('where') or item.get('where') or item.get('file')
-        path=base/entry if entry else None
-        if path and not path.exists() and k.startswith('S'):
-            path=base/'技能'/Path(item['file']).relative_to('源码')
-        ok=bool(path and path.exists())
-        state=item.get('state','本机模板') if ok else ('需本机配置' if k[0] in 'LOVF' else '需还原')
-        rec=dict(key=k,title=item['zh'],name=item['name'],source=item.get('repo','本机'),state=state,path=str(path or ''),group=item['group'],**{field:item[field] for field in ('use','input','output','how','avoid','tags','parent','template','params','command','url','detail','origin','project') if item.get(field)})
-        if item.get('runtime'):
-            rec['runtime']=str(base/item['runtime'])
-            if not (base/item['runtime']).exists():rec['state']='需配置运行环境'
-        matches.append((rank,rec))
-    matches.sort(key=lambda p:-p[0]);out=[r for _,r in matches[:args.limit or None]]
-    if args.json:print(json.dumps(out,ensure_ascii=False,indent=1))
+        k = item["key"]
+        if item.get("type") == "开发维护" and not args.all and k.casefold() not in terms:
+            continue
+        if args.tested and item.get("level") != "tested":
+            continue
+        rank = score(item, terms, order, aliases, args.all or args.tested)
+        if rank:
+            rec, ready = resolve_card(base, item, personal.get(k, {}))
+            if ready or not args.tested:
+                matches.append((rank, rec))
+    matches.sort(key=lambda p: -p[0])
+    limit = args.limit if args.limit is not None else (0 if exact else 15)
+    out = [r for _, r in matches[:limit or None]]
+    if args.json:
+        print(json.dumps(out, ensure_ascii=False, indent=1))
     else:
-        for v in out:print('{key}  {title}  ·  {name}  ·  {state}\n    {use}。输入 {input} → 输出 {output}\n    {how}\n    {path}'.format(**v))
-        print(f'显示 {len(out)} / {len(matches)} 条，根目录 {base}')
-    if not out:sys.exit(1)
-if __name__=='__main__':main()
+        for v in out:
+            print("{key}  {title}  ·  {name}  ·  {state}\n    {use}。输入 {input} → 输出 {output}\n    {how}\n    {path}".format(**v))
+        print(f"显示 {len(out)} / {len(matches)} 条，根目录 {base}")
+    if not out:
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()

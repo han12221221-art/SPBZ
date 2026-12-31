@@ -1,0 +1,19 @@
+﻿[Script Info]
+Title: C03 青蓝下划线
+ScriptType: v4.00+
+PlayResX: 540
+PlayResY: 960
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,LXGW 975 Hei SC 400W,64,&H00FFFFFF,&H00FFFFFF,&H00321A07,&H80000000,-1,0,0,0,100,100,0,0,1,2,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.30,Main,,0,0,0,,{\an7\pos(78,750)\p1\bord0\shad0\1c&HFFE537&\1a&H00&\clip(78,0,79,960)\t(0,1495,\clip(78,0,462,960))}m 0 0 l 383 0 383 4 0 4
+Dialogue: 1,0:00:00.00,0:00:02.30,Main,,0,0,0,,{\an5\pos(270,725)\fs60\bord2.46\shad0.00\1c&HFFFFFF&\3c&H321A07&}先看指针位置
+Dialogue: 0,0:00:02.30,0:00:04.80,Main,,0,0,0,,{\an7\pos(22,749)\p1\bord0\shad0\1c&HFFE537&\1a&H00&\clip(22,0,23,960)\t(0,1625,\clip(22,0,518,960))}m 0 0 l 496 0 496 4 0 4
+Dialogue: 1,0:00:02.30,0:00:04.80,Main,,0,0,0,,{\an5\pos(270,725)\fs56\bord2.30\shad0.00\1c&HFFFFFF&\3c&H321A07&}压力升至 0.6 MPa

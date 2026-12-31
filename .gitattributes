@@ -1,3 +1,5 @@
 * text=auto eol=lf
 *.zip binary
+*.jpg binary
+*.mp4 binary
 *.csv -text

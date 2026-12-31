@@ -1,0 +1,17 @@
+﻿[Script Info]
+Title: C02 逐字点亮
+ScriptType: v4.00+
+PlayResX: 540
+PlayResY: 960
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,LXGW 975 Hei SC 400W,64,&H00FFFFFF,&H00FFFFFF,&H00321A07,&H80000000,-1,0,0,0,100,100,0,0,1,2,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:02.30,Main,,0,0,0,,{\an5\pos(270,725)\fs60\bord2.46\shad0.00\1c&HFFFFFF&\3c&H321A07&\1c&H55DCFF&\2c&HFFFFFF&}{\k31}先{\k31}看{\k31}指{\k31}针{\k31}位{\k31}置
+Dialogue: 1,0:00:02.30,0:00:04.80,Main,,0,0,0,,{\an5\pos(270,725)\fs56\bord2.30\shad0.00\1c&HFFFFFF&\3c&H321A07&\1c&H55DCFF&\2c&HFFFFFF&}{\k17}压{\k17}力{\k16}升{\k17}至{\k17} {\k17}0{\k17}.{\k17}6{\k17} {\k16}M{\k17}P{\k17}a

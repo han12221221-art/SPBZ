@@ -3,6 +3,12 @@
 !/.gitattributes
 !/README.md
 !/视频包装.html
+!/视频包装·清单版.html
+!/assets/
+/assets/*
+!/assets/banner.svg
+!/assets/studio-pump.jpg
+!/assets/studio-subs/
 !/分类/
 !/清单/
 !/技能包/
