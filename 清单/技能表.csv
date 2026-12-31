@@ -1,268 +1,297 @@
-﻿技能编号,用途,类别,原名,上游项目,原始路径,相同内容的其他位置数
-S001,三维机械剖切与分层讲解,三维与剖切,explainer-video,doorlessai/explainer-video,源码/02_整片与视频模板/01_explainer-video/skills/explainer-video/SKILL.md,0
-S002,口播字幕叠加,配音与字幕,captions-overlay,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/.agents/skills/captions-overlay/SKILL.md,1
-S003,更新日志视频,整片与模板,changelog-video,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/.agents/skills/changelog-video/SKILL.md,1
-S004,按动作曲线剪辑,动效与包装,cut-the-curve,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/.agents/skills/cut-the-curve/SKILL.md,1
-S005,画面运动原则,动效与包装,motion-doctrine,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/.agents/skills/motion-doctrine/SKILL.md,1
-S006,放大光标演示,动效与包装,oversized-cursor,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/.agents/skills/oversized-cursor/SKILL.md,1
-S007,镜头衔接与转场,动效与包装,seam-craft,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/.agents/skills/seam-craft/SKILL.md,1
-S008,章节大标题,动效与包装,canopy-part-title,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/registry/blocks/canopy-part-title/SKILL.md,0
-S009,代码切片标题,动效与包装,code-slice-hero,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/registry/blocks/code-slice-hero/SKILL.md,0
-S010,立方体轮播,动效与包装,cuboid-carousel,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/registry/blocks/cuboid-carousel/SKILL.md,0
-S011,环绕镜头序列,动效与包装,frost-sequence-camera-orbit,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/registry/blocks/frost-sequence-camera-orbit/SKILL.md,0
-S012,玻璃碎片标题,动效与包装,glass-shard-title,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/registry/blocks/glass-shard-title/SKILL.md,0
-S013,环绕卡片,动效与包装,orbit-card,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/registry/blocks/orbit-card/SKILL.md,0
-S014,线框穿梭标题,动效与包装,wireframe-portal-title,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/registry/blocks/wireframe-portal-title/SKILL.md,0
-S015,注册表命令测试样例,开发与维护,registry-pinned-command,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/scripts/fixtures/registry-pinned-command/SKILL.md,0
-S016,年度回顾卡片,整片与模板,agent-wrapped,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/skills/community/agent-wrapped/SKILL.md,0
-S017,Figma 设计接入,整片与模板,figma,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/skills/figma/SKILL.md,0
-S018,网页视频命令行,整片与模板,hyperframes-cli,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/skills/hyperframes-cli/SKILL.md,0
-S019,素材与组件注册表,整片与模板,hyperframes-registry,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/skills/hyperframes-registry/SKILL.md,0
-S020,网页动画合成与渲染,整片与模板,hyperframes,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/skills/hyperframes/SKILL.md,0
-S021,媒体素材处理,剪辑与交付,media-use,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/skills/media-use/SKILL.md,0
-S022,Remotion 转网页视频,整片与模板,remotion-to-hyperframes,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/skills/remotion-to-hyperframes/SKILL.md,0
-S023,参考片拆解,拆片与分镜,reverse-any-video,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/skills/reverse-any-video/SKILL.md,0
-S024,幻灯片转视频,整片与模板,slideshow,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/skills/slideshow/SKILL.md,0
-S025,提取参考画面风格,拆片与分镜,style-sampling,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/skills/style-sampling/SKILL.md,0
-S026,HyperFrames 文档查询,整片与模板,hyperframes-docs,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/docs/skill.md,0
-S027,参考视频分析与代码视频,拆片与分镜,video-code-studio,zhenbai123/GPT-code-video-skills,源码/01_拆片与分镜/03_GPT-code-video-skills/SKILL.md,0
-S028,口播稿转分镜表,拆片与分镜,video-spec-builder,feicaiclub/video-spec-builder,源码/01_拆片与分镜/04_video-spec-builder/SKILL.md,0
-S029,计数卡与信息图,数据与图解,animated-infographic,iart-ai/motion-skills,源码/04_动效与图文包装/05_motion-skills/skills/animated-infographic/SKILL.md,0
-S030,动画运动规律,动效与包装,animation-principles,iart-ai/motion-skills,源码/04_动效与图文包装/05_motion-skills/skills/animation-principles/SKILL.md,0
-S031,动态图表与数字变化,数据与图解,chart-animation,iart-ai/motion-skills,源码/04_动效与图文包装/05_motion-skills/skills/chart-animation/SKILL.md,0
-S032,二维讲解动画,动效与包装,explainer-video,iart-ai/motion-skills,源码/04_动效与图文包装/05_motion-skills/skills/explainer-video/SKILL.md,0
-S033,JavaScript 动效,动效与包装,javascript-animation,iart-ai/motion-skills,源码/04_动效与图文包装/05_motion-skills/skills/javascript-animation/SKILL.md,0
-S034,人物条与底部信息栏,动效与包装,lower-thirds,iart-ai/motion-skills,源码/04_动效与图文包装/05_motion-skills/skills/lower-thirds/SKILL.md,0
-S035,动效美术指导,动效与包装,motion-art-direction,iart-ai/motion-skills,源码/04_动效与图文包装/05_motion-skills/skills/motion-art-direction/SKILL.md,0
-S036,Remotion 动效制作,动效与包装,remotion-video,iart-ai/motion-skills,源码/04_动效与图文包装/05_motion-skills/skills/remotion-video/SKILL.md,0
-S037,项目发布短片,动效与包装,repo-launch-video,iart-ai/motion-skills,源码/04_动效与图文包装/05_motion-skills/skills/repo-launch-video/SKILL.md,0
-S038,口播补画面,动效与包装,talking-head-b-roll,iart-ai/motion-skills,源码/04_动效与图文包装/05_motion-skills/skills/talking-head-b-roll/SKILL.md,0
-S039,短时长讲解片,整片与模板,video-explainer,petergyang/video-explainer,源码/02_整片与视频模板/06_video-explainer/skills/video-explainer/SKILL.md,0
-S040,粗体海报,动效与包装,frame-bold-poster,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-bold-poster/SKILL.md,0
-S041,醒目标题,动效与包装,frame-bold-signal,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-bold-signal/SKILL.md,0
-S042,极简搭建过程,动效与包装,frame-build-minimal,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-build-minimal/SKILL.md,0
-S043,创意电光标题,动效与包装,frame-creative-voltage,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-creative-voltage/SKILL.md,0
-S044,新闻数据图表,数据与图解,frame-data-chart-nyt,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-data-chart-nyt/SKILL.md,0
-S045,数字滚动卡片,数据与图解,frame-data-rollup,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-data-rollup/SKILL.md,0
-S046,电子风标题,动效与包装,frame-electric-studio,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-electric-studio/SKILL.md,0
-S047,故障风标题,动效与包装,frame-glitch-title,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-glitch-title/SKILL.md,0
-S048,电影漏光转场,动效与包装,frame-light-leak-cinema,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-light-leak-cinema/SKILL.md,0
-S049,流动背景开场,动效与包装,frame-liquid-bg-hero,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-liquid-bg-hero/SKILL.md,0
-S050,标志片尾,动效与包装,frame-logo-outro,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-logo-outro/SKILL.md,0
-S051,统计大字卡,数据与图解,frame-pentagram-stat,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-pentagram-stat/SKILL.md,0
-S052,自然形态动画,动效与包装,frame-takram-organic,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-takram-organic/SKILL.md,0
-S053,打字光标特效,动效与包装,vfx-text-cursor,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/vfx-text-cursor/SKILL.md,0
-S054,镜头节奏分析,拆片与分镜,rea-video,JuneYaooo/rea-video,源码/01_拆片与分镜/08_rea-video/skills/rea-video/SKILL.md,0
-S055,景别与运镜参考,拆片与分镜,video-shotcraft,Vincentwei1021/video-shotcraft,源码/01_拆片与分镜/09_video-shotcraft/SKILL.md,0
-S056,三维资产生成,三维与剖切,3d-asset-generation,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/3d-asset-generation/SKILL.md,0
-S057,生成音乐,配音与字幕,acestep,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/acestep/SKILL.md,1
-S058,智能体开发,开发与维护,agents,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/agents/SKILL.md,1
-S059,AI 视频生成,AI 与服务,ai-video-gen,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/ai-video-gen/SKILL.md,0
-S060,Atlas 云服务,AI 与服务,atlas-cloud,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/atlas-cloud/SKILL.md,0
-S061,数字人口播,AI 与服务,avatar-video,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/avatar-video/SKILL.md,1
-S062,Azure 语音识别,配音与字幕,azure-speech-to-text,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/azure-speech-to-text/SKILL.md,1
-S063,Azure 语音合成,配音与字幕,azure-text-to-speech,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/azure-text-to-speech/SKILL.md,1
-S064,Mermaid 流程图,数据与图解,beautiful-mermaid,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/beautiful-mermaid/SKILL.md,1
-S065,BFL 图像接口,AI 与服务,bfl-api,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/bfl-api/SKILL.md,1
-S066,Canvas 程序动画,动效与包装,canvas-procedural-animation,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/canvas-procedural-animation/SKILL.md,0
-S067,角色动作检查,动效与包装,character-animation-qa,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/character-animation-qa/SKILL.md,0
-S068,角色骨骼绑定,动效与包装,character-rigging,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/character-rigging/SKILL.md,0
-S069,ComfyUI 节点工作流,AI 与服务,comfyui,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/comfyui/SKILL.md,0
-S070,整片编排,整片与模板,create-video,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/create-video/SKILL.md,1
-S071,D3 数据可视化,数据与图解,d3-viz,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/d3-viz/SKILL.md,0
-S072,通义模型服务,AI 与服务,dashscope,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/dashscope/SKILL.md,0
-S073,豆包配音,配音与字幕,doubao-tts,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/doubao-tts/SKILL.md,0
-S074,ElevenLabs 语音,配音与字幕,elevenlabs,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/elevenlabs/SKILL.md,0
-S075,人像素材处理,AI 与服务,faceswap,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/faceswap/SKILL.md,1
-S076,FFmpeg 音画合成与转码,剪辑与交付,ffmpeg,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/ffmpeg/SKILL.md,1
-S077,Fish Audio 配音,配音与字幕,fish-audio-tts,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/fish-audio-tts/SKILL.md,0
-S078,FLUX 图像生成,AI 与服务,flux-best-practices,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/flux-best-practices/SKILL.md,1
-S079,组件动画,动效与包装,framer-motion,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/framer-motion/SKILL.md,1
-S080,Gemini 多模态服务,AI 与服务,gemini-omni,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/gemini-omni/SKILL.md,0
-S081,Grok 媒体生成,AI 与服务,grok-media,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/grok-media/SKILL.md,0
-S082,GSAP 核心动画,动效与包装,gsap-core,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/gsap-core/SKILL.md,0
-S083,GSAP 框架接入,动效与包装,gsap-frameworks,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/gsap-frameworks/SKILL.md,0
-S084,GSAP 性能优化,动效与包装,gsap-performance,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/gsap-performance/SKILL.md,0
-S085,GSAP 插件,动效与包装,gsap-plugins,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/gsap-plugins/SKILL.md,0
-S086,GSAP 与 React,动效与包装,gsap-react,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/gsap-react/SKILL.md,0
-S087,滚动触发动画,动效与包装,gsap-scrolltrigger,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/gsap-scrolltrigger/SKILL.md,0
-S088,GSAP 时间轴,动效与包装,gsap-timeline,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/gsap-timeline/SKILL.md,0
-S089,GSAP 工具集,动效与包装,gsap-utils,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/gsap-utils/SKILL.md,0
-S090,HeyGen 数字人,AI 与服务,heygen,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/heygen/SKILL.md,1
-S091,HyperFrames 动画,动效与包装,hyperframes-animation,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/hyperframes-animation/SKILL.md,0
-S092,HyperFrames 命令行,整片与模板,hyperframes-cli,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/hyperframes-cli/SKILL.md,0
-S093,HyperFrames 合成原理,整片与模板,hyperframes-core,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/hyperframes-core/SKILL.md,0
-S094,HyperFrames 创意设计,整片与模板,hyperframes-creative,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/hyperframes-creative/SKILL.md,0
-S095,HyperFrames 媒体处理,剪辑与交付,hyperframes-media,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/hyperframes-media/SKILL.md,0
-S096,HyperFrames 素材注册,整片与模板,hyperframes-registry,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/hyperframes-registry/SKILL.md,0
-S097,HyperFrames 整片编排,整片与模板,hyperframes,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/hyperframes/SKILL.md,0
-S098,可灵视频,AI 与服务,kling-official,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/kling-official/SKILL.md,0
-S099,Lottie 矢量动画,动效与包装,lottie-bodymovin,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/lottie-bodymovin/SKILL.md,1
-S100,LTX 视频生成,AI 与服务,ltx2,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/ltx2/SKILL.md,1
-S101,Lyria 音乐,配音与字幕,lyria,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/lyria/SKILL.md,0
-S102,Manim 场景组织,数据与图解,manim-composer,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/manim-composer/SKILL.md,1
-S103,Manim 社区版动画,数据与图解,manimce-best-practices,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/manimce-best-practices/SKILL.md,1
-S104,ManimGL 动画,数据与图解,manimgl-best-practices,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/manimgl-best-practices/SKILL.md,1
-S105,媒体素材处理,剪辑与交付,media-use,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/media-use/SKILL.md,0
-S106,海螺视频,AI 与服务,minimax-h3,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/minimax-h3/SKILL.md,0
-S107,动态图形,动效与包装,motion-graphics,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/motion-graphics/SKILL.md,0
-S108,音乐卡点视频,配音与字幕,music-to-video,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/music-to-video/SKILL.md,0
-S109,配乐制作,配音与字幕,music,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/music/SKILL.md,1
-S110,Pika 视频,AI 与服务,pika-h3-flex,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/pika-h3-flex/SKILL.md,0
-S111,网页录屏,剪辑与交付,playwright-recording,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/playwright-recording/SKILL.md,1
-S112,动作姿势库,动效与包装,pose-library-design,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/pose-library-design/SKILL.md,0
-S113,项目维护 · provider model refresh,开发与维护,provider-model-refresh,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/provider-model-refresh/SKILL.md,0
-S114,项目维护 · provider refresh oct23,开发与维护,provider-refresh-oct23,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/provider-refresh-oct23/SKILL.md,0
-S115,Remotion 制作规范,整片与模板,remotion-best-practices,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/remotion-best-practices/SKILL.md,0
-S116,转为 HyperFrames,整片与模板,remotion-to-hyperframes,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/remotion-to-hyperframes/SKILL.md,0
-S117,Remotion 合成,整片与模板,remotion,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/remotion/SKILL.md,1
-S118,Seedance 2.0 视频,AI 与服务,seedance-2-0,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/seedance-2-0/SKILL.md,0
-S119,Seedance 2.5 视频,AI 与服务,seedance-2-5,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/seedance-2-5/SKILL.md,0
-S120,接口配置,开发与维护,setup-api-key,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/setup-api-key/SKILL.md,1
-S121,音效与拟音,配音与字幕,sound-effects,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/sound-effects/SKILL.md,1
-S122,语音识别转字幕,配音与字幕,speech-to-text,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/speech-to-text/SKILL.md,1
-S123,SVG 角色动画,动效与包装,svg-character-animation,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/svg-character-animation/SKILL.md,0
-S124,模拟屏幕操作,剪辑与交付,synthetic-screen-recording,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/synthetic-screen-recording/SKILL.md,0
-S125,网页视觉样式,整片与模板,tailwind-design-system,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/tailwind-design-system/SKILL.md,1
-S126,文本转语音,配音与字幕,text-to-speech,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/text-to-speech/SKILL.md,0
-S127,三维运动与镜头,三维与剖切,threejs-animation,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/threejs-animation/SKILL.md,1
-S128,三维场景基础,三维与剖切,threejs-fundamentals,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/threejs-fundamentals/SKILL.md,1
-S129,三维几何与管道建模,三维与剖切,threejs-geometry,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/threejs-geometry/SKILL.md,1
-S130,三维交互,三维与剖切,threejs-interaction,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/threejs-interaction/SKILL.md,1
-S131,灯光照明,三维与剖切,threejs-lighting,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/threejs-lighting/SKILL.md,1
-S132,加载模型,三维与剖切,threejs-loaders,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/threejs-loaders/SKILL.md,1
-S133,表面材质,三维与剖切,threejs-materials,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/threejs-materials/SKILL.md,1
-S134,后期效果,三维与剖切,threejs-postprocessing,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/threejs-postprocessing/SKILL.md,1
-S135,着色器,三维与剖切,threejs-shaders,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/threejs-shaders/SKILL.md,1
-S136,贴图纹理,三维与剖切,threejs-textures,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/threejs-textures/SKILL.md,1
-S137,三维环境搭建,三维与剖切,threejs-world-generation,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/threejs-world-generation/SKILL.md,0
-S138,项目维护 · vercel composition patterns,开发与维护,vercel-composition-patterns,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/vercel-composition-patterns/SKILL.md,1
-S139,项目维护 · vercel react best practices,开发与维护,vercel-react-best-practices,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/vercel-react-best-practices/SKILL.md,1
-S140,获取授权视频素材,剪辑与交付,video-download,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/video-download/SKILL.md,1
-S141,视频剪辑,剪辑与交付,video-edit,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/video-edit/SKILL.md,1
-S142,视频处理工具,剪辑与交付,video-toolkit,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/video-toolkit/SKILL.md,1
-S143,视频翻译与字幕,配音与字幕,video-translate,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/video-translate/SKILL.md,1
-S144,视频内容分析,拆片与分镜,video-understand,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/video-understand/SKILL.md,1
-S145,画面风格,动效与包装,visual-style,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/visual-style/SKILL.md,1
-S146,网页设计规范,开发与维护,web-design-guidelines,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/web-design-guidelines/SKILL.md,1
-S147,网页转视频,整片与模板,website-to-video,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/website-to-video/SKILL.md,0
-S148,AI 视频生成,AI 与服务,ai-video-gen,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.claude/skills/ai-video-gen/SKILL.md,0
-S149,D3 数据可视化,数据与图解,d3-viz,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.claude/skills/d3-viz/SKILL.md,0
-S150,ElevenLabs 语音,配音与字幕,elevenlabs,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.claude/skills/elevenlabs/SKILL.md,0
-S151,Remotion 制作规范,整片与模板,remotion-best-practices,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.claude/skills/remotion-best-practices/SKILL.md,0
-S152,文本转语音,配音与字幕,text-to-speech,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.claude/skills/text-to-speech/SKILL.md,0
-S153,文字动效与片头,动效与包装,bang-motion,bangtutorial/bang-motion,源码/04_动效与图文包装/11_bang-motion/SKILL.md,0
-S154,添加 Remocn 组件,动效与包装,add,Remocn/remocn,源码/04_动效与图文包装/12_remocn/plugins/remocn/skills/add/SKILL.md,0
-S155,版本变更,开发与维护,changelog,Remocn/remocn,源码/04_动效与图文包装/12_remocn/plugins/remocn/skills/changelog/SKILL.md,0
-S156,Remocn 组件库,动效与包装,remocn,Remocn/remocn,源码/04_动效与图文包装/12_remocn/plugins/remocn/skills/remocn/SKILL.md,0
-S157,组件环境准备,动效与包装,setup,Remocn/remocn,源码/04_动效与图文包装/12_remocn/plugins/remocn/skills/setup/SKILL.md,0
-S158,组件视频制作,动效与包装,video,Remocn/remocn,源码/04_动效与图文包装/12_remocn/plugins/remocn/skills/video/SKILL.md,0
-S159,分镜与口播导演,拆片与分镜,video-director,Agents365-ai/video-podcast-maker,源码/07_配音字幕与口型/16_video-podcast-maker/skills/video-director/SKILL.md,0
-S160,轻量口播制作,配音与字幕,video-podcast-maker-lite,Agents365-ai/video-podcast-maker,源码/07_配音字幕与口型/16_video-podcast-maker/skills/video-podcast-maker-lite/SKILL.md,0
-S161,素材拼接成片,整片与模板,moneyprinterturbo-video,harry0703/MoneyPrinterTurbo,源码/02_整片与视频模板/20_MoneyPrinterTurbo/docs/skill/SKILL.md,0
-S162,项目维护 · code review,开发与维护,code-review,BabylonJS/Babylon.js,源码/03_三维建模与剖切/25_Babylon.js/.github/skills/code-review/SKILL.md,0
-S163,项目维护 · create pr,开发与维护,create-pr,BabylonJS/Babylon.js,源码/03_三维建模与剖切/25_Babylon.js/.github/skills/create-pr/SKILL.md,0
-S164,项目维护 · monitor pr,开发与维护,monitor-pr,BabylonJS/Babylon.js,源码/03_三维建模与剖切/25_Babylon.js/.github/skills/monitor-pr/SKILL.md,0
-S165,项目维护 · porting tools to fluent,开发与维护,porting-tools-to-fluent,BabylonJS/Babylon.js,源码/03_三维建模与剖切/25_Babylon.js/.github/skills/porting-tools-to-fluent/SKILL.md,0
-S166,项目维护 · fix,开发与维护,fix,motiondivision/motion,源码/04_动效与图文包装/29_motion/.agents/skills/fix/SKILL.md,0
-S167,项目维护 · improve,开发与维护,improve,motiondivision/motion,源码/04_动效与图文包装/29_motion/.agents/skills/improve/SKILL.md,0
-S168,PixiJS 二维绘制,动效与包装,pixijs,pixijs/pixijs,源码/04_动效与图文包装/31_pixijs/skills/pixijs/SKILL.md,0
-S169,项目维护 · fabricjs open pr,开发与维护,fabricjs-open-pr,fabricjs/fabric.js,源码/04_动效与图文包装/32_fabric.js/.agents/skills/fabricjs-open-pr/SKILL.md,0
-S170,项目维护 · migrate pr v13,开发与维护,migrate-pr-v13,mermaid-js/mermaid,源码/05_流程与数据图表/36_mermaid/.agents/skills/migrate-pr-v13/SKILL.md,0
-S171,项目维护 · review pr,开发与维护,review-pr,mermaid-js/mermaid,源码/05_流程与数据图表/36_mermaid/.agents/skills/review-pr/SKILL.md,0
-S172,项目维护 · migrate pr v13,开发与维护,migrate-pr-v13,mermaid-js/mermaid,源码/05_流程与数据图表/36_mermaid/.claude/skills/migrate-pr-v13/SKILL.md,0
-S173,项目维护 · port diagram v13,开发与维护,port-diagram-v13,mermaid-js/mermaid,源码/05_流程与数据图表/36_mermaid/.claude/skills/port-diagram-v13/SKILL.md,0
-S174,项目维护 · pr perf review,开发与维护,pr-perf-review,mermaid-js/mermaid,源码/05_流程与数据图表/36_mermaid/.claude/skills/pr-perf-review/SKILL.md,0
-S175,项目维护 · review pr,开发与维护,review-pr,mermaid-js/mermaid,源码/05_流程与数据图表/36_mermaid/.claude/skills/review-pr/SKILL.md,0
-S176,项目维护 · subtitleedit ai contributor guidelines,开发与维护,subtitleedit-ai-contributor-guidelines,SubtitleEdit/subtitleedit,源码/07_配音字幕与口型/50_subtitleedit/.github/skills/subtitleedit-ai-contributor-guidelines/SKILL.md,0
-S177,项目维护 · custom blocks,开发与维护,custom-blocks,huggingface/diffusers,源码/08_AI画面生成/53_diffusers/.ai/skills/custom-blocks/SKILL.md,0
-S178,Diffusers 生成命令行,AI 与服务,diffusers-cli,huggingface/diffusers,源码/08_AI画面生成/53_diffusers/.ai/skills/diffusers-cli/SKILL.md,0
-S179,项目维护 · model integration,开发与维护,model-integration,huggingface/diffusers,源码/08_AI画面生成/53_diffusers/.ai/skills/model-integration/SKILL.md,0
-S180,项目维护 · self review,开发与维护,self-review,huggingface/diffusers,源码/08_AI画面生成/53_diffusers/.ai/skills/self-review/SKILL.md,0
-S181,项目维护 · accept web renderer prs,开发与维护,accept-web-renderer-prs,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/accept-web-renderer-prs/SKILL.md,0
-S182,项目维护 · add bug,开发与维护,add-bug,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/add-bug/SKILL.md,0
-S183,项目维护 · add cli option,开发与维护,add-cli-option,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/add-cli-option/SKILL.md,0
-S184,项目维护 · add effect,开发与维护,add-effect,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/add-effect/SKILL.md,0
-S185,项目维护 · add expert,开发与维护,add-expert,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/add-expert/SKILL.md,0
-S186,项目维护 · add new package,开发与维护,add-new-package,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/add-new-package/SKILL.md,0
-S187,项目维护 · add sfx,开发与维护,add-sfx,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/add-sfx/SKILL.md,0
-S188,项目维护 · add webcodecs bug,开发与维护,add-webcodecs-bug,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/add-webcodecs-bug/SKILL.md,0
-S189,项目维护 · canvas capture extension,开发与维护,canvas-capture-extension,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/canvas-capture-extension/SKILL.md,0
-S190,项目维护 · checkout,开发与维护,checkout,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/checkout/SKILL.md,0
-S191,项目维护 · convert,开发与维护,convert,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/convert/SKILL.md,0
-S192,项目维护 · deprecate api,开发与维护,deprecate-api,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/deprecate-api/SKILL.md,0
-S193,项目维护 · docs demo,开发与维护,docs-demo,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/docs-demo/SKILL.md,0
-S194,项目维护 · docs,开发与维护,docs,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/docs/SKILL.md,0
-S195,项目维护 · experts,开发与维护,experts,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/experts/SKILL.md,0
-S196,项目维护 · find unplanned issues,开发与维护,find-unplanned-issues,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/find-unplanned-issues/SKILL.md,0
-S197,项目维护 · fix dependabot,开发与维护,fix-dependabot,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/fix-dependabot/SKILL.md,0
-S198,项目维护 · fix root cause,开发与维护,fix-root-cause,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/fix-root-cause/SKILL.md,0
-S199,项目维护 · flake,开发与维护,flake,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/flake/SKILL.md,0
-S200,项目维护 · formatting,开发与维护,formatting,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/formatting/SKILL.md,0
-S201,项目维护 · gh stack,开发与维护,gh-stack,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/gh-stack/SKILL.md,0
-S202,项目维护 · homepage video assets,开发与维护,homepage-video-assets,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/homepage-video-assets/SKILL.md,0
-S203,项目维护 · import canvas capture,开发与维护,import-canvas-capture,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/import-canvas-capture/SKILL.md,0
-S204,项目维护 · interactivity best practices,开发与维护,interactivity-best-practices,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/interactivity-best-practices/SKILL.md,0
-S205,项目维护 · issue management,开发与维护,issue-management,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/issue-management/SKILL.md,0
-S206,项目维护 · issue,开发与维护,issue,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/issue/SKILL.md,0
-S207,项目维护 · merge,开发与维护,merge,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/merge/SKILL.md,0
-S208,项目维护 · no comments,开发与维护,no-comments,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/no-comments/SKILL.md,0
-S209,项目维护 · no pointer,开发与维护,no-pointer,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/no-pointer/SKILL.md,0
-S210,项目维护 · nullable new params,开发与维护,nullable-new-params,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/nullable-new-params/SKILL.md,0
-S211,项目维护 · offload r2,开发与维护,offload-r2,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/offload-r2/SKILL.md,0
-S212,项目维护 · player example,开发与维护,player-example,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/player-example/SKILL.md,0
-S213,项目维护 · pr name,开发与维护,pr-name,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/pr-name/SKILL.md,0
-S214,项目维护 · pr ready,开发与维护,pr-ready,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/pr-ready/SKILL.md,0
-S215,项目维护 · pr,开发与维护,pr,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/pr/SKILL.md,0
-S216,项目维护 · product recording,开发与维护,product-recording,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/product-recording/SKILL.md,0
-S217,项目维护 · react scan,开发与维护,react-scan,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/react-scan/SKILL.md,0
-S218,项目维护 · release,开发与维护,release,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/release/SKILL.md,0
-S219,项目维护 · remotion new markup,开发与维护,remotion-new-markup,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/remotion-new-markup/SKILL.md,0
-S220,项目维护 · sign windows,开发与维护,sign-windows,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/sign-windows/SKILL.md,0
-S221,项目维护 · skill locations,开发与维护,skill-locations,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/skill-locations/SKILL.md,0
-S222,项目维护 · studio checklist,开发与维护,studio-checklist,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/studio-checklist/SKILL.md,0
-S223,项目维护 · studio config option lifecycle,开发与维护,studio-config-option-lifecycle,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/studio-config-option-lifecycle/SKILL.md,0
-S224,项目维护 · studio css reset,开发与维护,studio-css-reset,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/studio-css-reset/SKILL.md,0
-S225,项目维护 · studio diagnostics,开发与维护,studio-diagnostics,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/studio-diagnostics/SKILL.md,0
-S226,项目维护 · studio loop,开发与维护,studio-loop,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/studio-loop/SKILL.md,0
-S227,项目维护 · studio mode,开发与维护,studio-mode,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/studio-mode/SKILL.md,0
-S228,项目维护 · studio perf,开发与维护,studio-perf,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/studio-perf/SKILL.md,0
-S229,项目维护 · studio,开发与维护,studio,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/studio/SKILL.md,0
-S230,项目维护 · timeline layout reveal,开发与维护,timeline-layout-reveal,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/timeline-layout-reveal/SKILL.md,0
-S231,项目维护 · triaging external prs,开发与维护,triaging-external-prs,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/triaging-external-prs/SKILL.md,0
-S232,项目维护 · update chrome binaries test region,开发与维护,update-chrome-binaries-test-region,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/update-chrome-binaries-test-region/SKILL.md,0
-S233,项目维护 · update codex plugin,开发与维护,update-codex-plugin,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/update-codex-plugin/SKILL.md,0
-S234,项目维护 · update ffmpeg,开发与维护,update-ffmpeg,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/update-ffmpeg/SKILL.md,0
-S235,项目维护 · update from upstream main,开发与维护,update-from-upstream-main,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/update-from-upstream-main/SKILL.md,0
-S236,项目维护 · update legal pdfs,开发与维护,update-legal-pdfs,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/update-legal-pdfs/SKILL.md,0
-S237,项目维护 · update stars,开发与维护,update-stars,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/update-stars/SKILL.md,0
-S238,项目维护 · update version,开发与维护,update-version,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/update-version/SKILL.md,0
-S239,项目维护 · upgrade caniuse,开发与维护,upgrade-caniuse,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/upgrade-caniuse/SKILL.md,0
-S240,项目维护 · upgrade mediabunny,开发与维护,upgrade-mediabunny,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/upgrade-mediabunny/SKILL.md,0
-S241,项目维护 · upload element previews,开发与维护,upload-element-previews,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/upload-element-previews/SKILL.md,0
-S242,项目维护 · upload r2,开发与维护,upload-r2,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/upload-r2/SKILL.md,0
-S243,项目维护 · v5 breaking changes,开发与维护,v5-breaking-changes,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/v5-breaking-changes/SKILL.md,0
-S244,项目维护 · vercel,开发与维护,vercel,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/vercel/SKILL.md,0
-S245,项目维护 · version,开发与维护,version,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/version/SKILL.md,0
-S246,项目维护 · video report,开发与维护,video-report,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/video-report/SKILL.md,0
-S247,项目维护 · visual mode,开发与维护,visual-mode,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/visual-mode/SKILL.md,0
-S248,项目维护 · web renderer test,开发与维护,web-renderer-test,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/web-renderer-test/SKILL.md,0
-S249,项目维护 · writing docs,开发与维护,writing-docs,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/writing-docs/SKILL.md,0
-S250,项目维护 · writing tests,开发与维护,writing-tests,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/writing-tests/SKILL.md,0
-S251,Remotion 官方制作规范,整片与模板,remotion-best-practices,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-best-practices/SKILL.md,0
-S252,Remotion 字幕,配音与字幕,remotion-captions,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-captions/SKILL.md,0
-S253,新建视频工程,整片与模板,remotion-create,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-create/SKILL.md,0
-S254,Remotion 文档,整片与模板,remotion-docs,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-docs/SKILL.md,0
-S255,视频元素库,整片与模板,remotion-elements,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-elements/SKILL.md,0
-S256,交互视频,整片与模板,remotion-interactivity,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-interactivity/SKILL.md,0
-S257,框架许可,开发与维护,remotion-license,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-license/SKILL.md,0
-S258,地图动画,整片与模板,remotion-maps,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-maps/SKILL.md,0
-S259,标记与排版,整片与模板,remotion-markup,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-markup/SKILL.md,0
-S260,媒体素材合成,剪辑与交付,remotion-multimedia,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-multimedia/SKILL.md,0
-S261,视频导出,剪辑与交付,remotion-render,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-render/SKILL.md,0
-S262,云端部署,开发与维护,remotion-saas,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-saas/SKILL.md,0
-S263,可视化编辑器,整片与模板,remotion-studio,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-studio/SKILL.md,0
-S264,项目维护 · remotion upgrade,开发与维护,remotion-upgrade,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-upgrade/SKILL.md,0
-S265,项目维护 · skia add test,开发与维护,skia-add-test,google/skia,源码/09_配套引擎与旧版/58_skia/_agents/skills/skia-add-test/SKILL.md,0
-S266,项目维护 · skia gn workflow,开发与维护,skia-gn-workflow,google/skia,源码/09_配套引擎与旧版/58_skia/_agents/skills/skia-gn-workflow/SKILL.md,0
-S267,项目维护 · skia style check,开发与维护,skia-style-check,google/skia,源码/09_配套引擎与旧版/58_skia/_agents/skills/skia-style-check/SKILL.md,0
+﻿技能编号,用途,类别,原名,上游项目,原始路径,相同内容的其他位置数,适用场景,输入,输出,操作,限制
+S001,三维机械剖切与分层讲解,三维与剖切,explainer-video,doorlessai/explainer-video,源码/02_整片与视频模板/01_explainer-video/skills/explainer-video/SKILL.md,0,需要看清外壳下的结构、位置和运动,结构草图、部件尺寸、动作顺序,Three.js 或 Canvas 讲解动画,先建独立部件，再按层隐藏、剖开或移动镜头,缺尺寸时标为示意
+S002,口播字幕叠加,配音与字幕,captions-overlay,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/.agents/skills/captions-overlay/SKILL.md,1,旁白需在画面上方独立显示,带时间码的文字、背景画面,独立字幕层,在弹出、固定字幕带或嵌入排版中选一种，最后叠加,避免随转场裁切字幕
+S003,更新日志视频,整片与模板,changelog-video,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/.agents/skills/changelog-video/SKILL.md,1,把一周产品变化讲成一条短片,Markdown 更新清单、标识,品牌更新短片,筛选重点，配界面演示、旁白和结尾,原模板为方形，竖版需重排
+S004,动作匹配剪辑,动效与包装,cut-the-curve,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/.agents/skills/cut-the-curve/SKILL.md,1,相邻镜头都在运动，直接切换有顿挫,前后镜头、速度曲线,速度衔接的转场,在运动中段匹配推进、拉远、下落或焦点变化,核对位移方向和速度
+S005,连续运动设计,动效与包装,motion-doctrine,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/.agents/skills/motion-doctrine/SKILL.md,1,多场景看起来像一张张独立幻灯片,分镜、主视觉和切点,全片动作规则,确定贯穿运动，再设计各镜头进场与离场,信息停留阶段应保持稳定
+S006,放大光标演示,动效与包装,oversized-cursor,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/.agents/skills/oversized-cursor/SKILL.md,1,屏幕录制中点击位置不醒目,界面图、点击坐标、操作节奏,可跟随的鼠标指针动画,放大指针，设置移动弧线和点击反馈,避免遮挡按钮文字
+S007,转场合成检查,动效与包装,seam-craft,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/.agents/skills/seam-craft/SKILL.md,1,两镜衔接时有黑帧、露底或遮罩错误,镜头图层和交叠时间,可正确渲染的过渡段,核对层序、遮罩、边缘与重叠帧,动势设计另看 S004
+S008,叶片分开揭题,动效与包装,canopy-part-title,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/registry/blocks/canopy-part-title/SKILL.md,0,自然主题片头需要前景揭幕,短标题、配色,枝叶分开露出标题的场景,调整前景运动幅度和标题停留时间,留出无遮挡阅读区
+S009,翻格换字标题,动效与包装,code-slice-hero,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/registry/blocks/code-slice-hero/SKILL.md,0,需要用相同版面展示两句对照标题,前后两句标题、网格密度,分块翻转字幕,设置翻转波面和正反面文案,长标题易在网格中断裂
+S010,立方体轮播,动效与包装,cuboid-carousel,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/registry/blocks/cuboid-carousel/SKILL.md,0,多项产品或案例依次展示,图片序列、标题、节拍,沿波形移动的立体轮播,替换各面内容并调整前景停留,控制透视，防止文字过度倾斜
+S011,冰晶标识环绕,动效与包装,frost-sequence-camera-orbit,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/registry/blocks/frost-sequence-camera-orbit/SKILL.md,0,品牌标识需要环绕、碎裂、重组,标识、两段短文案,冰晶环绕镜头序列,对齐相机轨迹与两次文字重组时刻,短片先裁定可用时长
+S012,雾中玻璃聚字,动效与包装,glass-shard-title,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/registry/blocks/glass-shard-title/SKILL.md,0,想用碎片从空中汇成标题,短句、雾色、碎片样式,玻璃拼合大标题,设置碎片汇集时机，拼合后留静止帧,检查背景和透明文字对比
+S013,点阵球环绕卡,动效与包装,orbit-card,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/registry/blocks/orbit-card/SKILL.md,0,突出单项能力或卖点,卡片素材、卖点,绕点阵球运动的功能卡,换入卡片内容，沿预设相机轨迹预览,别在侧转阶段放小字
+S014,线框穿梭换题,动效与包装,wireframe-portal-title,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/registry/blocks/wireframe-portal-title/SKILL.md,0,技术片头要从主问题切换到结论,两句短标题、线框颜色,穿过线框通道的双段标题,设置通道打开、标题穿出和换字节点,检查字距及边缘裁剪
+S015,固定版本渲染测试,开发与维护,registry-pinned-command,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/scripts/fixtures/registry-pinned-command/SKILL.md,0,复查注册表示例如何锁定 CLI 版本,测试夹具、版本号,渲染命令核查记录,只比对测试夹具中的版本和参数,不作为生产渲染入口
+S016,年度回顾卡片,整片与模板,agent-wrapped,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/skills/community/agent-wrapped/SKILL.md,0,用已授权摘要呈现个人年度数据,脱敏笔记、数据和里程碑,回顾视频或统计页,按主题汇总后突出数字和年度节点,避免公开私人记录
+S017,Figma 分镜转动效,整片与模板,figma,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/skills/figma/SKILL.md,0,已有设计稿要还原成视频状态,有权访问的画板和组件,素材、视觉变量和动态场景,导出关键状态，再补中间运动,需核对字体和访问权限
+S018,HyperFrames 命令行,整片与模板,hyperframes-cli,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/skills/hyperframes-cli/SKILL.md,0,需创建工程、查错、预览或导出,工程路径、命令、输出要求,检查结果、预览或渲染文件,查本地 CLI 版本，按检查、预览、渲染顺序执行,不自动上传工程
+S019,HyperFrames 组件检索,整片与模板,hyperframes-registry,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/skills/hyperframes-registry/SKILL.md,0,想复用标题、转场、字幕或图表模块,所需效果、组件名、画幅,可改动的组件源码,先查看组件参数，再将选中项加入工程,安装前核对依赖与来源
+S020,网页动画合成,整片与模板,hyperframes,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/skills/hyperframes/SKILL.md,0,用 HTML 时间轴组织讲解片,网页场景、音轨、时长,可编辑动画和渲染视频,先定义画幅和总时长，逐场排布，调用 S018 预览导出,检查媒体加载和进度可定位性
+S021,补齐视频素材,剪辑与交付,media-use,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/skills/media-use/SKILL.md,0,镜头缺图标、背景声、旁白或转写,镜头所缺素材、用途、授权范围,可用素材和来源记录,先查已授权本地资源，再确定是否需外部服务,不擅自提交私人文件
+S022,动画工程迁移,整片与模板,remotion-to-hyperframes,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/skills/remotion-to-hyperframes/SKILL.md,0,已有 Remotion 等工程需要转成网页视频,原工程、对照帧、目标规格,HyperFrames 工程和对照结果,映射帧号与秒数，逐镜比对画面,只处理可授权使用的工程
+S023,参考片转可编辑分镜,拆片与分镜,reverse-any-video,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/skills/reverse-any-video/SKILL.md,0,要从参考视频拆出可编辑场景,获授权的片段、目标风格,HyperFrames 分镜工程,拆解层次和时间，再用自己的素材重建,仅判断手法时选 S054
+S024,现场演示幻灯片,整片与模板,slideshow,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/skills/slideshow/SKILL.md,0,需要逐步展开、跳页或演讲者备注,演示内容、分支入口、备注,交互演示页面,配置分步显示与热点，用 present 检查,静态视频导出另选 S020
+S025,参考画面风格提取,拆片与分镜,style-sampling,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/skills/style-sampling/SKILL.md,0,要让新一期保持统一的版式和动作,参考帧、目标主题,配色、字体和动效规范,按构图、质感、节奏拆分风格再用于新素材,避免复制标识和原作内容
+S026,HyperFrames 文档查询,整片与模板,hyperframes-docs,heygen-com/hyperframes,源码/02_整片与视频模板/02_hyperframes/docs/skill.md,0,不确定命令或时间属性的写法,版本号、功能名、报错,文档定位和参数说明,按该版本检索 CLI 或合成规则,不直接生成视频
+S027,参考视频转代码方案,拆片与分镜,video-code-studio,zhenbai123/GPT-code-video-skills,源码/01_拆片与分镜/03_GPT-code-video-skills/SKILL.md,0,想把参考片中的动效用代码重新表现,视频、目标主题、可用素材,镜头证据表和代码动画方案,标注关键帧、图层和节奏，转成独立镜头任务,只需识别素材类型用 S054
+S028,讲稿转分镜表,拆片与分镜,video-spec-builder,feicaiclub/video-spec-builder,源码/01_拆片与分镜/04_video-spec-builder/SKILL.md,0,口播需要落实为可执行镜头,文案、画幅、目标时长,逐镜时长、动作和验收点,按语义切句，绑定图像、声音和转场,缺失参数应标明假设
+S029,计数卡与信息图,数据与图解,animated-infographic,iart-ai/motion-skills,源码/04_动效与图文包装/05_motion-skills/skills/animated-infographic/SKILL.md,0,逐项点数、增长或说明组成关系,实际数量、单位、图标,分步信息图和数字动画,对象与计数共用数据，按出现次序累加,连续趋势优先 S031
+S030,运动规律修正,动效与包装,animation-principles,iart-ai/motion-skills,源码/04_动效与图文包装/05_motion-skills/skills/animation-principles/SKILL.md,0,物件运动生硬、轻飘或缺乏重量,原动画、关键动作、时长,修订后的动作曲线,逐项调整预备动作、加速、缓冲和回弹,机械件不能超出结构行程
+S031,动态图表与排名,数据与图解,chart-animation,iart-ai/motion-skills,源码/04_动效与图文包装/05_motion-skills/skills/chart-animation/SKILL.md,0,表格要显示趋势、排名或差异,CSV、系列、时间和单位,动态图表或排名动画,统一量纲与比例，插值数值和图形，再核对终值,缺失数据不要当作零
+S032,二维原理讲解,动效与包装,explainer-video,iart-ai/motion-skills,源码/04_动效与图文包装/05_motion-skills/skills/explainer-video/SKILL.md,0,用平面线条和图形讲清过程,主题、讲稿、符号和步骤,连续二维解释动画,一镜只推进一个关键变化，再补标签,复杂三维剖切用 S001
+S033,逐帧代码绘制,动效与包装,javascript-animation,iart-ai/motion-skills,源码/04_动效与图文包装/05_motion-skills/skills/javascript-animation/SKILL.md,0,无图片素材且要精确控制每一帧,图形规则、分辨率、帧率,JavaScript 绘制的动画,按帧号驱动 Canvas 或 SVG 图元,固定随机种子以便复现
+S034,人物条与底栏,动效与包装,lower-thirds,iart-ai/motion-skills,源码/04_动效与图文包装/05_motion-skills/skills/lower-thirds/SKILL.md,0,实拍上要叠姓名、职务或提示条,文字、安全区、品牌色,透明背景信息条,分层制作进场、停留、离场并检查透明通道,不要挡住原有字幕
+S035,全片动效美术设计,动效与包装,motion-art-direction,iart-ai/motion-skills,源码/04_动效与图文包装/05_motion-skills/skills/motion-art-direction/SKILL.md,0,多种动效组合时视觉风格不统一,主题、风格参考、品牌要求,色板、排版和运动规则,先定主次信息和形状语言，再做一镜试样,不直接取代渲染工具
+S036,React 数据视频,动效与包装,remotion-video,iart-ai/motion-skills,源码/04_动效与图文包装/05_motion-skills/skills/remotion-video/SKILL.md,0,文案和数据需批量替换并输出影片,数据、字体、画幅、帧率,Remotion 合成工程,用帧数控制各段和插值，再导出首尾帧验证,避免依赖真实时间计时
+S037,软件发布演示片,动效与包装,repo-launch-video,iart-ai/motion-skills,源码/04_动效与图文包装/05_motion-skills/skills/repo-launch-video/SKILL.md,0,要展示代码项目的实际改进,项目说明、版本记录、演示样例,功能演示和发布短片,从实际变更中选卖点，逐一安排操作镜头,别演示尚未实现的能力
+S038,口播补画面,动效与包装,talking-head-b-roll,iart-ai/motion-skills,源码/04_动效与图文包装/05_motion-skills/skills/talking-head-b-roll/SKILL.md,0,已有讲话视频需要插入示意或证据,视频、逐词时间和补充素材,出镜与补画面的切换时间线,根据关键词切入图解，句末切回说话人,保留原声连续性
+S039,短篇主题讲解,整片与模板,video-explainer,petergyang/video-explainer,源码/02_整片与视频模板/06_video-explainer/skills/video-explainer/SKILL.md,0,把文章或主题压缩成约一分钟叙事,文章、主题或代码、参考样式,简明讲稿与讲解短片,提取单个问题，逐段设计证据和结论,长内容先拆集
+S040,粗体海报开场,动效与包装,frame-bold-poster,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-bold-poster/SKILL.md,0,片头需要突出大数字和多行标题,醒目数字、三行短文,斜排数字与分行揭题动画,画出强调线，再落入数字并依次升起标题,留出斜排边缘
+S041,醒目章节编号,动效与包装,frame-bold-signal,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-bold-signal/SKILL.md,0,长片需快速提示章节切换,章号、导航词、短标题,深底彩色章节卡,先标章号，再滑入色块和标题,导航词不要喧宾夺主
+S042,极简逐字揭题,动效与包装,frame-build-minimal,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-build-minimal/SKILL.md,0,用大量留白强调一个词,关键词、字体、强调色,细线和逐字标题,安排文字逐个显现，叠加细线呼吸动作,不适合长段说明
+S043,分屏手写标题,动效与包装,frame-creative-voltage,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-creative-voltage/SKILL.md,0,要把印刷标题和手写词做对比,主标题、短手写词,错位分屏和笔画动画,先滑入分屏，再描绘强调词,确认字体能显示中文
+S044,新闻风数据图,数据与图解,frame-data-chart-nyt,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-data-chart-nyt/SKILL.md,0,报道式讲解需逐步呈现区间和变化,序列、区间、数据来源,折线、柱形或范围带,先显刻度再揭示数据，保留来源行,不要省略坐标单位
+S045,柱形与数字联动,数据与图解,frame-data-rollup,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-data-rollup/SKILL.md,0,柱条升高时数值要同步滚动,系列值、标签、起止帧,带弹性增长的数字柱状卡,数字与柱高共用同一进度并锁定最终值,避免弹性造成错误读数
+S046,蓝白分屏金句,动效与包装,frame-electric-studio,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-electric-studio/SKILL.md,0,一段关键引语需逐行强调,短引语、作者、配色,分屏引文卡,从中心拉开面板，再逐行展示语句,核对引用来源
+S047,数字故障标题,动效与包装,frame-glitch-title,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-glitch-title/SKILL.md,0,章节切换想要短促电子干扰,标题、干扰强度和持续时间,色偏、错行与故障转场,把干扰限制在切点，随后恢复清晰,避免高频强闪
+S048,胶片漏光章节卡,动效与包装,frame-light-leak-cinema,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-light-leak-cinema/SKILL.md,0,片头或章节切换需要复古质感,背景、标题、光斑位置,漏光和颗粒效果,叠加柔光与颗粒，按画幅调整遮幅,竖屏重新检查黑边
+S049,流动背景引语,动效与包装,frame-liquid-bg-hero,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-liquid-bg-hero/SKILL.md,0,静态金句需要柔和流体底纹,引语、背景配色、位移幅度,流体背景和文字层,只对背景做位移，文字保持独立,避免扭曲正文
+S050,标识拼合片尾,动效与包装,frame-logo-outro,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-logo-outro/SKILL.md,0,品牌标志需要分段汇聚到结尾,授权标识、标语、底色,发光拼合片尾,分块拼合后减弱辉光，再显示标语,保留标志比例
+S051,大数字统计卡,数据与图解,frame-pentagram-stat,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-pentagram-stat/SKILL.md,0,有一个核心指标需一眼读出,指标值、单位、对照值,主数字和辅助横条,先显示大数字，再补横条、说明和来源,别把百分比和百分点混用
+S052,放射节点图,动效与包装,frame-takram-organic,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/frame-takram-organic/SKILL.md,0,一个核心概念需要展开多项关联,中心概念、关联项、连线,放射式节点动画,先画中心和曲线，再依次弹出周边节点,复杂精确拓扑用 P39
+S053,光标拖尾逐词揭示,动效与包装,vfx-text-cursor,nexu-io/html-video,源码/02_整片与视频模板/07_html-video/templates/vfx-text-cursor/SKILL.md,0,短句需要配合移动光线出现,分词、方向、节奏,光线拖尾与逐词动画,沿阅读方向移动光标，在词边界揭字,光效不能盖住笔画
+S054,逐镜拆片与音效定位,拆片与分镜,rea-video,JuneYaooo/rea-video,源码/01_拆片与分镜/08_rea-video/skills/rea-video/SKILL.md,0,查明某个效果怎样拍、怎样剪,参考片、疑问片段、关注点,带时间码的画面、字幕和拟音拆解,对照前后帧与音轨，标注切点和推断依据,仅凭画面不能断言生成工具
+S055,网页产品运镜,拆片与分镜,video-shotcraft,Vincentwei1021/video-shotcraft,源码/01_拆片与分镜/09_video-shotcraft/SKILL.md,0,要让操作演示有全景、局部和节拍,真实页面、主流程、音乐,镜头表和产品演示片,先录取可用操作，再按节奏安排特写与移动,避免拍入登录信息
+S056,三维资产准备,三维与剖切,3d-asset-generation,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/3d-asset-generation/SKILL.md,0,缺少模型，需要寻找、重建或生成部件,对象描述、参考图、格式与预算,待检三维模型,优先找授权资产，再选择建模或生成，检查网格和尺度,生成模型不作工程尺寸依据
+S057,ACE-Step 音乐生成,配音与字幕,acestep,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/acestep/SKILL.md,1,需要独立的配乐、人声或分轨,曲风、速度、段长、授权音源,音乐片段或分离音轨,设定节拍与情绪，先试生成短段再接续,需相应模型或服务，核对音乐授权
+S058,语音对话应用开发,开发与维护,agents,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/agents/SKILL.md,1,开发可实时应答的 ElevenLabs 语音助手,对话流程、音色、服务配置,交互式语音应用方案,定义角色与应答边界，用测试问题验收,普通旁白改用 P17
+S059,多平台文生视频,AI 与服务,ai-video-gen,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/ai-video-gen/SKILL.md,0,希望按参考图、预算和镜头选生成服务,镜头描述、画幅、可用服务,生成片段或平台选择方案,按 OpenMontage 的可用接口匹配模型，先做短片试验,云端需权限及费用确认
+S060,Atlas 影像服务,AI 与服务,atlas-cloud,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/atlas-cloud/SKILL.md,0,已有 Atlas 网关需生成或编辑图像和视频,提示词、授权参考、模型名,图像或视频素材,选该网关支持的任务与参数，跟踪任务结果,需联网和有效额度
+S061,HeyGen 分镜数字人,AI 与服务,avatar-video,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/avatar-video/SKILL.md,1,要逐镜指定数字人、声音、背景和对白,授权角色、逐场脚本、声音配置,分场数字人口播视频,按场景指定形象和语音，用短句校验口型,需服务授权和人物许可
+S062,Azure 语音转写,配音与字幕,azure-speech-to-text,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/azure-speech-to-text/SKILL.md,1,已有 Azure 资源且要把录音转为字幕,可上传录音、语言、区域配置,转写文本和分段时间,调用快速转写，校正语种与专有名词,私人录音优先 P49
+S063,Azure 神经配音,配音与字幕,azure-text-to-speech,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/azure-text-to-speech/SKILL.md,1,需要 SSML 控制语速、停顿和发音,可提交文本、音色、SSML,旁白音频,选择区域和声音，标好停顿后逐句试听,需服务权限，合成声应标识
+S064,Mermaid 矢量流程图,数据与图解,beautiful-mermaid,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/beautiful-mermaid/SKILL.md,1,已有流程图源，想嵌入动画,Mermaid 文本、主题、画幅,SVG 或 PNG,用 Beautiful Mermaid 渲染并检查中文和连线,需交互时用 P40
+S065,FLUX 图像接口,AI 与服务,bfl-api,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/bfl-api/SKILL.md,1,将 BFL 生图接到自动化制作流程,授权提示词、接口和输出尺寸,图片和任务状态记录,按服务规则提交任务、轮询并保存素材,需联网和额度，避免重复扣费
+S066,程序化粒子与动作,动效与包装,canvas-procedural-animation,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/canvas-procedural-animation/SKILL.md,0,角色附近需要风雨、粒子或循环步态,图层、轨迹参数、循环长度,Canvas 或 p5.js 特效,以时间和固定随机种子驱动粒子及形变,避免逐帧随机导致闪烁
+S067,角色动画验收,动效与包装,character-animation-qa,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/character-animation-qa/SKILL.md,0,检查角色关节、图层和成片异常,角色数据、动画预览、输出片,关键帧和问题记录,先校验数据，再抽取动作极值和转折帧,检查不能替代修正绑定
+S068,二维角色绑定,动效与包装,character-rigging,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/character-rigging/SKILL.md,0,角色需要反复使用多套姿势,分层图、关节位置、遮挡关系,可复用角色绑定数据,分离部件，标旋转中心、父子关系和活动范围,只适用于可分件角色
+S069,ComfyUI 工作流接入,AI 与服务,comfyui,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/comfyui/SKILL.md,0,把已有图像、视频或音乐节点图接入制作,工作流 JSON、模型和素材,节点运行结果与素材,核对模型和节点，再映射输入输出并小样验证,不要直接运行未审查的自定义节点
+S070,HeyGen 提示词成片,整片与模板,create-video,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/create-video/SKILL.md,1,用简短描述生成整条介绍片,主题、受众、语言和时长,自动编排的视频草稿,写清分段目标，生成后核实台词和画面,精确控制人物与场景用 S061
+S071,D3 图元与数据绑定,数据与图解,d3-viz,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/d3-viz/SKILL.md,0,图表需要特殊布局、交互或地图,结构化数据、视觉映射,SVG 或交互可视化,将唯一键绑定图元，计算比例尺并处理增删,普通折线图选 P37
+S072,百炼语音与图像,AI 与服务,dashscope,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/dashscope/SKILL.md,0,同一平台完成中文配音、识别或插图,对应任务的文字或授权音频、模型,旁白、带时间转写或图像,先区分合成、识别与画面任务，再选择百炼模型,需联网，三类返回格式不同
+S073,豆包中文配音,配音与字幕,doubao-tts,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/doubao-tts/SKILL.md,0,要比较普通话、方言或多语种表达,可提交文案、语言、授权音色,试读或正式旁白,核对音色可用语言，按短句试读后统一语速,需火山引擎语音权限
+S074,ElevenLabs 多轨声音,配音与字幕,elevenlabs,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/elevenlabs/SKILL.md,0,需要对白、旁白和环境音分开生成,台词、说话人、音效描述,分轨语音、音效或音乐,按任务拆分语音、音效、音乐请求，再混音,联网计费，仿声需授权
+S075,授权人物面部替换,AI 与服务,faceswap,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/faceswap/SKILL.md,1,获授权演示片需要替换出镜面部,具备许可的源视频与人物图,处理后的人物片段,核实双方授权，试短段并检查侧脸和遮挡,未经许可不得使用或上传
+S076,FFmpeg 预处理与合成,剪辑与交付,ffmpeg,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/ffmpeg/SKILL.md,1,素材尺寸、编码、音量或声道不一致,素材文件、目标规格,转码素材、独立音轨或合成片,先探测流信息，设置映射、滤镜和编码后核验,输出到新文件
+S077,Fish Audio 多语种配音,配音与字幕,fish-audio-tts,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/fish-audio-tts/SKILL.md,0,希望调整叙述情绪或复用授权声音,台词、语言、获准音色编号,配音片段,按语言选声音，以同一句比较情绪和语速,需服务权限，不使用无授权声音
+S078,FLUX 画面设计,AI 与服务,flux-best-practices,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/flux-best-practices/SKILL.md,1,要根据多张参考图控制色彩、构图与文字,授权参考图、提示词、品牌色,可重复的生图参数和画面,先固定主体和构图，再逐步调整细节,精确中文和数字建议后期排版
+S079,React 组件动效,动效与包装,framer-motion,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/framer-motion/SKILL.md,1,卡片、按钮或物体进入时缺乏自然变化,组件、动作状态、节拍,Framer Motion 动效组件,用变体定义起止状态，控制错峰与弹性,渲染视频应使用可控的时间基准
+S080,Gemini 连续视频编辑,AI 与服务,gemini-omni,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/gemini-omni/SKILL.md,0,对同一段视频按多轮要求修改,可上传片段、逐轮修改要求,修改后的短片,每轮只改一个可观察特征，保留前版对比,需联网且素材获准上传
+S081,Grok 图像和视频,AI 与服务,grok-media,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/grok-media/SKILL.md,0,已有 xAI 服务要生图、改图或补镜,提示词、获授权图像、镜头规格,图像或视频片段,选图像编辑或图生视频，完成后核对主体,先核对服务额度和数据去向
+S082,GSAP 基础动画,动效与包装,gsap-core,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/gsap-core/SKILL.md,0,单个或一组对象需移动、缩放和错峰,目标元素、初末值和时长,补间动画,选 to 或 fromTo，设置缓动、延迟和重复,多段嵌套改选 S088
+S083,GSAP 框架接入,动效与包装,gsap-frameworks,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/gsap-frameworks/SKILL.md,0,Vue 或 Svelte 组件切换后仍有残留动作,组件、生命周期、动画对象,可正常卸载的动画组件,在挂载后建动画，销毁时清理上下文,React 项目优先 S086
+S084,GSAP 卡顿排查,动效与包装,gsap-performance,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/gsap-performance/SKILL.md,0,网页动画掉帧或不断重排,原动画、性能记录,调整过的渲染策略,分离读写操作，优先位移和透明度，再测帧率,先找耗时来源再改
+S085,GSAP 插件选用,动效与包装,gsap-plugins,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/gsap-plugins/SKILL.md,0,需要拆字、拖动、布局变形等特效,效果说明、元素、工程版本,插件接入方案,确认所需插件，注册后仅应用于指定对象,核对版本、依赖和使用许可
+S086,GSAP 与 React 生命周期,动效与包装,gsap-react,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/gsap-react/SKILL.md,0,React 重渲染导致动画重复或失效,组件、引用和依赖,具备清理逻辑的动画组件,用 useGSAP 管理作用范围和重建时机,防止开发模式触发两次
+S087,滚动驱动动画,动效与包装,gsap-scrolltrigger,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/gsap-scrolltrigger/SKILL.md,0,滚动到某段时需要固定、推进或揭示,滚动区、触发点、动画,ScrollTrigger 页面动效,定义起止位置，把滚动进度映射到时间轴,出片前固定滚动进度
+S088,GSAP 多段时间轴,动效与包装,gsap-timeline,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/gsap-timeline/SKILL.md,0,多个动画需要对齐旁白或相互错开,元素、节拍点、动作持续时间,可嵌套的时间线,为关键句设标签，按相对时间插入动作,避免多处重复控制同一属性
+S089,GSAP 参数映射,动效与包装,gsap-utils,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/gsap-utils/SKILL.md,0,需在数字、帧号和位移之间换算,数值区间、步长、边界,插值或映射函数,按范围用 clamp、mapRange、snap 等组合,确认边界与零长度区间
+S090,旧版 HeyGen 接口迁移,AI 与服务,heygen,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/heygen/SKILL.md,1,维护同时包含脚本生成和数字人控制的旧项目,旧工程和服务配置,替换接口的对应表,提示词整片转 S070，分镜人物转 S061,该说明已弃用，不用于新项目
+S091,HyperFrames 动作编排,动效与包装,hyperframes-animation,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/hyperframes-animation/SKILL.md,0,网页场景要有多阶段动作和转场,场景节点、主动作、转折点,场景动画时间线,先安排主运动，再加辅助动效和过渡,静态设计用 S094
+S092,HyperFrames 本地调试,整片与模板,hyperframes-cli,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/hyperframes-cli/SKILL.md,0,在 OpenMontage 流程中检查布局或渲染问题,网页视频工程、报错,布局快照和修正记录,核对本机版本，再按 lint、预览、渲染逐步定位,不要默认下载其他版本
+S093,HyperFrames 合成结构,整片与模板,hyperframes-core,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/hyperframes-core/SKILL.md,0,网页片段时间、图层或嵌套关系错误,合成 HTML、素材时长,可解析的时间属性和图层,检查 clip 标记、开始时间与持续时长,先统一秒、帧和时间基准
+S094,HyperFrames 美术与旁白,整片与模板,hyperframes-creative,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/hyperframes-creative/SKILL.md,0,需要先定字体、配色和讲解节拍,内容简报、参考图、文案,设计规范和关键场景草案,按内容层级定版式，再对齐旁白重音,具体运动另用 S091
+S095,HyperFrames 语音与媒体,剪辑与交付,hyperframes-media,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/hyperframes-media/SKILL.md,0,要让多来源配音和素材接入同一时间线,分句稿、音色、媒体目录,旁白文件及可排布素材,核对 audio.mjs 与服务配置，生成后实测时长,云端语音需权限和费用确认
+S096,HyperFrames 组件接线,整片与模板,hyperframes-registry,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/hyperframes-registry/SKILL.md,0,已有目标模块，需在工程中调参和排时,模块、时间轴、可调变量,可播放的组件实例,核对组件来源，接入后设置持续时间和参数,找模块先看 S019
+S097,OpenMontage 网页成片,整片与模板,hyperframes,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/hyperframes/SKILL.md,0,需要在 OpenMontage 内编排网页视频全流程,制作简报、素材、输出规格,HyperFrames 合成工程,按设计、分镜、素材、时间轴和导出依次执行,先核实本机脚本和 CLI 版本
+S098,可灵官方媒体接口,AI 与服务,kling-official,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/kling-official/SKILL.md,0,采用可灵生成图片、视频或语音,获准提交的素材、提示词、模型,对应任务的媒体文件,核对官方接口支持的输入，先小样再提交长任务,需有效凭据和额度
+S099,Lottie 动作优化,动效与包装,lottie-bodymovin,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/lottie-bodymovin/SKILL.md,1,已有矢量动画需调整节奏和弹性,AE 工程或 Bodymovin 动画,经预览的 Lottie 动画,在原动画调整缓动和关键帧，再比较导出前后,部分 AE 特效不能直接导出
+S100,LTX 短镜头生成,AI 与服务,ltx2,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/ltx2/SKILL.md,1,想用文字或参考图补一段动态画面,镜头描述、模型和画幅,短视频素材,核实 LTX 模型配置，先低成本试镜,需适配的模型环境或服务
+S101,Lyria 背景音乐,配音与字幕,lyria,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/lyria/SKILL.md,0,需要和节奏一致的生成式音乐,曲风、配器、段落节拍,音乐片段,核实 Gemini 服务配置，生成后测时长和重音,需联网及音乐使用许可
+S102,Manim 教学分镜,数据与图解,manim-composer,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/manim-composer/SKILL.md,1,有概念但不确定动画怎样分步骤,教学目标、前置知识、例题,逐场演示方案,列出已知量、变换和结论，再交给 S103 或 S104,本步骤不直接出片
+S103,Manim 社区版动画,数据与图解,manimce-best-practices,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/manimce-best-practices/SKILL.md,1,公式、尺寸和几何推导使用 manim,公式或坐标、场景脚本,可渲染 Scene 与视频,用社区版 API 定义对象、变换和停顿,与 manimlib 环境分开
+S104,ManimGL 动画,数据与图解,manimgl-best-practices,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/manimgl-best-practices/SKILL.md,1,已有基于 manimlib 的交互场景,ManimGL 工程、相机和对象,OpenGL 预览或动画,按 manimgl 版本核对场景与相机 API,普通社区版用 S103
+S105,素材落盘与来源记录,剪辑与交付,media-use,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/media-use/SKILL.md,0,需要重复使用音效、图标或配乐,用途、时长、来源限制,本地媒体和来源清单,先查已有素材，再保存选中版本和出处,不自动上传或采购
+S106,海螺视频生成,AI 与服务,minimax-h3,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/minimax-h3/SKILL.md,0,用 MiniMax H3 补动态画面,镜头描述、参考图、运行方式,生成片段,先选已配置的本地或服务接口，再逐镜验证,不同接入方式的参数和费用不同
+S107,短篇动态设计,动效与包装,motion-graphics,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/motion-graphics/SKILL.md,0,标题、数字或图形运动本身就是主体,一句核心信息、数据、时长,短动效画面,给每个动作分配出现、阅读和离场时长,长篇讲解改用 S039
+S108,音乐卡点剪辑,配音与字幕,music-to-video,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/music-to-video/SKILL.md,0,已有音乐，需要画面随节拍切换,授权音轨或视频、候选镜头,节拍标记和卡点时间线,提取节拍与段落，强拍切镜，弱拍留动作,别为卡点截断关键台词
+S109,ElevenLabs 音乐,配音与字幕,music,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/music/SKILL.md,1,需要片头曲、短配乐或带词歌曲,风格、段落、时长、可用歌词,音乐音轨,按用途写配器和节奏，试听后截取合适段落,需服务权限与音乐使用许可
+S110,Pika 同步音画,AI 与服务,pika-h3-flex,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/pika-h3-flex/SKILL.md,0,需要短镜头同时生成动作和对应声音,首尾参考或文字、场景声说明,带声音的生成短片,明确动作时间和声源，再核对声画触发点,需联网，原声轨与新音效避免叠响
+S111,Playwright 网页录屏,剪辑与交付,playwright-recording,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/playwright-recording/SKILL.md,1,相同网页操作需多次稳定录制,测试页面、操作步骤、窗口尺寸,可重复的操作录屏,固定窗口、等待字体加载，执行操作并录制,使用演示数据，避开敏感页面
+S112,二维姿态与表情库,动效与包装,pose-library-design,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/pose-library-design/SKILL.md,0,同一角色需要循环动作和多表情,已绑定角色、动作列表,复用姿态和动作周期,记录关键姿态、过渡帧和循环边界,缺少绑定先用 S068
+S113,九月模型接口适配,开发与维护,provider-model-refresh,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/provider-model-refresh/SKILL.md,0,维护 OpenMontage 九月版音视频模型配置,适配器版本、接口清单,模型与接口对应表,核对主机、模型和输入约束,版本记录，不直接用于成片
+S114,十月服务接口适配,开发与维护,provider-refresh-oct23,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/provider-refresh-oct23/SKILL.md,0,排查十月更新后供应商调用差异,旧请求、目标服务配置,接口迁移清单,逐项复核路由、参数名和支持能力,只适用于对应版本
+S115,OpenMontage 的 Remotion 规范,整片与模板,remotion-best-practices,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/remotion-best-practices/SKILL.md,0,在默认技能目录下组织 React 动画,已有组件、帧率和素材,合成代码调整方案,按字幕、媒体或动画任务阅读对应规则,框架官方入口见 S251
+S116,Remotion 迁移到网页时间轴,整片与模板,remotion-to-hyperframes,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/remotion-to-hyperframes/SKILL.md,0,明确需要把 React 工程改成 HyperFrames,原合成代码、字体、素材,等时长网页工程,匹配帧数、镜头层级和样式，逐场抽帧对照,无需迁移时保持原工程
+S117,OpenMontage 转场与组件,整片与模板,remotion,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/remotion/SKILL.md,1,在工具包已有视频模板里复用共享组件,工程约定、镜头和转场参数,符合模板结构的合成代码,复用现有转场并检查前后段帧数,底层 API 先查 S251
+S118,Seedance 2.0 镜头,AI 与服务,seedance-2-0,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/seedance-2-0/SKILL.md,0,有可用服务，需要生成短篇电影感片段,主体、动作、镜头描述和参考,生成视频素材,写清主体运动和相机运动，生成后检验一致性,需已配置且可付费的服务
+S119,Seedance 2.5 长镜头,AI 与服务,seedance-2-5,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/seedance-2-5/SKILL.md,0,希望一个连续镜头衔接多段动作,分时动作、视角、时长和参考,连续动态片段,先核查网关支持时长，再分段描述动作和运镜,服务限制以实际接口为准
+S120,ElevenLabs 接口配置,开发与维护,setup-api-key,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/setup-api-key/SKILL.md,1,已有语音服务授权需接入工具,本机凭据存储方式和服务配置,连接检查结果,使用本地安全配置，验证最小请求,不把密钥写进项目或聊天
+S121,文字生成音效,配音与字幕,sound-effects,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/sound-effects/SKILL.md,1,需要碰撞、机械启动、环境声等单独音效,声源、距离、节奏、时长,单独音效文件,按动作描述起音、主体和尾音，合成后对齐关键帧,在线服务需权限，离线工程音效可看 L05
+S122,ElevenLabs 语音转字幕,配音与字幕,speech-to-text,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/speech-to-text/SKILL.md,1,已获准将音频交给 Scribe 识别,可上传音频、语言和分段需求,带时间信息的转写文本,调用识别后按句生成字幕，复核停顿,本地保密处理选 P49
+S123,SVG 角色运动,动效与包装,svg-character-animation,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/svg-character-animation/SKILL.md,0,需要控制矢量角色的关节和表情,分层 SVG、轴心、姿态,可预览的矢量角色动画,绑定分组，用时间轴驱动旋转和位移,先校验关节和遮挡
+S124,模拟终端操作,剪辑与交付,synthetic-screen-recording,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/synthetic-screen-recording/SKILL.md,0,教学画面需要可控的命令逐字输入,脱敏命令、输出文字、节奏,终端风格演示动画,用 TerminalScene 安排输入、等待和显示结果,模拟结果不能当作实测日志
+S125,Tailwind 视觉规范,整片与模板,tailwind-design-system,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/tailwind-design-system/SKILL.md,1,网页卡片需要统一配色和间距,色板、字级、组件和断点,可复用的样式变量,定义设计变量，检查各尺寸布局,网页样式不直接渲染成片
+S126,HeyGen Voice1 配音,配音与字幕,text-to-speech,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/text-to-speech/SKILL.md,0,需查询音色、合成语音并获得时间信息,可提交文稿、语言、音色,语音和接口支持的时间信息,查询声音目录，先试读再选择流式或文件输出,需联网，核对可用音色与费用
+S127,三维运动与关键帧,三维与剖切,threejs-animation,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/threejs-animation/SKILL.md,1,模型要旋转、移位、变形或混合动作,分件模型、轨迹、动作片段,Three.js 运动时间线,设置关键帧或混合器，按目标时间取样,轴心与层级先用 S128 校准
+S128,三维坐标与相机,三维与剖切,threejs-fundamentals,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/threejs-fundamentals/SKILL.md,1,搭建新场景或模型位置、朝向异常,坐标系、画幅、尺寸和视角,场景树、相机和渲染器,统一单位，组织父子对象，调整相机裁剪面,先校对方向再加动画
+S129,几何体与管道建模,三维与剖切,threejs-geometry,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/threejs-geometry/SKILL.md,1,需要沿路线生成管段、孔位或重复零件,路径点、直径、间距、数量,网格和实例化模型,按路径构建管体，重复件使用实例，核验接头,内外径及弯曲半径不可混用
+S130,模型点选与交互,三维与剖切,threejs-interaction,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/threejs-interaction/SKILL.md,1,要点选设备、拖动视角或高亮部件,对象、交互事件和选择规则,拾取与控制逻辑,将指针转换到场景坐标，用射线检测命中,离线成片需预先编排操作
+S131,三维照明与阴影,三维与剖切,threejs-lighting,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/threejs-lighting/SKILL.md,1,剖面过黑、轮廓不清或光照失真,模型、光源方向、曝光,灯光与阴影配置,设主光和补光，限定阴影范围后检查反光,避免高光盖住标签
+S132,模型与环境加载,三维与剖切,threejs-loaders,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/threejs-loaders/SKILL.md,1,已有 GLTF、图片或 HDR 需载入场景,资源文件、格式、依赖,加载完成的场景对象,按格式选择加载器，等待完成再取帧,检查贴图路径和压缩解码器
+S133,金属与透明材质,三维与剖切,threejs-materials,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/threejs-materials/SKILL.md,1,要区分金属、塑料、透明罩或剖切面,网格、表面参数、环境光,已赋材质的模型,设置粗糙度、金属度和透明排序,半透明叠层需复查遮挡
+S134,三维景深与辉光,三维与剖切,threejs-postprocessing,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/threejs-postprocessing/SKILL.md,1,镜头需要局部发光、调色或虚实变化,渲染场景、焦点和效果强度,后期处理画面,用 EffectComposer 分步加入效果并对照原图,文字图层尽量保持清晰
+S135,流动和表面着色,三维与剖切,threejs-shaders,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/threejs-shaders/SKILL.md,1,常规材质无法表达水流、电流或热力变化,几何体、时间变量、效果参数,自定义 GLSL 材质,将时间和强度传入着色器，验证首尾帧,视觉示意不能当作仿真结果
+S136,贴图与纹理坐标,三维与剖切,threejs-textures,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/threejs-textures/SKILL.md,1,表面纹理拉伸、方向错误或重复不当,贴图、UV、模型尺寸,经过校正的纹理映射,按材质用途选择色彩空间，调整 UV 与重复比例,先确认纹理授权和分辨率
+S137,可编辑三维环境,三维与剖切,threejs-world-generation,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/threejs-world-generation/SKILL.md,0,想从文字或区域数据搭建可运镜场景,场地描述、分区、尺度和种子,可重复生成的 Three.js 环境,先设地形与区域，再分层放置物件和规划相机,真实位置需经核实的数据
+S138,React 组件重构,开发与维护,vercel-composition-patterns,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/vercel-composition-patterns/SKILL.md,1,维护可复用组件时开关参数过多,组件源码、组合关系,分层组件设计,提取共享状态和组合接口，逐项迁移调用处,开发参考，不选作动效模板
+S139,React 性能检查,开发与维护,vercel-react-best-practices,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/vercel-react-best-practices/SKILL.md,1,React 或 Next.js 预览加载慢,工程、性能记录、关键页面,分项优化清单,检查重复渲染、加载链和包体积,优化后复测原场景
+S140,授权音视频获取,剪辑与交付,video-download,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/video-download/SKILL.md,1,素材有明确下载权限并需要本地剪辑,获准链接、目标格式、片段需求,本机音视频文件,使用受支持的下载方式，记录原始来源并检验文件,不绕过平台访问或下载限制
+S141,本地素材精剪,剪辑与交付,video-edit,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/video-edit/SKILL.md,1,要裁切、拼接、变速、叠画或抽音轨,本地素材、剪辑点、输出要求,剪辑后片段或独立音轨,按剪辑表组织 FFmpeg 操作，检查接缝与声画同步,保留原片，注意变速后字幕
+S142,综合视频制作工具包,剪辑与交付,video-toolkit,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/video-toolkit/SKILL.md,1,多种生成与合成环节需要协同,文案、已有素材、可用服务,镜头资产与 Remotion 工程,按镜头拆解画面、配音、音乐和渲染任务,先核实实际安装的依赖和服务
+S143,视频翻译与重新配音,配音与字幕,video-translate,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/video-translate/SKILL.md,1,已有影片需要其他语言版本,授权原片、目标语、专名表,翻译台词和配音视频,核对术语，按原句时长匹配新语音并复查口型,云端处理前确认上传和声音授权
+S144,本地视频内容分析,拆片与分镜,video-understand,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/video-understand/SKILL.md,1,快速理解一段已有影片讲了什么,本地视频、采样间隔、语种,时间码、帧图和语音摘要,用 FFmpeg 抽帧，再用 Whisper 对齐讲解内容,精细转场和逐帧判断用 S054
+S145,提取项目视觉规范,动效与包装,visual-style,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/visual-style/SKILL.md,1,系列视频需跨工程复用风格,自有参考帧、配色、版式,visual-style.md 规范,提取色值、字体和排版规则，先做样张,不直接复用未授权标识
+S146,网页界面审查,开发与维护,web-design-guidelines,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/web-design-guidelines/SKILL.md,1,视频配套工具页面需要易用性检查,界面代码与目标设备,布局和无障碍问题清单,检查键盘操作、对比度与响应式布局,不用于视频成片质检
+S147,网页导览视频,整片与模板,website-to-video,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.agents/skills/website-to-video/SKILL.md,0,要用网站自身画面介绍产品功能,可访问页面、演示路径、画幅,网页导览和时间轴,先捕捉关键页面，再在 HyperFrames 中编排,使用脱敏演示页面
+S148,多平台生视频兼容说明,AI 与服务,ai-video-gen,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.claude/skills/ai-video-gen/SKILL.md,0,维护 OpenMontage 的旧版 Claude 配置,可用网关、提示词、参考图,对应配置的生成任务,按兼容目录核对服务映射，和 S059 比对,同一镜头避免重复提交
+S149,D3 图表兼容说明,数据与图解,d3-viz,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.claude/skills/d3-viz/SKILL.md,0,既有 Claude 工程要修改定制图形,旧代码、数据结构、交互规则,兼容工程的可视化调整,按原选择器和数据映射增改图元,普通新项目看 S071
+S150,ElevenLabs 声音兼容说明,配音与字幕,elevenlabs,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.claude/skills/elevenlabs/SKILL.md,0,旧版 Claude 项目要续做音轨,原音色、文字、服务配置,延续已有风格的音频,核对旧接口能力，按既有音轨采样率并轨,新项目优先 S074，需授权
+S151,Remotion 兼容规则,整片与模板,remotion-best-practices,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.claude/skills/remotion-best-practices/SKILL.md,0,旧版 Claude 视频工程需查制作规范,旧工程、框架版本、目标效果,适用的合成与字幕规则,先查兼容目录，再与 S251 最新本地说明比对,避免不同版本 API 混用
+S152,HeyGen Starfish 配音,配音与字幕,text-to-speech,OpenMontageInc/OpenMontage,源码/02_整片与视频模板/10_OpenMontage/.claude/skills/text-to-speech/SKILL.md,0,既有项目需要单独生成 Starfish 旁白,可提交文本、音色、语速和音高,独立语音文件,确认服务仍支持该音色与接口，再分句试听,新流程可查 S126，需联网
+S153,浏览器电影感标题,动效与包装,bang-motion,bangtutorial/bang-motion,源码/04_动效与图文包装/11_bang-motion/SKILL.md,0,开场、片头或短插片要突出节奏,短文案、字体、背景、节拍,可播放的网页标题动画,按主标题、辅助词与背景分层排时,竖屏需调整原横版布局
+S154,单个 Remocn 组件,动效与包装,add,Remocn/remocn,源码/04_动效与图文包装/12_remocn/plugins/remocn/skills/add/SKILL.md,0,已有工程只缺一个现成效果,组件名、目标工程、起止帧,可预览的 Sequence 组件,先检查组件文档与来源，再按需加入时间轴,未配注册表先用 S157
+S155,版本变化演示片,开发与维护,changelog,Remocn/remocn,源码/04_动效与图文包装/12_remocn/plugins/remocn/skills/changelog/SKILL.md,0,软件版本更新需要简短演示,版本差异、已合并变更,Remocn 更新视频草稿,将变更压缩成可视化场景并分配帧数,用于软件发布，非通用口播
+S156,Remocn 组件搭配,动效与包装,remocn,Remocn/remocn,源码/04_动效与图文包装/12_remocn/plugins/remocn/skills/remocn/SKILL.md,0,需要组合背景、转场、字幕和界面,画面需求、组件参数、时长,组件组合与工程代码,先选场景结构，再查所需组件并配置时间范围,仅装一个组件用 S154
+S157,Remocn 工程准备,动效与包装,setup,Remocn/remocn,源码/04_动效与图文包装/12_remocn/plugins/remocn/skills/setup/SKILL.md,0,第一次在 Remotion 中接入组件库,项目配置、路径别名、版本,可解析的组件注册配置,核对 components.json 与 TypeScript 别名后试加载,勿覆盖已有自定义设置
+S158,Remocn 分镜成片,动效与包装,video,Remocn/remocn,源码/04_动效与图文包装/12_remocn/plugins/remocn/skills/video/SKILL.md,0,用组件库快速完成短视频,简报、目标时长、画幅,分镜表和合成工程,选择类型，分配帧预算并逐镜组合组件,先完成 S157 的环境检查
+S159,按字幕编排镜头,拆片与分镜,video-director,Agents365-ai/video-podcast-maker,源码/07_配音字幕与口型/16_video-podcast-maker/skills/video-director/SKILL.md,0,口播要从一段一页改为随话切镜,带时间码字幕、旁白和素材,逐句镜头表与切换时间,按语义组织约两到六秒镜头，并对齐字幕提示点,不要切断关键演示
+S160,无人物横屏讲解,配音与字幕,video-podcast-maker-lite,Agents365-ai/video-podcast-maker,源码/07_配音字幕与口型/16_video-podcast-maker/skills/video-podcast-maker-lite/SKILL.md,0,已有选题需自动组织 Azure 配音和 React 成片,主题、讲稿、SSML 及环境,横屏讲解视频,先试读旁白，按 S159 拆镜，再用 Remotion 合成,原流程不覆盖竖屏，需另行适配
+S161,MoneyPrinterTurbo 组片,整片与模板,moneyprinterturbo-video,harry0703/MoneyPrinterTurbo,源码/02_整片与视频模板/20_MoneyPrinterTurbo/docs/skill/SKILL.md,0,题目或讲稿要快速搭配素材成片,主题、素材库、音色和字幕设置,短视频或可修改制作任务,先检查素材相关性与权限，再合成旁白和字幕,不得将素材库片段当作真实现场
+S162,Babylon.js 代码审查,开发与维护,code-review,BabylonJS/Babylon.js,源码/03_三维建模与剖切/25_Babylon.js/.github/skills/code-review/SKILL.md,0,需要评估三维引擎分支的改动风险,基线和分支差异,按严重度整理的审查意见,确定比对范围，沿调用关系检查改动,仅用于项目开发维护，不参与视频制作
+S163,Babylon.js 合并申请准备,开发与维护,create-pr,BabylonJS/Babylon.js,源码/03_三维建模与剖切/25_Babylon.js/.github/skills/create-pr/SKILL.md,0,代码修复已完成，需要整理合并资料,功能分支和测试记录,提交草稿与检查结果,核对上游变化，汇总本地审查与验证记录,仅用于项目开发维护，不参与视频制作
+S164,Babylon.js 审查状态跟踪,开发与维护,monitor-pr,BabylonJS/Babylon.js,源码/03_三维建模与剖切/25_Babylon.js/.github/skills/monitor-pr/SKILL.md,0,同时跟踪多个代码合并申请,申请链接和检查状态,审批与评论状态表,分别统计构建结果、未解决意见和审批人,仅用于项目开发维护，不参与视频制作
+S165,Babylon.js 工具界面迁移,开发与维护,porting-tools-to-fluent,BabylonJS/Babylon.js,源码/03_三维建模与剖切/25_Babylon.js/.github/skills/porting-tools-to-fluent/SKILL.md,0,旧工具面板要改用 Fluent UI,旧界面组件和交互要求,组件迁移方案,先梳理状态与回调，再用模块化工具替换界面,仅用于项目开发维护，不参与视频制作
+S166,Motion 问题修复,开发与维护,fix,motiondivision/motion,源码/04_动效与图文包装/29_motion/.agents/skills/fix/SKILL.md,0,需要针对已知缺陷编写可验证的修复,问题描述、分支或计划,回归测试和修复补丁,先写能重现问题的测试，再修复并复验,仅用于项目开发维护，不参与视频制作
+S167,Motion 改进计划,开发与维护,improve,motiondivision/motion,源码/04_动效与图文包装/29_motion/.agents/skills/improve/SKILL.md,0,需要只读评估代码库并列出改进优先级,工程目录和目标,分项实施计划,收集代码依据，写明每项修改位置和验收方法,仅用于项目开发维护，不参与视频制作
+S168,PixiJS 二维渲染,动效与包装,pixijs,pixijs/pixijs,源码/04_动效与图文包装/31_pixijs/skills/pixijs/SKILL.md,0,需要创建或迁移精灵、粒子与容器,贴图、对象层次、动画规则,PixiJS v8 场景代码,先核对 v8 初始化方式，再加入精灵和更新循环,旧版 API 需先适配
+S169,Fabric.js 提交说明,开发与维护,fabricjs-open-pr,fabricjs/fabric.js,源码/04_动效与图文包装/32_fabric.js/.agents/skills/fabricjs-open-pr/SKILL.md,0,画布引擎修改后需整理贡献说明,变更记录、关联问题,规范化标题和提交摘要,按改动类别提炼结果，列出测试和关联项,仅用于项目开发维护，不参与视频制作
+S170,Mermaid 旧分支迁移,开发与维护,migrate-pr-v13,mermaid-js/mermaid,源码/05_流程与数据图表/36_mermaid/.agents/skills/migrate-pr-v13/SKILL.md,0,需要判断 v12 修复是否仍适用于 v13,旧分支和目标包结构,迁移建议或适配补丁,比对新旧解析路径，保留可验证的差异,仅用于项目开发维护，不参与视频制作
+S171,Mermaid 主分支审查,开发与维护,review-pr,mermaid-js/mermaid,源码/05_流程与数据图表/36_mermaid/.agents/skills/review-pr/SKILL.md,0,合并前核对 v13 变更与仓库要求,代码差异、关联问题、测试,正确性与兼容性意见,逐项检查解析、渲染、测试和任务目标,仅用于项目开发维护，不参与视频制作
+S172,Mermaid 旧分支迁移索引,开发与维护,migrate-pr-v13,mermaid-js/mermaid,源码/05_流程与数据图表/36_mermaid/.claude/skills/migrate-pr-v13/SKILL.md,0,Claude 目录需指向迁移规则,v12 分支和项目根目录,主迁移说明位置,按兼容入口转到 S170 的详细规则,仅用于项目开发维护，不参与视频制作
+S173,Mermaid 图类移植,开发与维护,port-diagram-v13,mermaid-js/mermaid,源码/05_流程与数据图表/36_mermaid/.claude/skills/port-diagram-v13/SKILL.md,0,单个旧图表类型需独立迁入 v13,图形语法、旧版样例、目标包,移植步骤与一致性测试,按解析器、排版、渲染顺序迁移并对比旧图,仅用于项目开发维护，不参与视频制作
+S174,Mermaid 性能对照,开发与维护,pr-perf-review,mermaid-js/mermaid,源码/05_流程与数据图表/36_mermaid/.claude/skills/pr-perf-review/SKILL.md,0,验证流程图渲染改动是否变慢或变大,基线分支、候选改动和图样,渲染耗时、画面差异、包体积,在同一环境跑前后两版并汇总差异,仅用于项目开发维护，不参与视频制作
+S175,Mermaid 审查兼容入口,开发与维护,review-pr,mermaid-js/mermaid,源码/05_流程与数据图表/36_mermaid/.claude/skills/review-pr/SKILL.md,0,Claude 工程需审查 v13 贡献,目标分支、关联说明,符合仓库规则的审查记录,结合任务目标检查改动，主规则见 S171,仅用于项目开发维护，不参与视频制作
+S176,Subtitle Edit 贡献规范,开发与维护,subtitleedit-ai-contributor-guidelines,SubtitleEdit/subtitleedit,源码/07_配音字幕与口型/50_subtitleedit/.github/skills/subtitleedit-ai-contributor-guidelines/SKILL.md,0,需要修改字幕编辑器源码,问题、代码改动和测试,开发核查清单,核实仓库约定与界面行为，补字幕格式回归,实际断句校对请用 P50
+S177,Diffusers 自定义节点封装,开发与维护,custom-blocks,huggingface/diffusers,源码/08_AI画面生成/53_diffusers/.ai/skills/custom-blocks/SKILL.md,0,复用本地模块化生成管线,自定义 Python 类与依赖,可加载的模块包,核实继承关系，声明依赖并在隔离环境试载,仅用于项目开发维护，不参与视频制作
+S178,Diffusers 终端生成,AI 与服务,diffusers-cli,huggingface/diffusers,源码/08_AI画面生成/53_diffusers/.ai/skills/diffusers-cli/SKILL.md,0,需要单次试图或批量运行管线,模型标识、提示词、尺寸和种子,生成素材与运行记录,核对本机命令支持的参数，先少量低分辨率试跑,需模型、显存及相应授权
+S179,Diffusers 模型集成,开发与维护,model-integration,huggingface/diffusers,源码/08_AI画面生成/53_diffusers/.ai/skills/model-integration/SKILL.md,0,新增模型或改造现有管线,模型结构、权重格式、推理配置,适配代码和转换说明,核对模块拆分、权重映射和基准结果,仅用于项目开发维护，不参与视频制作
+S180,Diffusers 贡献自查,开发与维护,self-review,huggingface/diffusers,源码/08_AI画面生成/53_diffusers/.ai/skills/self-review/SKILL.md,0,提交管线修改前排查遗漏,代码差异、相关规则,分级风险和修改建议,追踪调用链并核实测试覆盖和未使用代码,仅用于项目开发维护，不参与视频制作
+S181,网页渲染改动分类,开发与维护,accept-web-renderer-prs,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/accept-web-renderer-prs/SKILL.md,0,需要区分网页渲染器相关问题和修复,问题清单、改动路径,标签和评审建议,按作用包分类，再查维护权限和检查结果,仅用于项目开发维护，不参与视频制作
+S182,版本缺陷登记,开发与维护,add-bug,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/add-bug/SKILL.md,0,要记录特定 Remotion 版本的已知缺陷,复现方式、版本范围,缺陷条目草稿,核对受影响版本和修复状态，检查条目格式,仅用于项目开发维护，不参与视频制作
+S183,新增命令行参数,开发与维护,add-cli-option,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/add-cli-option/SKILL.md,0,要让渲染配置支持新选项,参数名、数据类型、默认值,解析、设置和文档变更,核对命令、配置文件与默认值的一致性,仅用于项目开发维护，不参与视频制作
+S184,开发新画面效果,开发与维护,add-effect,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/add-effect/SKILL.md,0,要给 Remotion 效果包增加实现,效果公式、预期画面和参数,效果源码、示例与预览,接入导出接口，再验证边界帧和演示文档,只调用现有效果用 S255
+S185,新增专家条目,开发与维护,add-expert,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/add-expert/SKILL.md,0,维护项目专家展示页,获授权资料与头像,目录条目草稿,核对资料格式与头像尺寸，预览排版,仅用于项目开发维护，不参与视频制作
+S186,新建框架软件包,开发与维护,add-new-package,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/add-new-package/SKILL.md,0,仓库要增加独立维护的功能包,包名、接口、依赖关系,软件包骨架与构建配置,核对工作区注册、文档和构建顺序,仅用于项目开发维护，不参与视频制作
+S187,添加音效资源,开发与维护,add-sfx,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/add-sfx/SKILL.md,0,向音效源码包增补已获授权的音频,音频文件、许可和名称,音效索引及引用代码,检查采样、首尾静音与导入路径,现场生成音效用 S121
+S188,记录浏览器编解码缺陷,开发与维护,add-webcodecs-bug,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/add-webcodecs-bug/SKILL.md,0,发现特定浏览器的 WebCodecs 异常,问题链接、浏览器、复现条件,兼容性记录,核实版本、编解码格式和受影响功能,仅用于项目开发维护，不参与视频制作
+S189,录制扩展维护,开发与维护,canvas-capture-extension,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/canvas-capture-extension/SKILL.md,0,调试本地 Canvas Capture 扩展,获准使用的扩展源码、浏览器版本,构建与加载检查结果,核对来源，按项目说明检查构建和重载,需私有组件授权，网页录制可选 S111
+S190,开发分支准备,开发与维护,checkout,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/checkout/SKILL.md,0,准备在指定 Remotion 分支复现问题,目标版本、工作区状态,对应版本的开发环境,确认未提交文件和依赖锁，使用独立工作区,仅用于项目开发维护，不参与视频制作
+S191,转换应用预览,开发与维护,convert,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/convert/SKILL.md,0,调试本地媒体转换应用界面,工程依赖、测试片段,转换页面预览,按工程脚本启动本地应用并测试短片,直接转码使用 P42
+S192,旧接口弃用标识,开发与维护,deprecate-api,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/deprecate-api/SKILL.md,0,要标记或检查即将移除的对外接口,接口名、替代用法、版本,类型与文档提示,对齐 TypeScript 注释、示例和替代方式,仅用于项目开发维护，不参与视频制作
+S193,文档交互示例,开发与维护,docs-demo,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/docs-demo/SKILL.md,0,在开发文档里演示组件行为,组件源码、示例参数,可操作的文档演示,接入 Demo 组件，检查初态、交互和边界,仅用于项目开发维护，不参与视频制作
+S194,本地文档站预览,开发与维护,docs,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/docs/SKILL.md,0,需要预览修改过的说明页面,文档工程、目标页面,本地文档站点,按站点脚本构建预览，查看链接和排版,仅查制作问题用 S254
+S195,专家目录维护,开发与维护,experts,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/experts/SKILL.md,0,批量维护展示人员与头像,授权目录数据、图像,更新后的条目和配套资源,核验资料、重建派生文件并检查重复,仅用于项目开发维护，不参与视频制作
+S196,项目计划覆盖检查,开发与维护,find-unplanned-issues,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/find-unplanned-issues/SKILL.md,0,需要找出缺少上级计划的事项,任务层次、状态,未归类事项清单,根据父子关系查找孤立项和关闭项,仅用于项目开发维护，不参与视频制作
+S197,依赖升级修复,开发与维护,fix-dependabot,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/fix-dependabot/SKILL.md,0,自动依赖更新后构建失败,升级差异、锁文件和报错,兼容版本建议和补丁,检索同一依赖的所有使用处，统一后重新测试,仅用于项目开发维护，不参与视频制作
+S198,定位故障根因,开发与维护,fix-root-cause,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/fix-root-cause/SKILL.md,0,已知异常症状但原因未明,复现步骤、日志和相关代码,首个错误位置与回归验证,沿执行路径追到最早偏差，再用最小用例验证,仅用于项目开发维护，不参与视频制作
+S199,偶发测试追踪,开发与维护,flake,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/flake/SKILL.md,0,同一代码有时通过有时失败,多次构建记录、测试名称,不稳定测试记录,比较失败条件、时间和重跑结果,仅用于项目开发维护，不参与视频制作
+S200,代码格式检查,开发与维护,formatting,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/formatting/SKILL.md,0,改动后格式校验不通过,受影响文件、项目规则,格式检查报告和修订,对改动范围运行格式检查并复核差异,仅用于项目开发维护，不参与视频制作
+S201,分层提交规划,开发与维护,gh-stack,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/gh-stack/SKILL.md,0,大改动需要拆分为多个依赖分支,功能改动、依赖关系,分支顺序和审查计划,按可独立验证的功能拆分并核对基线,仅用于项目开发维护，不参与视频制作
+S202,官网透明视频适配,开发与维护,homepage-video-assets,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/homepage-video-assets/SKILL.md,0,官网展示条要适配不同浏览器的透明视频,授权源片、透明通道和尺寸,浏览器兼容资源,分别检查透明 WebM 与目标浏览器所需格式,普通 MP4 导出用 S261
+S203,录屏文件导入,开发与维护,import-canvas-capture,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/import-canvas-capture/SKILL.md,0,已有 Canvas Capture 文件要变成工程素材,录制文件和目标工程,可编辑合成片段,按导入工具检查媒体路径、帧率和图层,普通录屏剪辑用 P43
+S204,可视化编辑兼容设计,开发与维护,interactivity-best-practices,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/interactivity-best-practices/SKILL.md,0,动画需兼顾程序控制和可视化修改,React 合成代码和可调参数,可选择与编辑的图层,为场景保留明确组件边界和稳定标识,仅用于项目开发维护，不参与视频制作
+S205,事项关系整理,开发与维护,issue-management,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/issue-management/SKILL.md,0,需要梳理父任务和阻塞关系,任务编号及当前依赖,层级和阻塞关系图,逐对核对依赖方向，避免循环,仅用于项目开发维护，不参与视频制作
+S206,问题单编写,开发与维护,issue,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/issue/SKILL.md,0,准备记录可复现的框架问题,复现步骤、版本和期望,问题单或评论草稿,精简用例，附实际结果和最小环境信息,仅用于项目开发维护，不参与视频制作
+S207,合并条件检查,开发与维护,merge,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/merge/SKILL.md,0,变更分支尚有冲突或检查失败,分支状态、构建和审批结果,可合并性报告,区分代码错误与偶发失败，列出待解决项,仅用于项目开发维护，不参与视频制作
+S208,注释精简审查,开发与维护,no-comments,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/no-comments/SKILL.md,0,维护源码注释时需辨别冗余解释,源码、外部限制说明,注释调整建议,保留浏览器等外部限制的必要说明,仅用于项目开发维护，不参与视频制作
+S209,编辑器指针样式,开发与维护,no-pointer,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/no-pointer/SKILL.md,0,按钮和链接需要保持编辑器交互一致,控件样式、悬停及焦点状态,光标样式调整,核对默认指针和键盘焦点反馈,仅用于项目开发维护，不参与视频制作
+S210,内部参数约束,开发与维护,nullable-new-params,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/nullable-new-params/SKILL.md,0,内部结构新增字段需检查类型,数据结构和各调用点,一致的参数定义,核对必传字段、空值和默认值,不套用到公共兼容接口
+S211,媒体迁移清单,开发与维护,offload-r2,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/offload-r2/SKILL.md,0,要评估仓库中媒体移入对象存储的影响,资源列表、引用路径、目标地址,迁移与替换计划,先检查权限和引用，再规划可逆的路径更新,仅用于项目开发维护，不参与视频制作
+S212,播放器示例调试,开发与维护,player-example,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/player-example/SKILL.md,0,验证嵌入式 Remotion 播放器表现,示例工程、演示片段,本地播放器预览,核对依赖后测试播放、暂停与定位,剪辑界面使用 S263
+S213,合并申请标题审查,开发与维护,pr-name,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/pr-name/SKILL.md,0,代码合并标题不能反映真实变化,标题和变更摘要,精简标题草稿,按实际影响和修改范围改写,仅用于项目开发维护，不参与视频制作
+S214,提交前准备检查,开发与维护,pr-ready,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/pr-ready/SKILL.md,0,合并申请存在构建、分支或冲突问题,构建记录、分支状态,待处理原因和验证清单,分开处理本地差异、冲突和检查失败,仅用于项目开发维护，不参与视频制作
+S215,代码贡献提案,开发与维护,pr,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/pr/SKILL.md,0,当前功能需要准备合并申请,分支差异和测试结果,合并申请正文草稿,说明目的、变更范围与可重复验证方式,仅用于项目开发维护，不参与视频制作
+S216,编辑器产品实录,开发与维护,product-recording,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/product-recording/SKILL.md,0,需录制编辑器操作并继续编排画面,演示工程、授权录制扩展,可编辑操作镜头,准备演示数据，导入用户录制的 Canvas Capture,不录入账户信息或私人素材
+S217,React 重绘分析,开发与维护,react-scan,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/react-scan/SKILL.md,0,编辑器预览重复渲染或响应慢,开发构建、性能采样,组件重绘清单,对比同一交互前后的耗时与更新次数,仅用于项目开发维护，不参与视频制作
+S218,框架版本发布核查,开发与维护,release,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/release/SKILL.md,0,维护者准备发布新版本,版本号、发布分支和构建状态,发布核对表,核对依赖、测试、变更摘要和产物,仅供维护者，不自动发布
+S219,可编辑轨道结构,开发与维护,remotion-new-markup,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/remotion-new-markup/SKILL.md,0,重构 Remotion 的轨道与场景边界,现有 JSX 与时长关系,轨道层级和关联时点,按共享时间边界组合片段并核对嵌套,仅用于项目开发维护，不参与视频制作
+S220,Windows 构建签名核查,开发与维护,sign-windows,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/sign-windows/SKILL.md,0,获授权维护者排查发布签名问题,待签构建信息、授权状态,签名环境检查记录,核对构建来源、批准状态和签名工具,不接触密钥，不执行未批准签名
+S221,技能存放位置,开发与维护,skill-locations,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/skill-locations/SKILL.md,0,新增技能时区分内部维护与对外发布,用途、目标用户、仓库结构,技能目录建议,按适用范围检查已有路径和重名项,仅用于项目开发维护，不参与视频制作
+S222,编辑器开发核对表,开发与维护,studio-checklist,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/studio-checklist/SKILL.md,0,在 Studio 新增或评审交互功能,功能说明、界面和代码,交互与状态检查结果,核对更新反馈、嵌入环境和代码可操作性,仅用于项目开发维护，不参与视频制作
+S223,编辑器配置生命周期,开发与维护,studio-config-option-lifecycle,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/studio-config-option-lifecycle/SKILL.md,0,配置修改后生效时机不一致,选项定义、读取位置,启动项和可重载项划分,逐一检查各消费者的读取与重载时机,仅用于项目开发维护，不参与视频制作
+S224,编辑器样式隔离,开发与维护,studio-css-reset,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/studio-css-reset/SKILL.md,0,重置样式后控件布局变化,CSS 容器和受影响控件,显式布局样式,检查重置范围，补齐不能依赖继承的属性,仅用于项目开发维护，不参与视频制作
+S225,播放缓冲诊断,开发与维护,studio-diagnostics,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/studio-diagnostics/SKILL.md,0,编辑器播放时卡住或等待资源,缓冲轨迹、资源计数、场景,阻塞位置和原因清单,按时间比对加载、解码和组件等待状态,仅用于项目开发维护，不参与视频制作
+S226,编辑体验回归,开发与维护,studio-loop,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/studio-loop/SKILL.md,0,通过真实编辑任务复查界面缺陷,可重现操作和小样工程,修复前后复查记录,执行相同操作并比对结果与响应速度,仅用于项目开发维护，不参与视频制作
+S227,编辑器模式能力,开发与维护,studio-mode,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/studio-mode/SKILL.md,0,切换不同 Studio 模式后功能不可用,当前模式、功能和权限,模式差异与限制清单,检查每个操作的可用性和权限范围,仅用于项目开发维护，不参与视频制作
+S228,编辑器帧性能优化,开发与维护,studio-perf,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/studio-perf/SKILL.md,0,播放时大范围组件随每帧更新,时间线代码和性能记录,减少重复更新的改动,缩小依赖当前帧的组件范围，再比较耗时,仅用于项目开发维护，不参与视频制作
+S229,启动示例编辑器,开发与维护,studio,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/studio/SKILL.md,0,开发时要打开框架自带的示例,示例包和本机环境,示例 Studio 工作区,确认依赖后从示例工程启动并核实预览,预览自己作品用 S263
+S230,时间轴改版对照,开发与维护,timeline-layout-reveal,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/timeline-layout-reveal/SKILL.md,0,展示时间轴调整前后的界面差异,相同视角的两版截图,裁切揭示对比动画,统一缩放和裁剪位置，沿边界逐步揭示,仅用于项目开发维护，不参与视频制作
+S231,外部代码贡献分类,开发与维护,triaging-external-prs,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/triaging-external-prs/SKILL.md,0,维护者需判断外部提交怎样处理,贡献内容、权限和检查状态,评审优先级与处置建议,重点检查可验证性、维护成本和贡献权限,仅用于项目开发维护，不参与视频制作
+S232,浏览器测试层核查,开发与维护,update-chrome-binaries-test-region,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/update-chrome-binaries-test-region/SKILL.md,0,维护云渲染测试区的浏览器版本,二进制版本、测试区域和引用,测试层更新计划,核对浏览器构建与对应层引用，验证兼容性,仅用于项目开发维护，不参与视频制作
+S233,目录插件版本核查,开发与维护,update-codex-plugin,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/update-codex-plugin/SKILL.md,0,维护 Codex 和 ChatGPT 的 Remotion 插件,发行标记、插件资料和技能文件,插件包内容检查表,对照版本核验元数据、图标和技能范围,仅用于项目开发维护，不参与视频制作
+S234,框架内置 FFmpeg 更新,开发与维护,update-ffmpeg,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/update-ffmpeg/SKILL.md,0,Remotion 需升级绑定的媒体工具,归档版本、绑定和构建配置,更新与回归验证计划,检查编解码工具版本、接口绑定和合成器测试,普通合成用 P42
+S235,上游分支同步检查,开发与维护,update-from-upstream-main,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/update-from-upstream-main/SKILL.md,0,当前开发分支落后于上游,本地分支、上游基线和改动,同步差异与冲突清单,检查本地变动后比较上游并评估冲突,仅用于项目开发维护，不参与视频制作
+S236,法务文档副本核对,开发与维护,update-legal-pdfs,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/update-legal-pdfs/SKILL.md,0,项目条款有更新，需同步对应 PDF,已批准的源文档和导出配置,待校对的 PDF 副本,生成后逐项检查页码、标题和版本,仅供文档维护
+S237,官网星标数字核对,开发与维护,update-stars,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/update-stars/SKILL.md,0,官网展示的项目星标数需要更新,仓库统计和网站配置,待更新数值与位置,核实来源和读取时间再检查显示格式,仅用于项目开发维护，不参与视频制作
+S238,变更适用版本标记,开发与维护,update-version,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/update-version/SKILL.md,0,新功能文档要说明从何版本可用,当前版本和目标补丁号,适用版本标注,核对发布计划后检查 AvailableFrom,仅用于项目开发维护，不参与视频制作
+S239,浏览器支持数据更新,开发与维护,upgrade-caniuse,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/upgrade-caniuse/SKILL.md,0,前端构建提示浏览器数据过时,依赖覆盖项和锁文件,兼容性数据更新建议,核对 caniuse-lite 版本及构建影响,仅用于项目开发维护，不参与视频制作
+S240,Mediabunny 依赖升级,开发与维护,upgrade-mediabunny,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/upgrade-mediabunny/SKILL.md,0,媒体包与相关扩展版本不一致,包清单、目标版本和测试素材,版本调整与媒体回归结果,对齐相关包版本后测试解码和导出,仅用于项目开发维护，不参与视频制作
+S241,元素预览资源核查,开发与维护,upload-element-previews,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/upload-element-previews/SKILL.md,0,共享元素的缩略图需要改用托管资源,元素标识、预览图和许可,资源映射及链接检查表,核查素材权限与缩略图一致性,仅用于项目开发维护，不参与视频制作
+S242,大文件托管计划,开发与维护,upload-r2,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/upload-r2/SKILL.md,0,仓库大型公开资源需要外置,大文件清单、使用位置和许可,托管地址替换方案,先计算引用和文件大小，保留回退路径,仅用于项目开发维护，不参与视频制作
+S243,主版本兼容性审查,开发与维护,v5-breaking-changes,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/v5-breaking-changes/SKILL.md,0,同时维护第四和第五版的接口变化,版本开关、类型和预期行为,双版本回归测试方案,分别验证开关前后默认值和外部类型,仅用于项目开发维护，不参与视频制作
+S244,Vercel 部署状态诊断,开发与维护,vercel,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/vercel/SKILL.md,0,需要了解预览部署为何不可用,部署标识、构建状态和日志,预览链接与失败原因,核实目标分支和构建日志,仅诊断，不自动新建监控任务
+S245,框架版本定位,开发与维护,version,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/version/SKILL.md,0,不确定当前工程采用哪个 Remotion 版本,包清单与锁文件,已安装版本和兼容范围,对照仓库版本与本机依赖，避免混用文档,仅用于项目开发维护，不参与视频制作
+S246,问题视频诊断,开发与维护,video-report,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/video-report/SKILL.md,0,片源在 Remotion 中不能正确渲染,可用测试视频和最小工程,渲染日志与问题报告,在独立示例中重现并记录出错时间和流信息,常规成片检查用 P48
+S247,可视化模式调试,开发与维护,visual-mode,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/visual-mode/SKILL.md,0,热更新后图层选中或覆盖参数异常,组件标识、节点路径和更新记录,定位与修正建议,追踪时间段标识、覆盖项和刷新行为,仅用于项目开发维护，不参与视频制作
+S248,网页渲染测试,开发与维护,web-renderer-test,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/web-renderer-test/SKILL.md,0,浏览器渲染改动需要增加回归用例,最小场景、期望画面和浏览器,网页渲染测试用例,选定关键输出帧并对比实现前后的结果,仅用于项目开发维护，不参与视频制作
+S249,Remotion 文档编写,开发与维护,writing-docs,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/writing-docs/SKILL.md,0,要新建或修订开发说明页面,功能说明、例子、目标文档,MDX 文档草稿,按项目约定核对标题、代码和内部链接,仅用于项目开发维护，不参与视频制作
+S250,Remotion 测试编写,开发与维护,writing-tests,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/.agents/skills/writing-tests/SKILL.md,0,为框架变更增加具体回归测试,改动代码、预期和异常用例,测试代码与结果,选择匹配的测试层级，复核失败和通过路径,仅用于项目开发维护，不参与视频制作
+S251,Remotion 制作入口,整片与模板,remotion-best-practices,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-best-practices/SKILL.md,0,React 视频工程需要选对制作步骤,制作目标、工程版本、已有文件,适用的制作技能和执行顺序,新建选 S253，字幕选 S252，导出选 S261,优先核对本机版本
+S252,Remotion 字幕排版,配音与字幕,remotion-captions,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-captions/SKILL.md,0,已有时间码要生成可控的字幕样式,SRT 或带时间文本、字体、安全区,可编辑字幕组件,将时间换成帧，按语义分页并检查换行,录音转文字先用 P49
+S253,新建 Remotion 视频,整片与模板,remotion-create,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-create/SKILL.md,0,从空白开始搭建参数化视频工程,画幅、帧率、时长、素材,新视频项目与基础合成,在独立目录选择模板并注册合成规格,不覆盖已有工程
+S254,Remotion 功能查询,整片与模板,remotion-docs,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-docs/SKILL.md,0,不确定某个渲染参数或组件用法,框架版本、功能关键词、报错,文档和适用示例,按版本定位官方说明，再用最小工程验证,不直接提供生成素材
+S255,Remotion 共享元素,整片与模板,remotion-elements,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-elements/SKILL.md,0,需要寻找别人发布的可复用视频元素,目标效果、项目依赖和授权范围,选中的组件或元素,审查元素来源、许可和依赖后导入预览,不执行未经核验的安装脚本
+S256,Studio 可编辑图层,整片与模板,remotion-interactivity,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-interactivity/SKILL.md,0,需要在编辑器里手动改字、换图和调位置,React 组件、可编辑字段,可在 Studio 选中的图层,把需编辑内容写成独立节点，保留明确时间范围,逐帧计算的动态内容可能无法直接编辑
+S257,Remotion 许可说明,开发与维护,remotion-license,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-license/SKILL.md,0,评估项目使用范围和授权要求,使用方式和团队情况,需要核对的许可条款,查看与本项目版本对应的官方授权信息,不自动购买或代表用户接受条款
+S258,地理路线动画,整片与模板,remotion-maps,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-maps/SKILL.md,0,要在地图上显示地点、路线和镜头推进,经纬度、轨迹、标注和底图,地图讲解镜头,先定位起终点，再按路线控制相机运动,核对坐标、来源和地图授权
+S259,React 视频布局,整片与模板,remotion-markup,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-markup/SKILL.md,0,需要合理组织合成组件和图层,镜头结构、画幅、时长,清晰的组件层级和时间片,按镜头划分 Sequence，统一定位和尺寸规则,需要手动编辑的内容另看 S256
+S260,Remotion 媒体读取,剪辑与交付,remotion-multimedia,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-multimedia/SKILL.md,0,要检查、解码或转换素材,音视频文件、所需流与时间点,媒体属性、采样帧或处理结果,使用 Mediabunny 读取流信息，按需提取内容,先确认运行环境支持对应编解码器
+S261,Remotion 成片导出,剪辑与交付,remotion-render,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-render/SKILL.md,0,已有工程需生成影片、音轨或单帧,合成编号、参数、输出路径,视频、音频或静帧,先检查关键帧，确认依赖后选择对应渲染命令,核对帧率与音频长度，另存文件
+S262,参数化渲染应用,开发与维护,remotion-saas,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-saas/SKILL.md,0,要把视频模板做成表单或编辑器应用,模板参数、交互界面、运行环境,应用架构和渲染流程,先打通本地参数预览，再设计任务处理,单次出片用 S261，不默认部署云服务
+S263,Studio 预览与编辑,整片与模板,remotion-studio,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-studio/SKILL.md,0,渲染前检查节奏、布局和字幕,Remotion 工程与素材,可预览和调整的合成,切换目标合成，逐段拖动时间轴并核查边界,预览通过后仍需验证导出文件
+S264,Remotion 环境升级,开发与维护,remotion-upgrade,remotion-dev/remotion,源码/09_配套引擎与旧版/56_remotion/packages/skills/skills/remotion-upgrade/SKILL.md,0,框架和配套技能版本需要一致,现有依赖和目标版本,升级方案与回归结果,先在副本核查兼容性，统一相关包并试渲染,不在制作中的工程直接升级
+S265,Skia 绘图测试,开发与维护,skia-add-test,google/skia,源码/09_配套引擎与旧版/58_skia/_agents/skills/skia-add-test/SKILL.md,0,渲染引擎修改后需要回归验证,绘图用例和预期结果,引擎测试用例,选定最小输入，接入测试目录并对比输出,仅用于项目开发维护，不参与视频制作
+S266,Skia 构建配置,开发与维护,skia-gn-workflow,google/skia,源码/09_配套引擎与旧版/58_skia/_agents/skills/skia-gn-workflow/SKILL.md,0,使用 GN 和 Ninja 编译引擎,平台、构建参数和依赖,构建配置与验证结果,先确认工具链，再在独立目录生成和编译,仅用于项目开发维护，不参与视频制作
+S267,Skia 代码规范核验,开发与维护,skia-style-check,google/skia,源码/09_配套引擎与旧版/58_skia/_agents/skills/skia-style-check/SKILL.md,0,提交绘图库改动前需要检查风格,分支差异和项目规范,格式与风格问题清单,只对变更行核查项目编码规范,仅用于项目开发维护，不参与视频制作
+S268,分段变速、压音与画中画,动效与包装,auto-editor-effects,WyattBlue/auto-editor,源码/01_拆片与分镜/64_auto-editor/skills/auto-editor-effects/SKILL.md,0,想加快等待过程，或在有讲话的段落叠加演示,原片、目标时间段、叠层素材、音量,局部变速或叠画的片段,给有声与空白段分别指定速度、音量或缩放，按需加入角落小窗,叠加视频可能带声音，检查是否与原声重叠
+S269,粗剪转可编辑时间线,剪辑与交付,auto-editor-export,WyattBlue/auto-editor,源码/01_拆片与分镜/64_auto-editor/skills/auto-editor-export/SKILL.md,0,粗剪完成后要在达芬奇、Premiere 或 Shotcut 继续精剪,原片路径、粗剪设置、目标编辑器,编辑器时间线、独立镜头或可复用剪辑文件,按目标软件指定 --export，导入副本后核对切点、帧率和素材链接,不可将通用时间线当成剪映原生草稿
+S270,按说话内容选段,配音与字幕,auto-editor-transcribe,WyattBlue/auto-editor,源码/01_拆片与分镜/64_auto-editor/skills/auto-editor-transcribe/SKILL.md,0,要从长口播中找到某个术语并剪出相关句子,音视频、含目标语言的模型、关键词,带时间码字幕及匹配段落,先用 auto-editor whisper 输出 SRT，校对后按字幕或词语匹配，复查句首句尾,模型须支持所用语种，转写误差会影响选段
+S271,切点转场与音频交叉淡化,动效与包装,auto-editor-transitions,WyattBlue/auto-editor,源码/01_拆片与分镜/64_auto-editor/skills/auto-editor-transitions/SKILL.md,0,拼接镜头后画面跳变，或音频衔接突然,剪辑点、转场类型、重叠时长,带过渡的剪辑片段或时间线,先在一处切点试用 --transition，再按节奏设置叠化、推移或音频交叉淡化,短镜头易被过渡吞没，导入其他编辑器后复核
+S272,自动删静音与空镜,剪辑与交付,auto-editor,WyattBlue/auto-editor,源码/01_拆片与分镜/64_auto-editor/skills/auto-editor/SKILL.md,0,原始口播有长停顿、黑帧或大量静止画面,音视频、判定条件、保留余量,粗剪片段与剪切点,用 --edit 指定音量或运动阈值，核对保留区间后输出到新文件,讲解停顿与静态图解不能一概删掉
+S273,工程表格与公式提取,数据与图解,paddleocr-doc-parsing,PaddlePaddle/PaddleOCR,源码/10_读图与课件/71_PaddleOCR/skills/paddleocr-doc-parsing/SKILL.md,0,要把扫描表、算量单或讲义中的公式改成动画,扫描页、PDF 或表格图像,结构化表格、公式和阅读顺序,优先本机 doc_parser，按页核对表头、合并单元格、单位和小数，再把数据交给图表工具,离线使用需要准备模型，绝不自动上传内部图纸
+S274,截图识字与字幕定位,拆片与分镜,paddleocr-text-recognition,PaddlePaddle/PaddleOCR,源码/10_读图与课件/71_PaddleOCR/skills/paddleocr-text-recognition/SKILL.md,0,需要从参考帧识别花字、设备铭牌或硬字幕位置,清晰抽帧、目标区域、语言,逐行文字和可用的位置坐标,截取目标区域，核对识别文字与框坐标，再按原画幅换算叠字位置,上游示例使用在线接口，未获上传许可时改用本地识别
+S275,从文档提取分镜素材,拆片与分镜,docling,docling-project/docling,源码/10_读图与课件/75_docling/docling/.agents/skills/docling/SKILL.md,0,要从 PPT、讲义和规格书整理可讲解的数据与图文,获准使用的 PDF、PPTX、文档或表格,按原文结构整理的文字、表格和图像索引,按页分段提取结构化数据，记录原始页码，逐个对应旁白和图解镜头,扫描页和复杂图表需与原件逐项对照
+S276,逐步揭示的教学演示,整片与模板,slidev,slidevjs/slidev,源码/10_读图与课件/78_slidev/skills/slidev/SKILL.md,0,需要分步展开公式、代码或流程图并录成讲解片,Markdown 提纲、公式、图表和出场顺序,可交互演示页、录制素材或静帧,按解释顺序编排分步动画，预览字体和换页，再配合录屏或导出页面,网页幻灯片需另行匹配旁白和视频画幅
+S277,低显存生成视频,AI 与服务,diffsynth-pipeline-lowvram,modelscope/DiffSynth-Studio,源码/08_AI画面生成/97_DiffSynth-Studio/.agents/skills/diffsynth-pipeline-lowvram/SKILL.md,0,已适配的生成模型运行时显存不足,可用推理脚本、模型组件、显存与内存余量,低显存配置和可重复运行的推理脚本,先查对应低显存示例，核对各组件驻留与卸载策略，再用短片监测峰值,卸载会增加内存占用和等待时间，不保证任意模型都能运行
+S278,生成镜头质量对照,AI 与服务,diffsynth-user-evaluation,modelscope/DiffSynth-Studio,源码/08_AI画面生成/97_DiffSynth-Studio/.agents/skills/diffsynth-user-evaluation/SKILL.md,0,同一镜头有多个生成版本，需按画质和耗时选片,可比的样片、相同任务条件、目标指标,逐镜对照结果及失败样例,对齐输入和采样条件，结合人工检查比较稳定性、细节、速度和显存,指标不能替代工程正确性和字幕可读性检查
+S279,本地生成视频和补镜,AI 与服务,diffsynth-user-inference,modelscope/DiffSynth-Studio,源码/08_AI画面生成/97_DiffSynth-Studio/.agents/skills/diffsynth-user-inference/SKILL.md,0,已有受支持的模型，想用提示词或参考图制作短镜头,模型权重、镜头描述、授权参考、显存预算,生成视频、图片或模型支持的音频,按模型选择推理示例，先试短时小尺寸，再检查帧数、运动连贯性和声音,仅下载代码无法生成，确认权重、设备和许可
+S280,点云转三维讲解画面,三维与剖切,open3d-python,isl-org/Open3D,源码/12_空间仿真与地图/102_Open3D/docs/agent_skills/open3d-python/SKILL.md,0,已有现场点云、深度图或扫描网格，需要展示实物结构,获准使用的空间数据、单位、相机视角,对齐后的点云、简化网格或离屏渲染图,先校对尺度和朝向，再按需要配准、简化或重建网格，固定相机输出画面,需本机 Open3D 环境，扫描缺失处不能当作实测几何
+S281,线缆弯曲与卡扣形变,三维与剖切,mujoco-deformables,google-deepmind/mujoco,源码/12_空间仿真与地图/104_mujoco/doc/skills/deformables/SKILL.md,0,需要演示软管弯折、绳索下垂、卡扣压入或回弹,固定端位置、材料示意参数、接触对象,柔性物件的运动状态或演示模型,按线、面、体选择柔性模型，固定连接点，再检查受力过程是否穿插,参数未实测时只能用于原理示意
+S282,机械运动与碰撞时刻,三维与剖切,mujoco-python,google-deepmind/mujoco,源码/12_空间仿真与地图/104_mujoco/doc/skills/python/SKILL.md,0,演示机构往复、接触或碰撞，要把动作与音效对齐,已建机构、初始姿态、驱动和采样时刻,按时间排列的位姿、接触点和触发事件,在 MuJoCo 中按物理步长推进模型，按视频帧率取样并记录关键接触时刻,物理步长与视频帧率应分别设置，结果需另行渲染
+S283,仿真跟拍与部件遮罩,三维与剖切,mujoco-rendering,google-deepmind/mujoco,源码/12_空间仿真与地图/104_mujoco/doc/skills/rendering/SKILL.md,0,机械演示要从固定或跟随视角取帧，并单独高亮零件,MuJoCo 场景、相机、取样时间、分辨率,彩色序列帧、深度图或分割遮罩,选择固定或跟随相机，逐帧更新场景并渲染，按对象遮罩叠加标注,需要可用的离屏渲染环境，序列帧另行合成视频
+S284,铰链与机械传动建模,三维与剖切,mujoco-spec-editing,google-deepmind/mujoco,源码/12_空间仿真与地图/104_mujoco/doc/skills/spec_editing/SKILL.md,0,展示转轴、滑轨、螺杆或执行器带动部件的过程,零件形状、连接关系、转轴、行程和驱动条件,带约束的 MuJoCo 机械模型,先建刚体层级与关节，再设置驱动和接触关系，核对行程极值,纯外观展示可选普通三维建模，模拟参数须标明依据
+S285,地图飞行与路线动画,数据与图解,animation-storytelling,keplergl/kepler.gl,源码/12_空间仿真与地图/110_kepler.gl/plugins/kepler-gl-live/skills/animation-storytelling/SKILL.md,0,旁白要从全景飞到项目点，或沿线路逐站揭示,定位数据、路线、镜头时长和停靠点,地图运镜时间线和可导出的视频片段,在已连接的地图中排好相机和图层时刻，确认导出能力，保存结果后核对路线,需可用的本地桥接和底图，检查坐标精度与隐私
+S286,交互调整地图镜头,数据与图解,live-map,keplergl/kepler.gl,源码/12_空间仿真与地图/110_kepler.gl/plugins/kepler-gl-live/skills/live-map/SKILL.md,0,制作路线片前想先手动调整地图中心、图层或标签,地理数据、要突出的点位、目标视角,可继续编辑的地图会话,用本地 Live 连接打开或恢复地图，核对字段和图层后确定取景范围,这是镜头准备步骤，成片另选地图飞行动画
+S287,点位、热力和路线图,数据与图解,interactive-maps,keplergl/kepler.gl,源码/12_空间仿真与地图/110_kepler.gl/plugins/kepler.gl/skills/interactive-maps/SKILL.md,0,需要把站点分布、密度或行驶路线展示给观众,经纬度、CSV 或 GeoJSON、指标口径,独立的交互地图 HTML,核对经纬度顺序和计量单位，按点位、密度或路线选层，再导出供录制,不能用于计算导航路线，HTML 可能包含原始位置数据
+S288,已连接地图的时间图层,数据与图解,kepler-gl-app,keplergl/kepler.gl,源码/12_空间仿真与地图/110_kepler.gl/plugins/kepler.gl/skills/kepler-gl-app/SKILL.md,0,已有地图窗口，要叠加时序密度、轨迹或分屏对照,已连接的地图、时间字段、指标和图层,时变地图、图层对比或可导出的地图镜头,先读取现有图层，绑定时间范围和字段，再设置起止状态并预览,仅用于已连接的 WebMCP 或地图服务，未连接时先准备地图
+S289,按数据批量制作地图素材,数据与图解,keplergl-python,keplergl/kepler.gl,源码/12_空间仿真与地图/110_kepler.gl/plugins/kepler.gl/skills/keplergl-python/SKILL.md,0,多个分区或时间段需要复用相同视角和色标,Python 数据表、坐标、分层和相机参数,地图脚本、HTML 或可用的地图图片,固定图层名称和色标，按段导入数据，逐幅核对镜头与图例,需 Python 地图环境，图片导出先验证浏览器依赖
+S290,React 图表动画示例,数据与图解,example,recharts/recharts,源码/05_流程与数据图表/118_recharts/.agents/skills/example/SKILL.md,0,要用数据讲库存、工程量或进度变化，并反复调整动画时长,带单位的数据列、坐标范围、图表类型和目标时长,可单独预览的 Recharts 图表组件,按独立示例组织图表，替换测试数据，检查动画首尾及标签，再接入录像或逐帧合成,原说明面向图表示例，逐帧出片要把进度和视频时间同步
+S291,歌词逐词对时,配音与字幕,acestep-lyrics-transcription,ACE-Music/ACE-Step-1.5,源码/07_配音字幕与口型/129_ACE-Step-1.5/.claude/skills/acestep-lyrics-transcription/SKILL.md,0,音乐短片需要歌词跟随演唱进度高亮,允许提交的歌曲音频、语言和目标字幕格式,带时间码的 LRC、SRT 或 JSON,选择已获授权的识别服务，按词句对齐时间，人工复核合唱段和尾音,上游依赖在线接口，私有录音不提交，离线转写优先 P49
+S292,波形与同步歌词视频,整片与模板,acestep-simplemv,ACE-Music/ACE-Step-1.5,源码/07_配音字幕与口型/129_ACE-Step-1.5/.claude/skills/acestep-simplemv/SKILL.md,0,已有音乐，需要做音频可视化和同步歌词画面,授权音频、LRC 或 JSON 歌词、标题和可选背景,带波形和同步歌词的 MP4,用 FFprobe 确认时长，再在 Remotion 模板中对齐词句、波形和背景，预览后导出,需 Node.js 和模板依赖，竖屏要重新核查字号与画幅
+S293,配乐节拍与段落设计,配音与字幕,acestep-songwriting,ACE-Music/ACE-Step-1.5,源码/07_配音字幕与口型/129_ACE-Step-1.5/.claude/skills/acestep-songwriting/SKILL.md,0,片头、讲解和收尾需要不同情绪，想先规划节拍,分镜时长、情绪、配器和旁白位置,配乐描述、速度、调性与段落安排,按场景标记重音和留白，再拟定 BPM、配器与段落时长，交给音乐合成工具,只生成音乐方案，旁白密集处尽量避免重歌词
+S294,音乐视频封面与底图,动效与包装,acestep-thumbnail,ACE-Music/ACE-Step-1.5,源码/07_配音字幕与口型/129_ACE-Step-1.5/.claude/skills/acestep-thumbnail/SKILL.md,0,音乐短片缺少与曲风一致的背景和缩略图,曲风、画面主题、构图及预留文字区,适合做封面或歌词背景的图片,为标题和波形预留空白，用可用服务生成底图，复核裁剪后另排文字,需要 Gemini 服务权限及费用确认，不能提交私人素材
+S295,ACE-Step 生成与续写配乐,配音与字幕,acestep,ACE-Music/ACE-Step-1.5,源码/07_配音字幕与口型/129_ACE-Step-1.5/.claude/skills/acestep/SKILL.md,0,旁白下需要定长纯音乐，或现有授权音乐不足以覆盖镜头,风格、速度、时长、可选授权音源,背景音乐、续写段或局部重做的音频,确认所用 ACE-Step 服务与模型可用，先试一段，按场景再生成、续接或替换,不是口播合成，含原曲的任务先核实使用许可
+S296,网页操作录屏与重点提示,剪辑与交付,playwright-cli,microsoft/playwright,源码/16_素材与自动化/178_playwright/packages/playwright-core/src/tools/skills/playwright-cli/SKILL.md,0,软件教学需反复录同一组点击，并标记章节和控件,可录制页面、演示步骤、窗口尺寸,网页录屏、操作截图或带提示的片段,先用演示数据走通一次，再录制关键操作，按章节显示动作提示并检查画质,核实本机 CLI 支持视频命令，避免录入密码和个人消息

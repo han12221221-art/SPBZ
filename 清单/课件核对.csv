@@ -1,0 +1,171 @@
+﻿实战课序号,实战课页码,100选序号,100选页码,项目,库编号,本次新增,整理时状态,源码文件数,SHA-256,来源
+1,51,,,Pexels JS,P60,是,样例实测,18,2595987a785b299e9dabc984d587626fa50900ed34f5aca82a6ea9eb9009a0a8,https://github.com/pexels/pexels-javascript/tree/6c5f579077e564fc0cab24e10167073f3fed32df
+2,51,,,Unsplash JS,P61,是,样例实测,29,2708f76db4568381ebe1fdb9379184242dc3dec51e00bab6f729b275ce6eb7fe,https://github.com/unsplash/unsplash-js/tree/de61b942e16a6a42376b19bf5a51a810e6685319
+3,51,,,Openverse,P62,是,源码已下载,3885,c42d2b085e83bc779f1a31a969be893750b76e98336c4953702a5fa445681c47,https://github.com/WordPress/openverse/tree/508e7c162d12b25f9cb37e6982825ca75637922c
+4,51,,,MoneyPrinterTurbo,P20,否,技能已收录,839,9bf990b1b46f496b893f3638a7dbbcf3497bc4e3ea082b0bf02c836baedb70f3,https://github.com/harry0703/MoneyPrinterTurbo/tree/f7045ec6bbfebfcc670db2033c3ba238d96e1f58
+5,51,,,PySceneDetect,P63,是,样例实测,223,3cb457a8fa1421eec3a2f6d09b1795b027542a14cd98de871ebf9a8e65a6d5d8,https://github.com/Breakthrough/PySceneDetect/tree/1588ea6e5c5d8afba507ea927459a41090f18dfd
+6,52,,,Auto-Editor,P64,是,样例实测,250,256cb6b18d5bc5f1f43e2913720a7a0fb1b20123025ddb1ee3d3d81fcbefdf1e,https://github.com/WyattBlue/auto-editor/tree/65d264d8a56bd441fee923e6a538dbc55f28eb9d
+7,52,,,Video Hub App,P65,是,源码已下载,305,503db9117c63807e98c1a47b2b63b2fbf364e45adf2013da13d7eeedc9fb53f9,https://github.com/whyboris/Video-Hub-App/tree/0340da6366b0c7d6309d7df08338e1abfa5e4b16
+8,52,,,Video Duplicate Finder,P66,是,便携版已解压,632,c66d4e4688298b6aeab425d557a93472dbea69839c4b8056db653033377fae4b,https://github.com/0x90d/videoduplicatefinder/tree/5dfedc5adb6ef90b5b16f0d98fce1bfa2141f5df
+9,52,,,TagSpaces,P67,是,便携版已解压,1110,26f9aa95ad79ede22d0628e8f3c9214aec596814b815412a4c0a7ab5ec358d52,https://github.com/tagspaces/tagspaces/tree/47257a05d131c327776be4e3f695bc897fc12c77
+10,52,,,FiftyOne,P68,是,源码已下载,7170,c53fa6e6252c887e3a5b25ea44947ef5d778a7f4b1e8c87f757931ed9997e419,https://github.com/voxel51/fiftyone/tree/39b19ec609ed6516cb82594558006c4441a9b9b4
+11,53,,,Explainer Video,P01,否,依赖已配置,1285,c6c0961dda381e89ec2fa72dd09737449c757c21ee32929d6581b572d690fae8,https://github.com/doorlessai/explainer-video/tree/be559f988bb6f46134d199ba865d2df65f42a708
+12,53,,,GPT 代码视频技能包,P03,否,技能已收录,22,5eeb51d1b6548bbe3bcb245ad6e974d65fac841e49c1f787d29f838f00e35e5f,https://github.com/zhenbai123/GPT-code-video-skills/tree/331dd75893ce270b69644ecb4a168f0c9a65aaa9
+13,53,,,Video Spec Builder,P04,否,技能已收录,33,45b63966c67169fe2ec1c6d55a1477115258ede4a7d4c092dd45051afc10189a,https://github.com/feicaiclub/video-spec-builder/tree/9e73275b35e827b8f7af4bca900790909d86e63e
+14,53,,,Motion Skills,P05,否,技能已收录,124,2dffcc7548cf1c4f703a2a5e915e4386aed0cd951b3dca8ba7286b620d7b3b40,https://github.com/iart-ai/motion-skills/tree/eaa73411fc299ef205c89ada88f0d74f018378d1
+15,53,,,rea-video,P08,否,技能已收录,960,a4c906888539a4ae221ddac0a4d11390065993ab1ecdbe4b20d81006a9e80aec,https://github.com/JuneYaooo/rea-video/tree/fc2879f92e7392311aa312bbba2fe5c1a7c30362
+16,54,,,Video Shotcraft,P09,否,技能已收录,1233,35ed5d91343a865503cb87d16269bbfdf1f10b53eac3d7101d8b6cbdb38a005c,https://github.com/Vincentwei1021/video-shotcraft/tree/ab34074c46f78e9bce3ea8455203d5c684f136eb
+17,54,,,HTML Video,P07,否,技能已收录,280,452a7fed25e012190bae9041c230ad4480af11fffe655e7e5d0c0f117b12c288,https://github.com/nexu-io/html-video/tree/016f888f19478e8a6df374b52f06e566da2e89a3
+18,54,,,Bang Motion,P11,否,技能已收录,94,1644262675f12bb6c3d7a0bcccc5022b506fea45e6ec1cdca835b32fedbc4724,https://github.com/bangtutorial/bang-motion/tree/2383b228dca8497b6d046f7c215ceeb969b79c8a
+19,54,,,Editly,P69,是,源码已下载,100,203ce3eba1d4a6dca2bdfa7e2b971b210dfd9e814a2aab76729515c4de4748f1,https://github.com/mifi/editly/tree/dc46674052eacd15ef6e0f563a58eb378b3804ad
+20,54,,,libopenshot,P70,是,源码已下载,531,e634eed160a3d26e4cc80badd9b4a8229c2d875d72229302aa4c8cc711b1dbe5,https://github.com/OpenShot/libopenshot/tree/ab84b53978e3ac70bba3f772458efd247ffbe4e1
+21,55,81,84,PaddleOCR,P71,是,需模型或环境,2458,19c22768cedc3b9434d050e70106aa1aab9dd1d1f03d97c470bb3139eca67355,https://github.com/PaddlePaddle/PaddleOCR/tree/5cf92330404ea5860077b488557bdce2268e980e
+22,55,82,85,EasyOCR,P72,是,需模型或环境,313,39367e39e6e4a3ee1f22b718d88968509f3f78311f2edc4021b2efd22a94edc0,https://github.com/JaidedAI/EasyOCR/tree/2f77e2e8125d666af859a57d49014731ecbf40c6
+23,55,83,86,Tesseract OCR,P73,是,样例实测,792,f10658814315d96404b9d1fda127281169d4ee35bc3be640546764e62205fb71,https://github.com/tesseract-ocr/tesseract/tree/ede20859cf5d648ffe9f0874763ada25848769b9
+24,55,84,87,OCRmyPDF,P74,是,样例实测,627,b2ab1f533e724c1cff64153f146b87fe0d1c8327222081d7536fbd6ca303d02b,https://github.com/ocrmypdf/OCRmyPDF/tree/a1b8f16caa6eef4d0c429cd850c0ab09c33272d3
+25,55,85,88,Docling,P75,是,源码已下载,2117,224ea926cb40608a81d53a6858ea4e1f1c8d8d9f0d10f1fde4ceaa0ce71ebffb,https://github.com/docling-project/docling/tree/6f37cd9caf3a74695be9e5e8a4a85f0082fcce75
+26,56,86,89,MarkItDown,P76,是,样例实测,203,a80f77de034c67ff5a710ff745d4172bb73dccf2896d6cdf359fdaa43c79f1ad,https://github.com/microsoft/markitdown/tree/3ad018d01cdd2227f8e0942c18b199df547503b5
+27,56,87,90,Pandoc,P77,是,样例实测,3158,bd2510401d5ddd1b06dc8826570afa150d4a79048a06dfab898795414ae12cf0,https://github.com/jgm/pandoc/tree/3bd8aac8945c62ae3c3a8f5ab34974d85a90b3e1
+28,56,88,91,Slidev,P78,是,样例实测,1050,2d3b84e9d93750f9d5b4ff3cab2e988ed910ab55418b921e28902b6e1924a629,https://github.com/slidevjs/slidev/tree/57995a7fab3b67df632154fa31133a716317d9ee
+29,56,89,92,reveal.js,P79,是,样例实测,230,0e9b7f366fe3ad059c96465e1002751c12a9d9982d98fa8d49da10348cea058e,https://github.com/hakimel/reveal.js/tree/e240e175232fa2de660a02bc0d7bf5f655b159bb
+30,56,90,93,Typst,P80,是,样例实测,2943,754097e77f8f2ef8affddfb73d7fbd152b0a256291767b8bee8c22b7cd6f1755,https://github.com/typst/typst/tree/172df910adba27499c471d187b2b4461ea109828
+31,57,11,14,Penpot,P81,是,源码已下载,7301,40200f56c60e121007eaceab1f34a5aeae9d171ef798555dce3992e5087e6b3b,https://github.com/penpot/penpot/tree/1c868a6bf3bff543d555206f5776f910f1efaeb1
+32,57,12,15,rembg,P82,是,样例实测,159,7b54ae7d8d2c1904f9fc5422568c9eba76e108f7b23b1cf9bd6bf3a99ce8f7c1,https://github.com/danielgatis/rembg/tree/9d35c7f25c60ed8ac4ca3e7cca9c0c5d0387a39d
+33,57,13,16,Upscayl,P83,是,需模型或环境,283,0aa91936e36396c08921cffca7e31c1fc163c069b95d817674b9856a34505052,https://github.com/upscayl/upscayl/tree/a00d55fee90e0f9435d5eaa86e76700df8199af8
+34,57,14,17,ControlNet,P84,是,需模型或环境,509,e7b019897d8a67dc7bdc8550c37fea8c0561e7c1d9d1490c4616aa34ea6dda59,https://github.com/lllyasviel/ControlNet/tree/ed85cd1e25a5ed592f7d8178495b4483de0331bf
+35,57,15,18,InvokeAI,P85,是,需模型或环境,7979,4fb1bfd7503b4eaaf8c147e160c301affea32cc1b8acdd507b5389e7734190a4,https://github.com/invoke-ai/InvokeAI/tree/c7e2a9b804c7a93989c35bb5d55450a55b26a8d8
+36,58,16,19,A1111 WebUI,P86,是,需模型或环境,315,eb6bbfc850b54a48b15b52eca8a13a58b3394a3ba0267192626f5e9f3ab06161,https://github.com/AUTOMATIC1111/stable-diffusion-webui/tree/82a973c04367123ae98bd9abdf80d9eda9b910e2
+37,58,17,20,FLUX.1,P87,是,需模型或环境,64,315e916c52a621e8097c9426d82c9c68e53d005b20b70eca97138aa24ef46087,https://github.com/black-forest-labs/flux/tree/802fb4713906133fcbd0d8dc5351620ca4773036
+38,58,18,21,Fooocus,P88,是,需模型或环境,612,366ae7b3532233c4d6b0e68794b49a08b83114322114e87fb8807af4bdfceb1e,https://github.com/lllyasviel/Fooocus/tree/ae05379cc97bc4361ec8b4ec90193dab21be763f
+39,58,19,22,WebUI Forge,P89,是,需模型或环境,1508,1807b8fb8d26a222def89ffd0422be43cb29014f6f8d45c7d47f033a89a23b2e,https://github.com/lllyasviel/stable-diffusion-webui-forge/tree/dfdcbab685e57677014f05a3309b48cc87383167
+40,58,20,23,Segment Anything,P90,是,需模型或环境,59,38246a68541d14f1850375bcd74e38f8b0b1f1e7189b8947fb2d81e92a04a594,https://github.com/facebookresearch/segment-anything/tree/dca509fe793f601edb92606367a655c15ac00fdf
+41,59,1,4,Wan2.2,P91,是,需模型或环境,87,2546f5d4047f9702af101ef578b6094ae5423d805be026e6986f78bd941a5eef,https://github.com/Wan-Video/Wan2.2/tree/1ea34ff48f87168174e12956e200b1d908b1c5ff
+42,59,2,5,FramePack,P92,是,需模型或环境,19,6c854e97447e75f9f2ed8a49769821ad637c770c74e595d5b39f478b0aa1b66e,https://github.com/lllyasviel/FramePack/tree/97fe5dbe06ac1f337ece08935b1076a35eefeeb9
+43,59,3,6,AnimateDiff,P93,是,需模型或环境,127,013cab0a3ed95ce977171711409b6ab2ca4458b45caafc4971f5a81815073b12,https://github.com/guoyww/AnimateDiff/tree/e92bd5671ba62c0d774a32951453e328018b7c5b
+44,59,4,7,CogVideoX,P94,是,需模型或环境,204,d9573a33585c20edcfb771ae1d25ea5bfbf1bf7eff3922ecbb713ac52ac6e97d,https://github.com/zai-org/CogVideo/tree/7a1af7154511e0ce4e4be8d62faa8c5e5a3532d2
+45,59,5,8,LTX-2,P95,是,需模型或环境,493,b0083526199f5513d270fcf477bf172512132bac7b7057fbb7472237ed45a644,https://github.com/Lightricks/LTX-2/tree/c3a7efb18256cba2d76cc32f5b47811d7c9ad642
+46,60,6,9,Open-Sora,P96,是,需模型或环境,119,eca79733d2e2baa79e6b8005addea0e407d4bfb113e8efeabb1b68038e316875,https://github.com/hpcaitech/Open-Sora/tree/7ad6a96a135feb81f755c84fb391818718f6beb2
+47,60,7,10,DiffSynth-Studio,P97,是,需模型或环境,2248,59325f32802d34d873f5e4e01b1fcb87613e9b3b70619d1951e6ab0a87330788,https://github.com/modelscope/DiffSynth-Studio/tree/6bca5727541b64d80af11476bd028b6a172892a4
+48,60,8,11,SAM 2,P98,是,需模型或环境,569,4e5f8d04aac3f95babc7dfaf581cf61355a82ee0d869e7a821df3da7b2b1bb99,https://github.com/facebookresearch/sam2/tree/2b90b9f5ceec907a1c18123530e92e794ad901a4
+49,60,9,12,Real-ESRGAN,P99,是,需模型或环境,92,3fe7ba594e417d27f57421889ab467c91220dcca453e6d49ea4e91d8cfa0f8c7,https://github.com/xinntao/Real-ESRGAN/tree/a4abfb2979a7bbff3f69f58f58ae324608821e27
+50,60,10,13,LTX-Video,P100,是,需模型或环境,79,2843a5bf90c4615933c7345f505d280271c55ec3420923c5cac4fd2c2fdbdcba,https://github.com/Lightricks/LTX-Video/tree/50f0aef1297574a4b29acbdb874e3a363a6d5f2e
+51,61,,,Blender,P21,否,本机已验证,21247,a259d74a97d1a62bb7ea608d65c1b62baa60231f5000cdb065ec12317673da03,https://github.com/blender/blender/tree/2911caba9bd77ca8b7d3aada0866957843afea91
+52,61,,,FreeCAD,P22,否,桌面软件源码,13387,0c407d24153d6db4c699eb09d6dd01c5e9faaa83a9dfeb969dde45affe88b234,https://github.com/FreeCAD/FreeCAD/tree/5674eae5f2f378fdcb5ad402f7e600d9688df956
+53,61,,,OpenSCAD,P23,否,桌面软件源码,3927,609230c6344d153c8a43adfb50a3772a71444de9d7825bb76c6d024ece31ff05,https://github.com/openscad/openscad/tree/3ef14748bfda8da4b5c1bdeda8b40ee720a9926a
+54,61,,,Three.js,P13,否,本机已验证,6077,c3b9036f17299574a835478e37744441292d1d04a9d99a5856b21be95be8aabd,https://github.com/mrdoob/three.js/tree/efa1b0109c183020f97725f009eea7847d13544a
+55,62,,,React Three Fiber,P24,否,已装 JS 库,234,20aa47e1b1b689ca4e4fc85a93de3614d8f296164c7fabf146593ceb0896f1ba,https://github.com/pmndrs/react-three-fiber/tree/d23a8b4b6415ba8df3516a37d379c076c5343e28
+56,62,,,Babylon.js,P25,否,已装 JS 库,10367,6a1a7dcd1b32e7ed374444fbc8aa3ebe69f165d59045437ca6450d10de69b084,https://github.com/BabylonJS/Babylon.js/tree/39a1024cb88dcfc4a5f7a271f899e02474a07fa1
+57,62,,,Godot,P26,否,样例实测,14498,a4cbe6e434f78e0ed54a8295f163ec9f3b0c6ac52c1ff25c9558ed834907cff4,https://github.com/godotengine/godot/tree/b729a56c899680fdc5093270d727c5c8f31479a9
+58,62,,,CesiumJS,P27,否,已装 JS 库,6016,5b62936ef276882a533ad7fbb5c57db32c3b6c280662e7d45b7fc7de74caebf2,https://github.com/CesiumGS/cesium/tree/0ee9f6e35177ed43497831e588863faede0c9969
+59,63,41,44,Meshroom,P101,是,源码已下载,526,877a6e2b321ec5cf17a7dee73eff8de2d38973d023378298e15bdd9a27475489,https://github.com/alicevision/Meshroom/tree/d0d10c14d7e55d6532d1bb156524c40a22777e38
+60,63,42,45,Open3D,P102,是,源码已下载,2439,c8572b6fb5dc4703d2870078c8fd0de71b0edef028af7107ccd1df0d38ff62d2,https://github.com/isl-org/Open3D/tree/d40a92d1f0631093bb624a79da2f56242b1be72b
+61,63,43,46,Taichi,P103,是,源码已下载,1547,6a508a00718322c646c4dc394c351ffd8a6d21650f72b3d7e74ae00ef334b1e4,https://github.com/taichi-dev/taichi/tree/ba0e81dce559fb63a5958bf82feb1d00c55c02fe
+62,63,44,47,MuJoCo,P104,是,样例实测,2612,74999eca3d3018368457640e425c02ed1835f93d0c28c8df5fcf6ffa68559aba,https://github.com/google-deepmind/mujoco/tree/091c84af9a46af77a36c67a6faabacb12706e379
+63,63,45,48,Bevy,P105,是,源码已下载,3415,b0f9f91919a99ebcf95704656da0ce95ebab1710c831bf1075470d6949abcedc,https://github.com/bevyengine/bevy/tree/dcba42879860faf8513a4b53c1cc2b8b04567c04
+64,64,46,49,A-Frame,P106,是,源码已下载,694,d62a9513820e271f08aea1d1bd510e5c214ed254f93ff8847348c4c53d9e407f,https://github.com/aframevr/aframe/tree/022bcc5f6eef09ff60d3f2110604c78cae0cd5b1
+65,64,47,50,Drei,P107,是,样例实测,598,9ecfa6e7a1aa23e4d9f509e7a8a816b83f88fdf34816fc27c8f77fa1cdec45e6,https://github.com/pmndrs/drei/tree/cde4f6aedb2a8a2cc22ea6b6b5209ce4dca3d823
+66,64,48,51,Leaflet,P108,是,样例实测,926,9fad915672f53f80adbae8e37b68bcb3eea8c72355e91f38ffc026c6c1c1349b,https://github.com/Leaflet/Leaflet/tree/b6763b89881c3ae46ca3b00a022070558a897224
+67,64,49,52,deck.gl,P109,是,样例实测,4012,f23be20e69d6026ea69431c79d9b36f9ccec1999de963758ca9114ebfbba418f,https://github.com/visgl/deck.gl/tree/e036d0131612921574d5710e775ca2499e6c9c6b
+68,64,50,53,Kepler.gl,P110,是,源码已下载,2360,3664982598e8ff220f4d18b7bbbcf6e65c26e585a77031055dd582b1da829466,https://github.com/keplergl/kepler.gl/tree/f980fbee3055cbbfe35e2861db6b81728b57798c
+69,65,,,Motion Canvas,P14,否,已装 JS 库,1059,7678d635b78efe10083178ce51b1a619228985cb329397cefe26274fc96651e8,https://github.com/motion-canvas/motion-canvas/tree/7b91435c301d530351dcf5ebb91dd139c002e405
+70,65,,,Manim Community,P15,否,本机已验证,1445,6136699042e32888ad13889e1af6818a3783a698fa513cb67f2cbd7cdbffd139,https://github.com/ManimCommunity/manim/tree/90884b4ebbd830b3906d89531f63875064998a79
+71,65,,,Anime.js,P28,否,已装 JS 库,546,8c6526cb7d00aee538390ed831be67cfb9e93953ce4fef2ee33e372225e5a446,https://github.com/juliangarnier/anime/tree/271ec6787976305647d63cb4d406a8b3ca4fe447
+72,65,,,Motion,P29,否,已装 JS 库,3699,72deda0bf5f5ce49f0692d1a4c62c46de115d6c1d60d3e2294140f89f4403a1d,https://github.com/motiondivision/motion/tree/48cb2b27b8ab3d16e41752e0017fd3193d959251
+73,66,,,Lottie Web,P30,否,已装 JS 库,337,b9370fba53913c783509cacd3848b110cbd1cf7a51de949da347483414b7272d,https://github.com/airbnb/lottie-web/tree/bede03d25d232826e0c9dca1733d542d8a7754fb
+74,66,,,PixiJS,P31,否,已装 JS 库,3940,4fa507831d079437c1f71cf53c839b152f55b22a947935adda6de840f4eaa049,https://github.com/pixijs/pixijs/tree/faa85b9db4656c4cfcca7ad21a2d0049b18ff85b
+75,66,,,Fabric.js,P32,否,已装 JS 库,2016,4d6d4c1783af7c84a65ca103e3b9599291d65fc22e569650760fc136192f862d,https://github.com/fabricjs/fabric.js/tree/8724ae707e6ce4acc761668cae7d64ac793b1cac
+76,66,,,Konva,P33,否,已装 JS 库,173,3a1ad6b900ab1de8c604b521e7c53db3e9a62c00745e789e2e15ecc02719e969,https://github.com/konvajs/konva/tree/2e31c02b71ee76f034e808897e91cc85721aeaad
+77,67,,,Excalidraw,P34,否,已装 JS 库,1483,60ad6b7b6ecfa4c1aa07b496920cdc322cd43929f15d5538fde155c5651eb7d8,https://github.com/excalidraw/excalidraw/tree/65d0ecd9010eb5aaba3e504ca7c5bf851e36489e
+78,67,,,draw.io,P35,否,桌面软件源码,3351,fe680515cca802aef921aaaf64e51618bd475f0520938314f9060e808b2bf67d,https://github.com/jgraph/drawio/tree/c469b6c967fa21b18da2ceb4124e20587dcbdc23
+79,67,,,Mermaid,P36,否,已装 JS 库,17427,ca7941d081b82be6c04f5fcd195679e89f41e6b0aa1c092c5050cbc3755558ba,https://github.com/mermaid-js/mermaid/tree/8816152368322bfe6c617ceeafe4269b9c83e7ee
+80,67,,,Apache ECharts,P37,否,本机已验证,2199,6ff88367bfeda7d51a4a4f2b7eaa23090ddbd048bf4c8278ca34426577c16f26,https://github.com/apache/echarts/tree/bd490448c3859f90ed204e5894f25f804c643b79
+81,68,,,Chart.js,P38,否,已装 JS 库,1914,6466165ee77f0de1892e4276c80d7eef3583456dc224913fb1c66dd1a7d6e55e,https://github.com/chartjs/Chart.js/tree/66e2ac84bcaa228c17adf8f797021012e63faec6
+82,68,,,D3,P39,否,已装 JS 库,175,9c51e089abe19de5852980d922f78e3b2a6c785ebada5f47f44149f5140b553d,https://github.com/d3/d3/tree/04628441044a8259892ea722146872eb7c58a41e
+83,68,,,React Flow,P40,否,已装 JS 库,1121,c27dc3e28c9c4d8e2c0895724b2e35405b92181864b417bd989a5d154427141f,https://github.com/xyflow/xyflow/tree/69efc8ec49fd8521326898377a568ece0870da7b
+84,68,,,Rough.js,P41,否,已装 JS 库,79,3d4f9b9547ffb25c2c23980091b238e9703cfba9e22645c8f07e9dfd5303303b,https://github.com/rough-stuff/rough/tree/56a2762171b1294d643501e8d14f120db6b27bd7
+85,69,51,54,Matter.js,P111,是,样例实测,122,e283ef9047a2c4023d982ceaf90b626129ec55196f9786dff16e0004abea644e,https://github.com/liabru/matter-js/tree/b8ee71cd7f9b49f53639ddaedd6254f1929bcbe5
+86,69,52,55,AutoAnimate,P112,是,样例实测,240,1357641a5cd775f915387cc105cb0777fc32f90027ebe0ec04d952c2a229dc0f,https://github.com/formkit/auto-animate/tree/cdaef5660220f562770f84fec6733a13b97438e8
+87,69,53,56,React Spring,P113,是,样例实测,936,cc8b56da6ecf2644c64fe4270613fd400515bd8c3e99cc6cb324550b7a55be71,https://github.com/pmndrs/react-spring/tree/40c3ce882117b05f8f597e00026ba385d218bc04
+88,69,54,57,SVG.js,P114,是,样例实测,213,6d8dcbc874d6446c34a994f1019aac767eb4ec1a5389afef135b497c6f138033,https://github.com/svgdotjs/svg.js/tree/12b8fbbac3558dd8f001e6a5b64313143416181a
+89,69,55,58,AntV G6,P115,是,样例实测,2316,3dda22bd40c127bd341d2df7ee1e0defd8889015303526cb85394b10e5861299,https://github.com/antvis/G6/tree/00cf44ad27c138fb45f1107dda6e8290a33eb6b1
+90,70,56,59,Cytoscape.js,P116,是,样例实测,820,0229a769afaa671f0021cc5f19652bec7ae3accdc0a0b26ad278c873bfbf36c4,https://github.com/cytoscape/cytoscape.js/tree/74bc7328f536883bbe36f09637c79ecbaa34864f
+91,70,57,60,Plotly.js,P117,是,样例实测,4284,18e82b9613d7adbb3040200d2d00f2217e6e043448d7014fc36fbe7dfabe61f9,https://github.com/plotly/plotly.js/tree/f1f8de2b797bd83971f9c88482fffb1274c5c74c
+92,70,58,61,Recharts,P118,是,样例实测,5572,534dbaa410710264786cb9d3ce5365da7c0fb8d52749de1dc688359a8094000c,https://github.com/recharts/recharts/tree/435fde6852c0e25484a44eabf3c3a850bd7af720
+93,70,59,62,Nivo,P119,是,样例实测,1749,80dab861d78ccb3e3c31e1dd3a27c0591166cbb28b57ab956c6e4f0a815e24ee,https://github.com/plouc/nivo/tree/0dae2c32052a573f9f1d66ec1b453b572119b265
+94,70,60,63,visx,P120,是,样例实测,1545,4dc7e8bbfe4120bc5a6ae88be421688f0ccbba78e0d6b496bef259f7ae3f3074,https://github.com/airbnb/visx/tree/485c0359664ee8e612992defb16e1f035ed40b23
+95,71,,,Whisper,P18,否,需模型或环境,45,806bd2d12ffbba7ed4bb2641d67957e6cd7b329d71ddc98c15f4603fd0c7f294,https://github.com/openai/whisper/tree/86098128c0b4f24f0e2aa2994de830614b474227
+96,71,,,faster-whisper,P49,否,样例实测,40,46cb9c1ed66fd24b93932163bfe72e079c7721ab3020a15a701f8f158c9ae372,https://github.com/SYSTRAN/faster-whisper/tree/619594221564e7928c830db85773aa407a047dcc
+97,71,,,Subtitle Edit,P50,否,便携版已解压,6447,15dc0537240f4e3e5d027d8ca3a36c0e93de122210aad67dabad13ad6cd23871,https://github.com/SubtitleEdit/subtitleedit/tree/451d6b18d72ee7166f239fc6f681d39c5632c6ef
+98,71,,,edge-tts,P17,否,样例实测,54,1dab74cb2d45b462de7a0954d72adc81ce7aa3fec771b1b516c7c10bab139635,https://github.com/rany2/edge-tts/tree/e16d3e712235f4a295cfed139b92ae4d1edd877f
+99,72,,,Qwen3-TTS,P51,否,需模型或环境,37,05292fe5ac92491606d58c3add48edf1b0ea461eaf3b2f056b4d2c693f5ce4a4,https://github.com/QwenLM/Qwen3-TTS/tree/022e286b98fbec7e1e916cb940cdf532cd9f488e
+100,72,,,ComfyUI,P52,否,需模型或环境,1423,b86d6de0d0a5df14f95ba5896513b4328dea5154de03ae14e2136f7b8b12150d,https://github.com/Comfy-Org/ComfyUI/tree/cf82f2ac9899a04303c1b7cdbbfb17e5c74d0733
+101,72,,,Diffusers,P53,否,需模型或环境,3106,0a575c7c41ad115259611d0fa6e0d8838662d3c1fc4762a314f0e1b3f07264c9,https://github.com/huggingface/diffusers/tree/c15a6b0ebf732d8e2aa43784943769f1b8b14670
+102,72,,,Wan2.1,P54,否,需模型或环境,59,db2abbadbc0eee4398f7c2fc1494ad2cd64a8a59d9e1258dad816832b7b3418d,https://github.com/Wan-Video/Wan2.1/tree/9737cba9c1c3c4d04b33fcad41c111989865d315
+103,73,21,24,Audacity,P121,是,源码已下载,5534,345f61d71a0c56c3dbd244eceae83b7eee1675edaf6d5b87a36fa93053be074c,https://github.com/audacity/audacity/tree/0926e7ae2538c073860d7a195f8c9bd2aa0720d5
+104,73,22,25,UVR 人声分离,P122,是,需模型或环境,790,817c9eef5221d51486f2cc5a87083b9050134567a77dfd8a78d51b24c3f563ce,https://github.com/Anjok07/ultimatevocalremovergui/tree/d086c9dc388dc563a7555ce1f46a1dbefa44c3d7
+105,73,23,26,CosyVoice,P123,是,需模型或环境,164,f35890209dd29a0dcd41df9d59799dfd662c0d5f8bb91e4fab6aca4cd9ae3f35,https://github.com/QwenAudio/CosyVoice/tree/06becc8476ae40d1cb9afe8143e7311e650a301c
+106,73,24,27,VoxCPM,P124,是,需模型或环境,82,0768657c467fa0d60a8027499761e5c8f9b2320c9f2c26c266b3024b194df8a1,https://github.com/OpenBMB/VoxCPM/tree/300e4260b509066151d623dc9c0aa922cf82232b
+107,73,25,28,Kokoro,P125,是,需模型或环境,108,1a1fd3883873c42362cc788e39bba606e3c558635756756acad5e7c99e2d9232,https://github.com/hexgrad/kokoro/tree/dfb907a02bba8152ca444717ca5d78747ccb4bec
+108,74,26,29,F5-TTS,P126,是,需模型或环境,97,643039d4831ca186a2f91b095d2ba3b6641a07f9c06cd7d8b0e6e4a161ffc074,https://github.com/SWivid/F5-TTS/tree/16ffd6305055bb7159a7c5cd76be469bce70798a
+109,74,27,30,ChatTTS,P127,是,需模型或环境,96,f1f8ecedd595039d261260619a1a003e3fa4c35c32139dd662642d96ccd04f94,https://github.com/2noise/ChatTTS/tree/77b89ee281cd479f5b1a787ada330dc975ca1f2a
+110,74,28,31,Bark,P128,是,需模型或环境,289,6002e99290d0a237f8ec32eb5d7dba80f3fd009007ba009fbc670c0b859f9c64,https://github.com/suno-ai/bark/tree/f4f32d4cd480dfec1c245d258174bc9bde3c2148
+111,74,29,32,ACE-Step 1.5,P129,是,需模型或环境,1222,1cbee123d41ff821faf66acfb8db4910e0a0df1f1f6ca50fe93e9576ee58eac8,https://github.com/ACE-Music/ACE-Step-1.5/tree/2e59c9d00d62c86ddb3d3b779203a20663f001f7
+112,74,30,33,librosa,P130,是,样例实测,341,f7d8e4ea45a5be2d7e914dbc5e913a2a0a517fd16c733a38f621d02c55392cd4,https://github.com/librosa/librosa/tree/052e15f59e858bc32effb31323284a73314eb0c3
+113,75,,,Freesound,P131,是,源码已下载,1375,9a839cc0342e4173493d71898fff181e8cd35714835a46a63d417771e1bbbb88,https://github.com/MTG/freesound/tree/bf6809c8dc98819dc0b08639821efbf2f5081f79
+114,75,,,Jsfxr,P132,是,样例实测,19,a38b44ca9428dc61e995ff81f81a7847c5d358cd102e2b9bb91021923c52a000,https://github.com/chr15m/jsfxr/tree/b7b6aa27d62f8f356db267276bf54b451555c49d
+115,75,,,Tone.js,P133,是,样例实测,555,e6d778ec6e1bd0c7efa40a6b3bc3a26875e8981cd926d66544cccd0990a11ee9,https://github.com/Tonejs/Tone.js/tree/1c08fdaf778c36cdacca45cbabd145a36750bc72
+116,75,,,Sonic Pi,P134,是,源码已下载,30198,8691cd842559abcca1678e1a38e01ade49eed1695a1e860656aca177d07f76a7,https://github.com/sonic-pi-net/sonic-pi/tree/9b639d4e282561e42375a5529d0459a680eb97f5
+117,75,,,LMMS,P135,是,源码已下载,4536,988abff4d4ec8e8eef22417e6da340ecdd54fbe6926b1bfd3a41b8b8f3b7b410,https://github.com/LMMS/lmms/tree/66f72b7bd7624d5db72f7aa5d81334aaa8cff578
+118,76,,,AudioMass,P136,是,源码已下载,84,5e38e38f4e1da599c1b213bf645af419f91912f75e438c70c789050f0d1eb8e0,https://github.com/pkalogiros/AudioMass/tree/21f5ee1362a47be6f0dbe6e4969a15e43d21b044
+119,76,,,Audio Separator,P137,是,需模型或环境,409,260ea2508b35f3b1c683d9981194017b3d0631e5627a5b8061a49b3f0ae1383e,https://github.com/nomadkaraoke/python-audio-separator/tree/f5aa3fd4bcc49a0ce6fa4e4f13e3d5fc469d1859
+120,76,,,Pedalboard,P138,是,样例实测,3769,ee9d93416c49242782322ceb89ac0116cefd41f6609ecdcc893a51310b1eb46b,https://github.com/spotify/pedalboard/tree/ef2aa99cfd1f3e8fa7b253756036fdbcf229eec6
+121,76,,,Mixxx,P139,是,源码已下载,6074,9ac75f960cca2210450738294158bedfa5aae999fdad0223c95707c9fa3a4a80,https://github.com/mixxxdj/mixxx/tree/c639375e5bfe3a642beda3ee8a7572a26c51b11f
+122,76,,,ffmpeg-normalize,P140,是,样例实测,102,821608dde57a378fa757e4609bcaf9fc0ba72228a28efc35d8cb73e81ee34ed1,https://github.com/slhck/ffmpeg-normalize/tree/7e7e9102e9d2c51518b8b39d3e56e144e9fd1810
+123,77,31,34,Buzz,P141,是,需模型或环境,531,5a1b601c5ce7defd5290134141fc53d0d5a2a855b987bf66e9a66aa6029813f6,https://github.com/chidiwilliams/buzz/tree/6d4c868e5cb1a14330fa43d23551138fed6efb6e
+124,77,32,35,pyVideoTrans,P142,是,需模型或环境,1058,dc961339a1cca2284f71e7b34b02559822d6be7d7dbbd5d1d8dcd8184adce57e,https://github.com/jianchang512/pyvideotrans/tree/4d622b055c18c02d7055e3e314c10e6472acfea4
+125,77,33,36,VideoLingo,P143,是,需模型或环境,276,bb1115da585531ded4f54bcb167bcde843b461497ec56fae669b5deae640cf93,https://github.com/Huanshere/VideoLingo/tree/5cf054c879d53431dba5fff35efcb20aee99ded2
+126,77,34,37,FunASR,P144,是,需模型或环境,4507,df3c2ad92d937c182eeaf701ed291b58c96ba8666c5aecc8c5590de29439f1a3,https://github.com/modelscope/FunASR/tree/e7d98124603679b93085f1017c735ad4f882bf2e
+127,77,35,38,WhisperX,P145,是,需模型或环境,37,bf814a7f505854d776b46d99b4b63ee923ee92b2d88fc2ef9b143a024e3b0de2,https://github.com/m-bain/whisperX/tree/46a4714dd56f39ff83c037dd63680abfcd287178
+128,78,36,39,whisper.cpp,P146,是,仅导入,2340,acea424e729073823b11f7ef4a5beb9a4eaaf940bfaeec3a26146d4affae16a9,https://github.com/ggml-org/whisper.cpp/tree/c331e9ca30b539cb5104150cabd654b6d6cd011c
+129,78,37,40,pyannote.audio,P147,是,需模型或环境,203,5e6a6701bcbd5f8ac400e4297213798912f6a4796b0af4132d431cf2d25801ef,https://github.com/pyannote/pyannote-audio/tree/8edacbbfe59c081a444ea86af2c3bf70ba4a8e1d
+130,78,38,41,Silero VAD,P148,是,样例实测,115,87c9a311595673acc6b2e976a344e67e5f5023add1e3f84224cf45758f57c0bd,https://github.com/snakers4/silero-vad/tree/446da2ad95fc90d67a3b12e12ea3f5410b9b3ec4
+131,78,39,42,Vosk,P149,是,样例实测,276,fc2b17c09c0885226a06350f156fad715e9521a6de9932f9df90158b78340c06,https://github.com/alphacep/vosk-api/tree/62eff59f481bed86f32c16f0b5748902fee6a8f6
+132,78,40,43,sherpa-onnx,P150,是,样例实测,7864,946fe5b14ff8a459ea4a4c0dd06634c8a7867bc917bd8c018d04c4de4b1fa3c1,https://github.com/k2-fsa/sherpa-onnx/tree/22dbc2a3728837a5880203d713cdfa122dd39f75
+133,79,61,64,Shotcut,P151,是,样例实测,3354,c6c82374fed18a28fc718846430b059f3064fed1fed63080be0fa7a39d078097,https://github.com/mltframework/shotcut/tree/10f6de7bd4043a83ad6aa332b37d2c2dad0529a4
+134,79,62,65,ShareX,P152,是,便携版已解压,3541,63cc85932770f50dd36e193656ee418b665e013399159876c7c60aee800c2742,https://github.com/ShareX/ShareX/tree/f37106affc5753ffee424b78fdd45c4a698e9bd4
+135,79,63,66,ScreenToGif,P153,是,便携版已解压,817,e49836ff18d26d305ded474a21d174912bda80d37ffd53951d43dd948c059f32,https://github.com/NickeManarin/ScreenToGif/tree/b988d1afd6dda4dbf1aff6971ceb6dc70b46ad04
+136,79,64,67,Flameshot,P154,是,便携版已解压,519,75a9ec4ed27377c4a29fb201b11572d9cbe72b19dffa2b02785fa1fb8c94e5e9,https://github.com/flameshot-org/flameshot/tree/26f9fc3035328193629b3cd68f3dd899e3d10e0a
+137,79,65,68,scrcpy,P155,是,便携版已解压,388,7418643a8c63dbd7b4d45c134f1f987a9f3878585f8609415acbf62f41327b0c,https://github.com/Genymobile/scrcpy/tree/04ef9f60945843dd14b3a10ae8c1c6d40d71a224
+138,80,66,69,ffmpeg.wasm,P156,是,样例实测,396,c16df9708a13b20680cdb8e44bdeed54ea9620faa17193177e81a4d14e4c6fbf,https://github.com/ffmpegwasm/ffmpeg.wasm/tree/60210d087f9848852e923d49c18027ff18896da2
+139,80,67,70,asciinema,P157,是,源码已下载,77,ff126fefce8bab423ef32fc71ea39f575162f500440081ac63368ff1f2643d24,https://github.com/asciinema/asciinema/tree/563c3a051aac68f43b93e0e022b8666427de1a3c
+140,80,68,71,VLC,P158,是,源码已下载,5852,208c5f7ed9294e34e6609143af38e2745a26bbb827db8274c3396a4d7189904d,https://github.com/videolan/vlc/tree/f39ad75cbca4b5d4825d3a5c320ee1ee555d68c1
+141,80,69,72,Video.js,P159,是,样例实测,6324,bcb8d4df5ab8db19ce95c6b264bf17c018c3bf582b12d68395b65192b3b24357,https://github.com/videojs/video.js/tree/5683a97edcde0e09a6ae05e3d1815c3b48f323c1
+142,80,70,73,Jellyfin,P160,是,源码已下载,2730,5fe1c6ac0b400a120994e85232aeb50d712acbf9ee2402b64ebf4668e8d23e92,https://github.com/jellyfin/jellyfin/tree/035e2cdfbd61feb6505a238b8f33558d233ae576
+143,81,,,HyperFrames,P02,否,依赖已配置,12296,2f49aade244847a3376240b8e3fe095a9de94defc6efc48b1bbe0ebaa4dd20c5,https://github.com/heygen-com/hyperframes/tree/805304e79d619f880949bf9d41e0eb5991dd93bf
+144,81,,,FFmpeg,P42,否,本机已验证,12950,2f8f9f3594f21333fea05968cf5f72d338053f94a7ab9cece49922e8dcfe9307,https://github.com/FFmpeg/FFmpeg/tree/d54a7f72202e186fa0e575fd24f6a083a4140938
+145,81,,,MoviePy,P43,否,本机已验证,426,a37377912cb6aad9a884cb7218b75c804726baf6a54184fb72217d9c93163624,https://github.com/Zulko/moviepy/tree/211e4b15f6ce4f34a6a9efbfff40590e43a68f77
+146,81,,,OBS Studio,P44,否,便携版已解压,5286,4cf853357521b6e77e4bcfbd113290cb4a72091aba850c973abdceb1ca30a10b,https://github.com/obsproject/obs-studio/tree/1aa92f2402ef4ef79c867e412a57ddc2f344e276
+147,82,,,LosslessCut,P45,否,桌面软件源码,400,9b556bd82674b0428b182cd64670e3790d1b53ca01d92de84f7d27d2647b7738,https://github.com/mifi/lossless-cut/tree/89a3d70d40ef6deaae8b7e72c283917b2289374e
+148,82,,,HandBrake,P46,否,样例实测,2404,be14051420377238074a0efef85a3d18291b6bd7256f578cc11e109a71cf1eac,https://github.com/HandBrake/HandBrake/tree/9b306487100d7f0c8c241f4f89aa86fcc0666349
+149,82,,,OpenCut,P47,否,源码已下载,130,a5307af227ea28756c8a27ef3503ef70090f0e133373ca844d410c35ea609e79,https://github.com/OpenCut-app/editor/tree/e668010778568641babef2cc40be4703ae6916d6
+150,82,,,OpenCV,P48,否,本机已验证,7508,ad0efa308912b451f009cf8dc37864b9237a2f6dc406726a9c2c7cebb8f48b4a,https://github.com/opencv/opencv/tree/f7b7576188f56055e9f9fcf06c5a0b26eb8456ec
+151,83,71,74,Grounding DINO,P161,是,需模型或环境,67,e3a2fc940015b001c347f95f8c32ab4edaae56dc3208108fde4ec0b457021267,https://github.com/IDEA-Research/GroundingDINO/tree/856dde20aee659246248e20734ef9ba5214f5e44
+152,83,72,75,Ultralytics YOLO,P162,是,需模型或环境,1061,07a5b837570dc10e51b278fcaa58e220ddaf77ff262d2bb679a41874ab320ee8,https://github.com/ultralytics/ultralytics/tree/3e756af96f5aff9dcb7c9b7ad7f16e35e505e96e
+153,83,73,76,Supervision,P163,是,样例实测,676,af3c58535190d4e34ebf76a2369943cf220fe25d02cd21073a88a1f1c9183cd4,https://github.com/roboflow/supervision/tree/c8f18c06243e546de2df092fb53b2d05620bccc7
+154,83,74,77,CVAT,P164,是,源码已下载,3441,140741941fad3459884d613fbcfaa8867929c58f49c122eb17a3e4339caf4582,https://github.com/cvat-ai/cvat/tree/44945cb8ec1a8f10c3a274650a3f93b9e6e049fc
+155,83,75,78,Label Studio,P165,是,源码已下载,6127,b523dd024b9b6dbe95d6c33b078c671f0afbe22beb00aaae4e4d5723e9ae0868,https://github.com/HumanSignal/label-studio/tree/9d0cdc66c58d7b36f9afada446edec9a9f3ad96d
+156,84,76,79,MediaPipe,P166,是,样例实测,4742,9a58911983af267b02b251b70f803366f9d673b83b637d392d08bd0b346aa7f9,https://github.com/google-ai-edge/mediapipe/tree/970ce83054012091b4844729142d1be3a55a5614
+157,84,77,80,CLIP,P167,是,需模型或环境,22,a0e783147225a7cfd591fb7b827dc4b49e7c75411d0b4936e008a9b808c93102,https://github.com/openai/CLIP/tree/d05afc436d78f1c48dc0dbf8e5980a9d471f35f6
+158,84,78,81,DINOv2,P168,是,需模型或环境,203,a34c250b74dbd3d2893ebae60a853ebba02db887e88542fdefdb5524c0d3de48,https://github.com/facebookresearch/dinov2/tree/7764ea0f912e53c92e82eb78a2a1631e92725fc8
+159,84,79,82,Detectron2,P169,是,需模型或环境,828,7fbb32558300d4a86a1c19f6baac155bdc1cde3b3aa162842e0dbe16aa4dd683,https://github.com/facebookresearch/detectron2/tree/8b61e102e7708427e039ecd9691bf159f4d34e5d
+160,84,80,83,MMDetection,P170,是,需模型或环境,2443,b9aba33e55d6a2217643ba036c290f80f9b3cf9ada3ca375c8ee60b26c89ecc5,https://github.com/open-mmlab/mmdetection/tree/cfd5d3a985b0249de009b67d04f37263e11cdf3d
+161,85,91,94,Immich,P171,是,源码已下载,3814,fb523f2c4805628864be8601677e6d8151fe4664dd3f2fcdaf7b117d0b835212,https://github.com/immich-app/immich/tree/9fb8ce76f51f86d7d84e876dc7628e8fc3f00278
+162,85,92,95,Syncthing,P172,是,便携版已解压,951,819e722af542bcd734908f422c0b2b3997943143d33bd8d0afd7e070e5e55c30,https://github.com/syncthing/syncthing/tree/522e0171184e370dd85feebee9b58508930052be
+163,85,93,96,AppFlowy,P173,是,源码已下载,4597,86b0591a156963ab6dc8d826c0b8ce832f8064c107a732eb63d31f659b43b545,https://github.com/AppFlowy-IO/AppFlowy/tree/8fcee27d9bd93aad4ee0191d5d8d915d6a9a4e93
+164,85,94,97,Logseq,P174,是,源码已下载,2279,b50b4b801f8fdda6656b6dfe7c56ec6d55fe9883be24f532766310d82edb2faa,https://github.com/logseq/logseq/tree/a67d01690e0bb90628779d5eed269f8ccf2fe657
+165,85,95,98,Node-RED,P175,是,源码已下载,1552,130e6a7ae32fa8e45726877300910d8c06c4c5ec0d115a0e634a108f2841ad9e,https://github.com/node-red/node-red/tree/3d7a7c4b7432a52189bce4fc53fbdd8b8e281252
+166,86,96,99,Gradio,P176,是,样例实测,3112,b843471bd955f53485184f4bb4b60a8be90271fafbe8a9ab6e5d75b9b0fad516,https://github.com/gradio-app/gradio/tree/9482133f6e64dfa87af9af30e16c01a877c60395
+167,86,97,100,Streamlit,P177,是,样例实测,10609,c51884fa0543d2157a0ff8cfcf4a10b197f95fad398498f0a43291c7909967e3,https://github.com/streamlit/streamlit/tree/25b958a329ad9a54d31175f02af3c1bd050ce5fd
+168,86,98,101,Playwright,P178,是,样例实测,3138,34c1e049d5d61c74d668d2b931cc2bc30ecc0bc3ec1bd470ef357d031fd285cd,https://github.com/microsoft/playwright/tree/ee42e2ecf12d12503fb466411ff1288a73b0e1eb
+169,86,99,102,PowerToys,P179,是,源码已下载,10226,b5e1c9a14a7563b7b7c6f3603055c246d90dd87f71d09d76baad41bcf669c927,https://github.com/microsoft/PowerToys/tree/69fb2991ac52391accfd63f68568be144a59319b
+170,86,100,103,Nextcloud,P180,是,源码已下载,18248,3e6e6197ad414fced18f16d4d8be369e55d57e9b6a2d82e9b0a32bcd7a4b36ff,https://github.com/nextcloud/server/tree/151ffc458af0fe0335595c8eae35e87d4d2a4f38

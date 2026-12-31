@@ -1,0 +1,1 @@
+{"name":"spbz-player","private":true,"version":"1.0.0","dependencies":{"@videojs/html":"10.10.0","esbuild":"0.28.2"}}

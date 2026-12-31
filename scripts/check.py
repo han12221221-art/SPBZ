@@ -29,8 +29,17 @@ def audit():
         if zf.exists():
             with zipfile.ZipFile(zf) as zz:
                 assert zz.comment.decode()==item['commit']
-                assert sorted([x.partition('/')[2] for x in zz.namelist() if x.split('/')[-1].lower()=='skill.md'])==sorted(expected[pos]),pos
-            if '--deep' in sys.argv:assert sha(zf)==item['sha256'] or zipfile.ZipFile(zf).testzip() is None
+                assert sorted([x.partition('/')[2] for x in zz.namelist() if x.split('/')[-1].lower()=='skill.md'])==sorted(item.get('source_skill_paths',list(expected[pos]))),pos
+            if '--deep' in sys.argv:assert sha(zf)==item['sha256'],zf
+    cards=load("cards.json")
+    by={x["key"]:x for x in cards}
+    assert len(cards)==len(by)
+    for x in cards:
+        assert all(x.get(k) for k in ["key","zh","name","use","input","output","how","avoid","tags"]),x["key"]
+    for x in skills+projects:assert (x.get("key") or x["code"]) in by
+    for m in load("scenes.json"):assert all(key in by for key in m["keys"])
+    for field,n in [("course_no",170),("book_no",100)]:
+        assert sorted(r[field] for r in projects if field in r)==list(range(1,n+1))
     print(f"Verified {len(projects)} pinned projects, {sum('pack' in p for p in projects)} skill bundles, {ct} paths, {len(skills)} unique documents.")
 def run_tests():
     os.environ['HF_HUB_OFFLINE']='1'
