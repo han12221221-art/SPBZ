@@ -126,6 +126,15 @@ def audit():
             if '--deep' in sys.argv:assert sha(zf)==item['sha256'],zf
     studio, waves = load("studio.json"), load("waves.json")
     by = catalog_index(load("cards.json"), studio, waves, load("scenes.json"))
+    for n, item in enumerate(load("horn.json"), 1):
+        k = item["key"]
+        require(k == f"N{n:03}" and k not in by, "Duplicate or unexpected skill key")
+        require(item["file"] == "skills/" + item["name"] + "/SKILL.md", f"{k}: skill path")
+        require((BASE/item["file"]).is_file() and "## 验收" in (BASE/item["file"]).read_text("utf8"), f"{k}: missing skill")
+        by[k] = item
+    require(n == 8, "Incomplete skill set")
+    for src in load("horn-sources.json"):
+        require(src["url"].startswith("https://") and src["version"] and src["license"], "Source missing metadata")
     for x in skills+projects:assert (x.get("key") or x["code"]) in by
     print(f"Verified {len(by)} public cards, including {len(studio)} studio entries and {len(waves)} waveforms.")
     for field,n in [("course_no",170),("book_no",100)]:

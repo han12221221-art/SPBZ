@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' file:; style-src 'unsafe-inline'; img-src data: file: 'self'; media-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>牛角上的问号 · SPBZ</title>
+<style>
+:root{color-scheme:dark;--gold:#ffda91;--ink:#f1f3fa;--sub:#a4b1c9;--edge:#2c374e;--mint:#8ee2d3;--panel:#151f32}
+*{box-sizing:border-box}body{margin:0;background:#0c1424;color:var(--ink);font:14px/1.6 "Microsoft YaHei UI","Microsoft YaHei",system-ui,sans-serif}
+button,input,textarea,a{font:inherit;color:inherit}button,a{text-decoration:none;cursor:pointer}button{background:none;border:0;padding:0}button:hover,a:hover{color:var(--gold)}:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
+header{display:flex;align-items:center;gap:18px;background:#101a2c;border-bottom:1px solid var(--edge);padding:0 3.1%;height:67px}
+header a{color:var(--mint);font-weight:700;letter-spacing:1px}header h1{font:650 20px/1.35 'Microsoft YaHei UI',sans-serif;margin:0;padding-left:16px;border-left:1px solid #354059;letter-spacing:2px}
+small{color:var(--sub);font-size:12px}header small{margin-left:auto}input{background:#0b1323;border:1px solid #35415a;padding:9px 13px;border-radius:9px;width:min(26vw,345px);font-size:13px}
+main{max-width:1890px;padding:21px 3.1%;margin:auto;display:grid;gap:24px;grid-template-columns:minmax(0,1.33fr) minmax(365px,1fr)}
+.hero{border-radius:16px;overflow:hidden;position:relative;padding:21px 24px 20px;background:radial-gradient(circle at 79% 35%,#56658688,transparent 20%),linear-gradient(116deg,#1b304e,#192643 57%,#263e60);border:1px solid #314462;isolation:isolate}
+.hero h2{font:600 clamp(22px,2vw,31px)/1.5 "Microsoft YaHei",sans-serif;letter-spacing:.08em;margin:4px 0 5px;color:#ffedcb}.hero small{color:#bbd8eb;letter-spacing:.17em}.hero p{color:#cad5e8;margin:0;font-size:13px;max-width:72%}
+.hero svg{height:100%;width:45%;position:absolute;right:0;top:0;z-index:-1}.hero button{color:var(--gold);border-bottom:1px solid #ffdc9150;margin:12px 16px 0 0;font-size:13px}.hero button:hover{color:#fff}
+nav,#filters,.bar,.links,.tools,#actions{display:flex;flex-wrap:wrap;align-items:center;gap:7px}nav{margin:19px 0 8px;gap:6px}
+nav button,#filters button,.links a,.tools button,.links button,#actions button{border:1px solid var(--edge);background:#151f31;padding:7px 11px;border-radius:8px;font-size:13px}
+nav button.active,#filters button.active{color:#091c20;background:var(--mint);border-color:var(--mint);font-weight:700}
+nav b{font-size:11px;margin-left:6px;opacity:.7;font-weight:500}#filters button{padding:3px 8px;border:0;color:var(--sub)}#filters button.active{color:var(--mint);background:#153e47}
+.bar{margin:14px 0 12px;justify-content:space-between}.bar b{font-size:14px}.bar small{font-size:12px}
+#cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,213px),1fr));gap:12px}
+.item{min-width:0;text-align:left;background:var(--panel);border-radius:12px;border:1px solid #27334a;display:flex;flex-direction:column;overflow:hidden}
+.item:hover{border-color:#5e7796;transform:translateY(-1px)}.item.on{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold)}
+.pic{position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;background:linear-gradient(132deg,#273756,#182a45);height:105px;width:100%;color:#cbddf9}
+.pic img{width:100%;height:100%;object-fit:cover;object-position:50% 38%}.pic svg{width:84%;height:100%}
+.pic i,.pic span{position:absolute;top:9px;left:10px;font:600 11px/1.5 ui-monospace,Consolas,monospace;letter-spacing:.04em;padding:2px 6px;background:#0c1425d9;color:#f5f4ee;border-radius:5px}.pic span{right:9px;left:auto;font:500 11px/1.5 sans-serif;top:auto;bottom:8px}
+.desc{padding:11px 13px 12px;display:flex;flex-direction:column;gap:5px;min-width:0;width:100%;flex:1}.desc b{font-size:14px;line-height:1.5;overflow-wrap:anywhere}.desc em{font-size:12px;color:#b7c3d7;font-style:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.desc small{margin-top:auto;padding-top:5px;color:var(--mint)}
+#view{background:var(--panel);border:1px solid var(--edge);border-radius:15px;min-width:0;position:sticky;top:14px;align-self:start;max-height:calc(100vh - 28px);overflow:auto;scrollbar-width:thin}
+.info{padding:15px 19px 16px}.info h2{font-size:19px;line-height:1.45;margin:6px 0 8px}.info p{margin:0;color:#d4dceb;font-size:14px;overflow-wrap:anywhere}.label{font-weight:600;font-size:12px;color:var(--gold);letter-spacing:.05em}
+.stage{position:relative;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 40%,#1b2b45 0%,#0a1120 65%,#090f1b);border-bottom:1px solid var(--edge);border-radius:14px 14px 0 0;overflow:hidden}
+.stage video,.stage img{display:block;width:100%;height:clamp(234px,37vh,520px);object-fit:contain}.stage audio{width:90%;margin-bottom:22px}.stage svg{width:86%;height:132px}
+dl{margin:12px 0;display:grid;grid-template-columns:55px minmax(0,1fr);font-size:13px;gap:8px 12px}dt{color:var(--sub)}dd{margin:0;color:#e0e8f6;overflow-wrap:anywhere;white-space:pre-wrap}
+#actions{margin:14px 0}#actions .primary,.primary{color:#182139;background:var(--gold);font-weight:700;border:0}#actions .primary:hover,.primary:hover{background:#ffe6b9;color:#121e32}
+.links{border-top:1px solid var(--edge);padding-top:13px}.links a,.links button{color:#bad1ec;background:#1c2a41;font-size:12px;padding:5px 9px}.links a:hover,.links button:hover{color:white;background:#2c405e}
+.tools{margin-top:15px;justify-content:space-between;color:#a7b8ce;font-size:12px}.tools button{font-size:12px;color:var(--mint);padding:4px 10px}
+dialog{background:#162036;border:1px solid #455676;color:var(--ink);border-radius:15px;width:min(580px,94%);padding:20px}dialog::backdrop{background:#030714bb}dialog h3{margin-top:0}textarea{width:100%;border:1px solid var(--edge);border-radius:8px;padding:13px;display:block;background:#0b1323;resize:vertical;font-size:14px}
+#dismiss{display:none}#toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:var(--mint);color:#112733;border-radius:9px;padding:8px 15px;z-index:8}#toast:empty{display:none}
+@media(min-width:1540px){.pic{height:126px}.desc b{font-size:15px}}
+@media(max-width:1200px){main{padding:15px 2%;gap:15px}#cards{grid-template-columns:repeat(2,minmax(0,1fr))}header small{display:none}input{margin-left:auto}nav button{padding:6px 9px}}
+@media(max-width:820px){header{height:auto;flex-wrap:wrap;padding:12px 3%;gap:10px}header h1{font-size:17px}input{width:100%}main{display:block;padding:12px 3%}.hero{padding:16px}.hero h2{font-size:21px}.hero svg{width:39%;right:-4%}.hero p{max-width:74%;font-size:12px}#view{position:fixed;top:auto;bottom:0;left:0;right:0;max-height:90vh;display:none;z-index:4;box-shadow:0 0 0 100vh #060b17b8}#view.open{display:block}#dismiss{display:block;position:absolute;right:9px;top:8px;color:white;background:#11192dee;border-radius:50%;width:36px;height:36px;font-size:23px;z-index:2}.desc{padding:9px}.pic{height:91px}#cards{gap:9px}.bar small{font-size:11px}}
+.item[data-key^="N04"] .pic img,.item[data-key="N011"] .pic img,.item[data-key="N020"] .pic img,.item[data-key="N025"] .pic img,.item[data-key="N026"] .pic img{object-fit:contain;z-index:1}
+.pic img.blur{position:absolute;inset:0;filter:blur(10px) brightness(.58);transform:scale(1.25);object-fit:cover!important;z-index:0!important}.pic i,.pic span{z-index:2}
+@media(max-width:820px){.hero p{max-width:60%}#quick button:nth-of-type(4){display:none}.hero svg{right:0;width:42%;height:76%;top:-6%;mask-image:linear-gradient(transparent,black 16% 78%,transparent)}#quick{display:grid;grid-template-columns:repeat(2,max-content);gap:0 12px}#quick button{margin:8px 0 0;text-align:left}.hero h2{font-size:19px}}
+</style></head>
+<body>
+<header><a href="./视频包装.html">‹ SPBZ</a><h1>牛角上的问号</h1><small id="mode"></small><input type="search" id="search" placeholder="搜期号、月亮、配音或 N020" aria-label="搜索整个专区"></header>
+<main><section>
+<div class="hero"><svg aria-hidden="true" viewBox="0 0 300 160" preserveAspectRatio="xMaxYMid slice"><defs><radialGradient id="moon"><stop stop-color="#fff7d3"/><stop offset="1" stop-color="#ffda90"/></radialGradient></defs>
+<g fill="#ffe8b6"><path d="M125 31l2 8 8 2-8 2-2 8-2-8-8-2 8-2zM253 17l1 5 5 1-5 1-1 5-1-5-5-1 5-1zM77 82l1 6 6 1-6 1-1 6-1-6-6-1 6-1z"/><circle cx="164" cy="19" r="1.6"/><circle cx="276" cy="68" r="1.7"/><circle cx="232" cy="98" r="1.1"/><circle cx="148" cy="72" r="1.3"/></g>
+<circle cx="205" cy="57" r="43" fill="#ffdb8c0d"/><circle cx="205" cy="57" r="36" fill="#ffdb8c15"/><circle cx="205" cy="57" r="30" fill="url(#moon)"/>
+<path d="M10 156Q99 142 120 122T170 113Q245 126 300 74V160H0" fill="#334767"/><path d="M0 160Q80 158 153 126T300 148V160" fill="#182b46"/><path d="M50 160Q145 154 202 138T300 114V160" fill="#11223c"/>
+<g transform="translate(204 104)" fill="#091a31" stroke="#091a31" stroke-linecap="round"><circle cy="-9" r="5"/><path d="M-3 -5L-8 18H7L3 -5Z"/><path d="M-3 2L-10 13M3 1L9 11M-3 15V27M3 15V27" fill="none" stroke-width="3"/><circle cx="-19" cy="4" r="4.8"/><path d="M-21 8L-25 22H-13L-17 8Z"/><path d="M-21 11L-30 4M-17 10L-10 13M-21 21V31M-17 21V31" fill="none" stroke-width="2.5"/></g></svg>
+<small>亲子科普　/　动画制作台</small><h2>一起往天上看</h2><p id="welcome">从一个好奇的问题出发，挑镜头、听对白、看表演。</p><div id="quick"></div></div>
+<nav id="nav" aria-label="专区分类"></nav><div id="filters"></div>
+<div class="bar"><b id="count"></b><small>先点卡片预览，再加入本期</small></div><div id="cards"></div>
+</section>
+<aside id="view"><button id="dismiss" aria-label="关闭预览">×</button><div id="display"></div></aside></main>
+<dialog id="prompt"><h3>本期调用指令</h3><textarea rows="9" aria-label="调用内容"></textarea><div class="tools"><span id="note">复制到制作视频的聊天即可</span><button id="close">关闭</button><button id="copy" class="primary">复制指令</button></div></dialog>
+<div id="toast" role="status"></div>
+<script src="./本机配置/问号专区/catalog.js"></script>
+<script>
+'use strict';
+const [skills,sources]=/*PUBLIC*/;
+const $=id=>document.getElementById(id),esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const local=!!window.HORN,available=window.HORN?.cards||[],hold=window.HORN?.wait||[];
+const items=[...skills.map(x=>({...x,cat:'专属技能'})),...available,...hold];
+if(!local)sources.forEach((x,i)=>items.push({...x,cat:'来源索引',zh:x.name,key:'S·'+(i+1),how:'从上游了解版本、运行条件和授权。',avoid:'公开版仅提供来源，不含本机安装包与测试素材。'}));
+const by=Object.fromEntries(items.map(x=>[x.key,x]));
+const topKeys=local?['N011','N041','N030','N310','N307','N311','N020','N042','N043','N044','N045','N046','N047','N048','N101','N102','N103','N104','N105','N025','N026','N401','N408','N413','N419','N421','N024']:skills.map(x=>x.key);
+const categories=['精选','30 期分镜','角色与场景','三维布景','动作与修图','声音与配乐','五大素材库','剪映与包装','专属技能','参考与待验','来源索引','本期已选'];
+let cat='精选',sub='',active=null,picks=[],timer;
+const ok=x=>x&&x.key.startsWith('N'),serial='spbz:horn:1';
+try{picks=JSON.parse(localStorage.getItem(serial)||'[]').filter(k=>ok(by[k]))}catch{}
+function toast(text){$('toast').textContent=text;clearTimeout(timer);timer=setTimeout(()=>$('toast').textContent='',2100)}
+function jump(c){cat=c;sub='';$('search').value='';paint()}
+const clip=x=>x.audition||x.demo||'',kind=x=>/\.(mp4|webm)$/i.test(clip(x))?'视频':/\.(wav|mp3|ogg)$/i.test(clip(x))?'试听':/\.(png|jpe?g|svg|webp)$/i.test(clip(x))?'图片':'';
+const src=s=>esc(encodeURI(s).replace(/#/g,'%23').replace(/\?/g,'%3F'));
+const link=(s,n)=>s?'<a href="'+src(s)+'" target="_blank" rel="noopener noreferrer">'+esc(n)+' ↗</a>':'';
+const url=x=>/^https:\/\//i.test(x.url||'')?'<a href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer">上游来源 ↗</a>':'';
+const theme=['从阳台到宇宙','地球的旧相册','万物生存图鉴','身体在忙什么','藏在日常里的科学'];
+function picture(c){
+ const voice=c.cat==='声音与配乐'||kind(c)==='试听',i=theme.indexOf(c.group),seed=Number(c.key.replace(/\D/g,'')),main=(voice?'#a7e9df':['#c7ddff','#ffc494','#a0f1de','#e7c7ff','#ffdc98'][i]||'#ffdfaa');
+ const waves=Array.from({length:47},(_,j)=>{let h=c.peaks?.[j]||4+Math.floor(23*Math.abs(Math.sin(j*5.944+seed)*Math.sin(j*.205+seed/3)));return '<path d="M'+(9+j*4)+' '+(50-h)+'v'+(2*h)+'" stroke-width="2"/>'}).join('');
+ const motifs=[
+ '<g transform="rotate(-20 100 50)"><ellipse cx="100" cy="50" rx="61" ry="12"/><circle cx="100" cy="50" r="27"/><circle cx="157" cy="46" r="4" fill="currentColor"/><path d="M52 21v12M46 27h12M133 72v9M129 76h8"/></g>',
+ '<path d="M27 78L74 29L124 78ZM82 78L123 18L169 78ZM107 42l11 4 8-10 10 5M54 51l19 1 8-8"/><circle cx="68" cy="17" r="8"/>',
+ '<path d="M45 52Q86 10 130 48L160 29Q149 52 160 73L130 55Q84 88 45 52ZM90 35L100 23L119 42M61 54Q69 63 75 52M25 79q14-9 30 0t30 0t30 0t30 0t30 0"/><circle cx="65" cy="47" r="2" fill="currentColor"/>',
+ '<path d="M37 50Q100-10 163 50Q100 110 37 50Z"/><circle cx="100" cy="50" r="24"/><circle cx="100" cy="50" r="11"/><circle cx="107" cy="43" r="3" fill="currentColor"/>',
+ '<path d="M40 64L84 50L142 44L170 50M74 77L100 24L132 77ZM126 55L173 69M126 61L170 78M119 46L168 37"/>',
+ '<rect x="62" y="19" width="76" height="60" rx="6"/><path d="M75 32h48M75 42h29M75 53h19M75 66h20M108 61l6 6 13-15"/>',
+ '<path d="M67 20h66q6 0 6 6v48q0 6-6 6H67q-6 0-6-6V26q0-6 6-6ZM64 34h73M64 66h73M77 20v12M99 20v12M121 20v12M77 67v12M99 67v12M121 67v12M94 41l16 9-16 9Z"/>'];
+ return '<svg viewBox="0 0 200 100" aria-hidden="true" style="color:'+main+'" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none">'+(voice?waves:motifs[i>=0?i:c.cat==='专属技能'?5:6])+'</svg>'
+}
+const cover=c=>c.poster||(kind(c)==='图片'?clip(c):'');
+function thumb(c){
+ const t=cover(c),tag=kind(c)||(!ok(c)?'参考':c.episode?'分镜':c.state);
+ return '<button class="item'+(c===active?' on':'')+'" data-key="'+c.key+'" aria-pressed="'+(c===active)+'"><div class="pic">'+(t?((c.cat==='三维布景'||['N011','N020','N025','N026'].includes(c.key))?'<img class="blur" loading="lazy" alt="" src="'+src(t)+'">':'')+'<img loading="lazy" alt="" src="'+src(t)+'">':picture(c))+'<i>'+esc(c.key)+'</i><span>'+esc(tag)+'</span></div><div class="desc"><b>'+esc(c.zh)+'</b><em>'+esc(c.use)+'</em><small>'+(picks.includes(c.key)?'✓ 已选　':'')+esc(c.group)+'</small></div></button>'
+}
+function group(n){return n==='本期已选'?picks.map(k=>by[k]):n==='精选'?topKeys.map(k=>by[k]).filter(Boolean):items.filter(x=>x.cat===n)}
+function paint(){
+ const q=$('search').value.trim().toLowerCase(),ep=q.match(/^(?:第)?0*(\d{1,2})(?:期)?$/);
+ $('nav').innerHTML=categories.filter(n=>group(n).length||n==='本期已选').map(n=>'<button data-cat="'+n+'" class="'+(!q&&cat===n?'active':'')+'">'+n+'<b>'+group(n).length+'</b></button>').join('');
+ const mix=group(cat),filters=theme.filter(n=>mix.some(x=>x.group===n));
+ $('filters').innerHTML=!q&&['五大素材库','30 期分镜'].includes(cat)?['全部',...filters].map(s=>'<button data-sub="'+s+'" class="'+((sub||'全部')===s?'active':'')+'">'+s+'</button>').join(''):'';
+ const rows=q?items.filter(c=>ep?c.episode===Number(ep[1]):[c.key,c.zh,c.name,c.use,c.how,c.group,c.cat,...(c.tags||[])].join(' ').toLowerCase().includes(q)):mix.filter(x=>!sub||sub===x.group);
+ $('count').textContent=(q?'全专区搜索':cat)+'　·　'+rows.length+' 项';
+ $('cards').innerHTML=rows.map(thumb).join('')||'<p>还没有相符的卡片。<button data-reset="1">回到精选</button></p>'
+}
+function openCard(c,show=true){
+ if(!c)return;active=c;
+ for(const elem of document.querySelectorAll('.item')){const yes=elem.dataset.key===c.key;elem.classList.toggle('on',yes);elem.setAttribute('aria-pressed',yes)}
+ let art=picture(c);
+ const type=kind(c),media=src(clip(c));
+ if(type==='视频')art='<video preload="metadata" playsinline controls '+(c.poster?'poster="'+src(c.poster)+'"':'')+' src="'+media+'"></video>';
+ if(type==='图片')art='<img alt="'+esc(c.zh)+'" src="'+media+'">';
+ if(type==='试听')art+='<audio preload="metadata" controls src="'+media+'"></audio>';
+ const details=[['需要',c.input],['得到',c.output],['怎么用',c.how],['留意',c.avoid],['版本',c.version],['授权',c.license]];
+ const links=link(/\.(exe|cmd|py|cjs)$/i.test(c.file||'')?c.file.slice(0,c.file.lastIndexOf('/')+1):c.file,c.episode?'分镜原稿':c.cat==='专属技能'?'阅读技能':c.key==='N030'?'草稿文件夹':/\.(exe|cmd|py|cjs)$/i.test(c.file||'')?'查看所在目录':'本机文件')+link(c.empty,'空场景工程')+link(c.still,'空场景预览')+link(c.packet,c.episode?'三张任务表':'分轨与试听')+link(c.guide,'操作说明')+link(c.demo&&c.demo!==c.file?c.demo:'','样例原件')+url(c);
+ $('display').innerHTML='<div class="stage">'+art+'</div><div class="info"><div class="label">'+esc(c.key)+'　 /　'+esc(c.group)+'　 /　'+esc(ok(c)?c.state:local?'仅参考 · 不参与调用':'上游索引')+'</div><h2>'+esc(c.zh)+'</h2><p>'+esc(c.use)+'</p><div id="actions"></div><dl>'+details.filter(x=>x[1]).map(([a,b])=>'<dt>'+a+'</dt><dd>'+esc(b)+'</dd>').join('')+'</dl><div class="links">'+(c.related||[]).filter(k=>by[k]).map(k=>'<button data-key="'+k+'">'+k+' '+esc(by[k].zh.split(' · ')[0])+'</button>').join('')+links+(c.file?'<button id="path">复制路径</button>':'')+'</div></div>';
+ if($('path'))$('path').onclick=async()=>{const p=decodeURIComponent(new URL(c.file,location.href).pathname).replace(/^\/([A-Z]:)/i,'$1').replace(/\//g,'\\');try{await navigator.clipboard.writeText(p);toast('路径已复制')}catch{window.prompt('本机文件路径',p)}};
+ buttons();$('view').scrollTop=0;
+ if(show){$('view').classList.add('open');history.replaceState(null,'','#'+c.key)}
+}
+function buttons(){
+ const c=active;
+ $('actions').innerHTML=(ok(c)?'<button id="one" class="primary">调用这张卡</button><button id="add">'+(picks.includes(c.key)?'从本期移除':'＋ 加入本期')+'</button>':'')+(picks.length?'<button id="all">生成本期指令 · '+picks.length+'</button><button id="clearAll">清空选择</button>':'');
+ if($('add'))$('add').onclick=()=>{const has=picks.includes(c.key);picks=picks.filter(k=>k!==c.key&&(!c.episode||!by[k].episode));if(!has)picks.push(c.key);try{localStorage.setItem(serial,JSON.stringify(picks))}catch{}buttons();paint();toast(has?'已移除':c.episode?'已设为本期选题':'已加入本期')};
+ if($('one'))$('one').onclick=()=>make([c]);
+ if($('clearAll'))$('clearAll').onclick=()=>{picks=[];try{localStorage.removeItem(serial)}catch{}buttons();paint();toast('已清空选择，工程文件保持原样')};
+ if($('all'))$('all').onclick=()=>make(picks.map(k=>by[k]))
+}
+function make(rows){
+ const ep=rows.find(x=>x.episode);
+ const lines=['调用 SPBZ，使用《牛角上的问号》专区。'+(ep?'制作第'+ep.episode+'期《'+ep.zh.slice(3)+'》。':'请按以下选择处理本期，保留其余已确定的安排。'),'先按编号检索本机卡片，核对人物设定、科学依据和素材许可。',...rows.map(x=>x.key+' '+x.zh+'。'+x.use),'只使用已通过对应测试的功能，保留分轨、字幕、AI 合成标识和来源记录。'];
+ document.querySelector('textarea').value=lines.join('\n');$('note').textContent='核对后复制到制作视频的聊天';$('prompt').showModal()
+}
+$('copy').onclick=async()=>{const t=document.querySelector('textarea');try{await navigator.clipboard.writeText(t.value);$('note').textContent='已复制'}catch{t.select();$('note').textContent='已选中，请按 Ctrl + C'}};
+$('close').onclick=()=>$('prompt').close();
+$('dismiss').onclick=()=>{$('view').classList.remove('open');document.querySelectorAll('audio,video').forEach(el=>el.pause())};
+$('search').oninput=paint;
+window.addEventListener('hashchange',()=>{const c=by[decodeURIComponent(location.hash.slice(1))];if(c)openCard(c)});
+document.addEventListener('click',ev=>{const el=ev.target.closest('button');if(!el)return;const v=el.dataset;
+ if(v.cat)jump(v.cat);if(v.sub){sub=v.sub==='全部'?'':v.sub;paint()}if(v.key)openCard(by[v.key]);if(v.reset)jump('精选')});
+$('mode').textContent=local?(skills.length+available.length)+' 张专区卡　·　仅本机加载素材':'公开收藏版　·　制作方法和上游来源';
+if(!local)$('welcome').textContent='这里收录八项制作方法和上游来源。角色与样片仅保存在制作电脑上。';
+$('quick').innerHTML=(local?[['N101','看第 01 期'],['N310','听母女对白'],['N041','看阳台指月'],['N020','看牵手动作'],['N030','看分轨样片']]:[['N001','读编剧方法'],['N002','查科学依据']]).filter(a=>by[a[0]]).map(([k,t])=>'<button data-key="'+k+'">'+t+' ↗</button>').join('');
+const start=by[decodeURIComponent(location.hash.slice(1))];if(start&&!topKeys.includes(start.key))cat=start.cat;
+paint();openCard(start||by[topKeys[0]],!!start);
+</script></body></html>

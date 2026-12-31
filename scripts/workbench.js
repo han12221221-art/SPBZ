@@ -18,7 +18,7 @@ const icons={
  复制:'M8 8h12v13H8zM15 5V3H3v13h2',返回:'M9 4 3 10l6 6M3 10h11a6 6 0 0 1 6 6v3',完成:'m4 12 5 5L20 6'
 };
 function icon(n,size=18,fill=false){return `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="${fill?'currentColor':'none'}" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${icons[n]||icons.全库}"/></svg>`}
-const fx=(window.SPBZ_OVERLAY||[]).map(c=>({...c,type:'本机动效',level:'guide'})),all=[...baseCards,...fx],by=Object.fromEntries(all.map(c=>[c.key,c]));
+const fx=(window.SPBZ_OVERLAY||[]).map(c=>({...c,type:'本机动效',level:'guide'})),all=[...baseCards,...fx,...(window.HORN?.cards||[])],by=Object.fromEntries(all.map(c=>[c.key,c]));
 const V=['V02','V09','V10','V11','V12','V01'],voice=c=>c&&(V.includes(c.key)||/^[KA]\d{3}$/.test(c.key)),font=c=>c&&/^T\d/.test(c.key),style=c=>c&&(/^C\d/.test(c.key)||c.parent==='O01'||['F544','F545'].includes(c.key)),slot=c=>voice(c)?'配音':font(c)?'文本':style(c)?'字幕':'特效';
 const categories=['配音','文本','字幕','音频','工程','图表','特效','转场','口播','素材','方案','全库'],strip=t=>String(t||'').trim().replace(/[。，、；：\s]+$/u,''),baseKeys=['V02','T01','C02'];
 const schemes=scenes.map((s,i)=>({key:'M'+String(i+1).padStart(2,'0'),zh:s.name,name:s.name,group:s.group,type:'组合方案',use:s.how,input:'本期文案、素材与分镜',output:s.keys.map(k=>by[k]?.zh).filter(Boolean).join('、'),how:s.how,avoid:'展开方案按需选择，加入时不覆盖已有的配音、字体和字幕。',state:'搭配建议',level:'guide',bundle:s.keys,tags:[]}));
@@ -241,13 +241,33 @@ function pause(reset=false){
  if(reset)pos=0;
  refreshPlay();draw()
 }
+function seriesView(c){
+ const on=c.key.startsWith('N'),box=$('seriesPreview');
+ $('viewer').classList.toggle('series',on);
+ if(box.dataset.id===(on?c.key:''))return;
+ box.replaceChildren();box.dataset.id=on?c.key:'';
+ if(!on)return;
+ const path=c.audition||c.demo||'',tag=/\.(mp4|webm)$/i.test(path)?'video':/\.(wav|mp3|ogg)$/i.test(path)?'audio':/\.(png|jpg|jpeg|svg|webp)$/i.test(path)?'img':'';
+ if(!tag||tag==='audio'){
+   const title=document.createElement('h2'),note=document.createElement('p');title.textContent=c.zh;note.textContent=c.use;box.append(title,note)
+ }
+ if(tag){
+  const media=document.createElement(tag);
+  if(tag!=='img'){media.controls=true;media.preload='metadata';media.playsInline=true}
+  if(c.poster&&tag==='video')media.poster=c.poster;
+  media.src=path;box.append(media)
+ }
+ const a=document.createElement('a');a.href='./牛角上的问号.html#'+c.key;a.textContent='进入《牛角上的问号》专区 ↗';box.append(a)
+}
 function updateInfo(){
+ seriesView(focus);
  const v=get('配音');duration=Number(v?.duration)||5.64;
  $('ruler').innerHTML=Array.from({length:7},(_,i)=>`<span style="left:${i/6*100}%">${time(duration*i/6)}</span>`).join('');
  const effect=trial&&slot(focus)==='特效';
- $('viewKind').textContent=effect?(effectPreview(focus,.8)?'分组示意 · 非原模板':'配音与字幕示范'):(custom?'自填试字 · 试听为固定原句':get('字幕')?.key==='C05'?'数字示例 · 试听为固定原句':'组合预览 · '+(v?.key||'静音')+' / '+(get('文本')?.key||'系统字')+' / '+(get('字幕')?.key||'白字'));
+ $('viewKind').textContent=focus.key[0]==='N'?'牛角上的问号 · '+focus.key:effect?(effectPreview(focus,.8)?'分组示意 · 非原模板':'配音与字幕示范'):(custom?'自填试字 · 试听为固定原句':get('字幕')?.key==='C05'?'数字示例 · 试听为固定原句':'组合预览 · '+(v?.key||'静音')+' / '+(get('文本')?.key||'系统字')+' / '+(get('字幕')?.key||'白字'));
 }
 function start(visual=false){
+ if(focus.key[0]==='N')return;
  stopAlt();
  cancelAnimationFrame(frame);audio.pause();if(pos>=.995)pos=0;
  const v=get('配音');let id=++token;silent=visual||!v;failedAudio=false;sampleKey=v?.key||'';
@@ -293,7 +313,8 @@ function inspect(){
    extra=`<button data-action="listen">${icon('播放',13,true)}试听原句</button>`;
    if($slot('配音')&&$slot('配音')!==c)extra+=`<button data-action="compare">听原选 ${esc($slot('配音').key)}</button>`
  }
- if(c.demo&&/\.mp4$/i.test(c.demo))extra+='<button data-action="clip">播放实渲样片 ↗</button>';
+ if(c.key[0]==='N')extra+='<a href="./牛角上的问号.html#'+c.key+'">在专区查看与试听 ↗</a>';
+ if(c.key[0]!=='N'&&c.demo&&/\.mp4$/i.test(c.demo))extra+='<button data-action="clip">播放实渲样片 ↗</button>';
  if(c.key==='V07')extra+='<button data-action="mix">试听压低配乐</button>';
  if(c.key[0]==='O'&&fx.length)extra+='<button data-action="subgroup">查看组内动效 →</button>';
  if(style(c))extra+='<button data-action="effect">重播字幕</button>';
@@ -361,6 +382,11 @@ function compareAudio(c){
  alt.play().then(()=>tip('播放 '+c.key+' · '+c.zh)).catch(()=>{if(a===alt)tip('请检查本机声音样例')})
 }
 function request(items,one=false){
+ if(items.some(c=>c.key[0]==='N')){
+  const use=items.filter(c=>!baseKeys.includes(c.key));
+  const keep=items.filter(c=>baseKeys.includes(c.key));
+  return ['调用 SPBZ，《牛角上的问号》专区。按编号查本机卡片，优先核对本期分镜、人物和科学依据。',...use.map(c=>c.key+' '+c.zh+' · '+c.use),...(keep.length?['工作台另列有 '+keep.map(c=>c.key).join('、')+'，如果是默认组合，沿用本系列声音和字幕。']:[]),'只使用本机已验证的相应功能，保留分轨、AI 合成标识和来源记录。'].join('\n')
+ }
  let out=['调用 SPBZ 视频包装工具库。请在本机逐项按编号检索，先核对素材、运行环境、模型和授权。'];
  const chooseVoice=items.find(voice),chooseFont=items.find(font),chooseStyle=items.find(style);
  if(one){
@@ -432,7 +458,7 @@ document.addEventListener('keydown',e=>{
  if(e.key==='Escape'){$('viewer').classList.remove('big');stopAlt();pause();return}
  if(e.target.closest('input,textarea,select'))return;
  if(e.key==='/'){e.preventDefault();$('query').focus()}
- if(e.code==='Space'&&!e.target.closest('button')){e.preventDefault();toggle()}
+ if(e.code==='Space'&&focus.key[0]!=='N'&&!e.target.closest('button')){e.preventDefault();toggle()}
  if(e.ctrlKey&&e.key==='z'){e.preventDefault();$('undo').click()}
 });
 $('lens').innerHTML=icon('查找',15);$('expand').innerHTML=icon('放大',16);

@@ -9,7 +9,7 @@ def legacy():
     def inline(name):return json.dumps(load(name),ensure_ascii=False,separators=(',',':')).replace('<','\\u003c').replace('\u2028','\\u2028').replace('\u2029','\\u2029')
     return src('portal.html').replace('/*CODE*/',src('portal.js')).replace('/*CARDS*/',inline('cards.json')).replace('/*MIXES*/',inline('scenes.json'))
 def workbench():
-    data=load('cards.json')+load('studio.json')
+    data=load('cards.json')+load('studio.json')+load('horn.json')
     waves=load('waves.json')
     for row in data:row.update(waves.get(row['key'],{}))
     assert len({r['key'] for r in data})==len(data)
@@ -34,6 +34,10 @@ if __name__=='__main__':
     name='工作台预检.html' if opt.preview else '视频包装.html'
     if opt.legacy or not (base/'视频包装·清单版.html').exists():
         (base/'视频包装·清单版.html').write_text(legacy(),encoding='utf-8',newline='\n')
+    if not opt.preview:
+        records=json.dumps([load('horn.json'),load('horn-sources.json')],ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')
+        horn=src('horn/portal.html').replace('/*PUBLIC*/',records)
+        (base/'牛角上的问号.html').write_text(horn,encoding='utf-8',newline='\n')
     out=base/name
     out.write_text(workbench(),encoding='utf-8',newline='\n')
     print(name,out.stat().st_size)

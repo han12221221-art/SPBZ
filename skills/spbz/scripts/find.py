@@ -9,6 +9,8 @@ def locate():
 
 
 ALIASES = {
+    '牛角上的问号': 'N010 N011 N001 N002 N003 N004 N005 N006 N007 N008 N020 N310 N307 N030',
+    '亲子科普': 'N001 N002 N010 N003 N007 N004 N005 N006 N008',
     '剖切': 'L01 S001 S129 P13 P21',
     '计数': 'S029 S031 L01',
     '算量': 'S029 S103 P15 S001',
@@ -54,14 +56,14 @@ ALIASES = {
     '字幕动效': 'C02 C03 C04 C05 C08 C09 C11 C12 F005 F018 F019 O01 O27',
 }
 
-CARD_ID = re.compile(r"[pslovfkatcr][0-9]{2,4}", re.I)
+CARD_ID = re.compile(r"[pslovfkatcrn][0-9]{2,4}", re.I)
 SCENE_ID = re.compile(r"M[0-9]+", re.I)
 HOT = "L01 L02 L04 L05 S027 S028 S001 S055 S029 V02 V01 V04 P49 S020 P42".split()
 DETAILS = (
     "use", "input", "output", "how", "avoid", "tags", "parent", "template",
     "params", "command", "url", "detail", "origin", "project", "model", "gender",
     "sid", "family", "weight", "pitch", "pace", "variation", "pitchHz", "duration",
-    "sampleRate", "version", "license", "font_missing", "script", "engine",
+    "sampleRate", "related", "version", "license", "font_missing", "script", "engine",
 )
 
 
@@ -132,6 +134,7 @@ def resolve_card(base, item, local):
         source = Path(item["file"])
         if source.is_relative_to("源码"):
             path = base / "技能" / source.relative_to("源码")
+    if path and k.startswith("N"):path = path.resolve()
     ready = bool(path and path.exists())
     state = item.get("state", "本机模板") if ready else ("需本机配置" if k[0] in "LOVF" else "需还原")
     rec = dict(key=k, title=item["zh"], name=item["name"], source=item.get("repo", "本机"),
@@ -148,11 +151,15 @@ def resolve_card(base, item, local):
             rec["state"] = missing
     if item.get("demo"):
         sample = base / item["demo"]
+        if k.startswith("N"):sample=sample.resolve()
         rec.update(demo=str(sample), has_demo=sample.is_file())
         if not rec["has_demo"]:
             if ready:
                 rec["state"] = "需恢复样例"
             ready = False
+    if k.startswith("N"):
+        for name in ("packet","guide","audition","empty","still"):
+            if item.get(name):rec[name]=str((base / item[name]).resolve())
     return rec, ready
 
 
@@ -165,7 +172,16 @@ def main():
     parser.add_argument("--scene", action="append", default=[], help="指定方案编号或名称，例如 M01 或 工程剖切。可重复。")
     parser.add_argument("--scenes", action="store_true", help="按工作台顺序列出方案编号与所含单卡。")
     parser.add_argument("--tested", action="store_true", help="仅列出已实测且本机所列资源齐备的卡片。")
+    parser.add_argument("--horn", action="store_true",help="仅检索牛角上的问号专区")
+    parser.add_argument("--episode", type=int, choices=range(1,31), help="查找栏目期号")
     args = parser.parse_intermixed_args()
+    if args.episode is not None:
+        args.horn=True
+        args.keys.insert(0,f"N{100+args.episode}")
+    for word in list(args.keys):
+        part=re.fullmatch(r"(?:《?牛角上的问号》?\s*)?第\s*0*([1-9]|[12]\d|30)\s*期",word)
+        if part and (args.horn or any("牛角上的问号" in q for q in args.keys)):
+            args.keys[args.keys.index(word)]=f"N{100+int(part.group(1))}"
     if args.limit is not None and args.limit < 0:
         parser.error("--limit 不能为负数。")
     base = locate()
@@ -184,17 +200,19 @@ def main():
     config = base / "本机配置/local.json"
     personal = {p["key"]: p for p in read(config)} if config.exists() else {}
     cards = read(base / "清单/cards.json")
-    for source in (base / "清单/studio.json", base / "本机配置/Overlay助手/catalog.json"):
+    for source in (base / "清单/studio.json", base / "本机配置/Overlay助手/catalog.json",
+                   base / "清单/horn.json", base / "本机配置/问号专区/catalog.json"):
         if source.exists():
             cards.extend(read(source))
     matches = []
     for item in cards:
         k = item["key"]
+        if args.horn and not k.startswith("N"):continue
         if item.get("type") == "开发维护" and not args.all and k.casefold() not in terms:
             continue
         if args.tested and item.get("level") != "tested":
             continue
-        rank = score(item, terms, order, aliases, args.all or args.tested)
+        rank = score(item, terms, order, aliases, args.all or args.tested or args.horn)
         if rank:
             rec, ready = resolve_card(base, item, personal.get(k, {}))
             if ready or not args.tested:

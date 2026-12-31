@@ -1,0 +1,533 @@
+[
+ {
+  "name": "Rigify · 人体骨架",
+  "state": "本机实测",
+  "version": "Blender 5.3.1",
+  "license": "GPL",
+  "url": "https://docs.blender.org/manual/en/latest/addons/rigging/rigify/index.html",
+  "use": "从人体元骨架生成控制器，预留手脚和面部控制。",
+  "group": "动作与修图"
+ },
+ {
+  "name": "Rokoko · 离线动作迁移",
+  "state": "本机实测",
+  "version": "a0741767d1be631dec889c7bf4e164e64b3cd9b6",
+  "license": "LGPL-3.0，保留原始许可",
+  "url": "https://github.com/Rokoko/rokoko-studio-live-blender/tree/a0741767d1be631dec889c7bf4e164e64b3cd9b6",
+  "use": "在相同轴向的骨架间迁移局部姿态与位置。",
+  "group": "动作与修图"
+ },
+ {
+  "name": "Blender · 三维动画工作台",
+  "state": "本机实测",
+  "version": "5.3.1 / Windows x64",
+  "license": "GNU GPL",
+  "url": "https://download.blender.org/release/Blender5.3/",
+  "use": "编辑人物动作、场景和灯光，生成连续画面。",
+  "group": "动作与修图"
+ },
+ {
+  "name": "LTX-Video 2B · 本地动作工坊 P100",
+  "state": "实测",
+  "version": "0.9.8 distilled 2B / PyTorch 2.8.0+cu128",
+  "license": "LTX-Video Open Weights License 0.X，代码及各依赖按上游许可",
+  "url": "https://github.com/Lightricks/LTX-Video",
+  "use": "生成短动作镜头，预演小牛的站姿、步态与运镜。",
+  "group": "动作与修图"
+ },
+ {
+  "name": "SAM 2.1 Tiny · 矩形框抠图 P98",
+  "state": "实测",
+  "version": "2b90b9f5ceec / sam2.1_hiera_tiny",
+  "license": "Apache-2.0",
+  "url": "https://github.com/facebookresearch/sam2",
+  "use": "提取角色或道具的透明背景前景。CUDA 自制苹果图实测与绘制区域的交并比为 99.3%。",
+  "group": "动作与修图"
+ },
+ {
+  "name": "ComfyUI · 本机节点工作台 P52",
+  "state": "实测",
+  "version": "0.50.0 / cf82f2ac9899",
+  "license": "GPL-3.0",
+  "url": "https://github.com/Comfy-Org/ComfyUI",
+  "use": "编排图像和视频节点，使用本机低显存模式。已验证 CUDA 服务、既有 LTX 模型索引和本机视频输出。",
+  "group": "动作与修图"
+ },
+ {
+  "name": "VideoHelperSuite · 读片与合成",
+  "state": "实测",
+  "version": "079c7abc8523",
+  "license": "GPL-3.0",
+  "url": "https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite",
+  "use": "用 VHS_LoadVideo 载入小牛样片，经 VHS_VideoCombine 合成 H.264。完整解码 512×288 共 33 帧。",
+  "group": "动作与修图"
+ },
+ {
+  "name": "DJV · 动画逐帧检查",
+  "state": "实测",
+  "version": "3.8.1",
+  "license": "BSD-3-Clause",
+  "url": "https://github.com/grizzlypeak3d/DJV",
+  "use": "检查轮廓抖动、牛角穿插、嘴形和眨眼。",
+  "group": "动作与修图"
+ },
+ {
+  "name": "Krita · 编辑画布直接生成",
+  "state": "参考",
+  "version": "Krita 5.3.5 / 插件 1.53.0",
+  "license": "Krita GPL-3.0，插件 GPL-3.0",
+  "url": "https://github.com/Acly/krita-ai-diffusion",
+  "use": "便携绘画主程序启动参数验证通过，扩散插件已放入程序自带的 Python 插件目录。",
+  "group": "动作与修图"
+ },
+ {
+  "name": "Wan 2.2 TI2V 5B · 原生低显存路径 P91",
+  "state": "实测",
+  "version": "5df3a4a3ed06 / TI2V-5B",
+  "license": "Apache-2.0",
+  "url": "https://huggingface.co/Comfy-Org/Wan-2.2",
+  "use": "按给定首帧与文字预演主体的小动作。",
+  "group": "动作与修图"
+ },
+ {
+  "name": "WanGP · 原生视频推理",
+  "state": "参考",
+  "version": "2f8de1aa48df",
+  "license": "WanGP Community License 2.0",
+  "url": "https://github.com/deepbeepmeep/WanGP",
+  "use": "单独检查 WanGP 24.11 的专用环境、低显存配置 4 和离线启动参数。",
+  "group": "动作与修图"
+ },
+ {
+  "name": "离线局部修复 · Krita 导出图与 ComfyUI",
+  "state": "实测",
+  "version": "OpenCV 5.1.0 / 本机节点 1.0",
+  "license": "OpenCV Apache-2.0",
+  "url": "https://github.com/opencv/opencv",
+  "use": "补上平涂背景里的小划痕和漏色。已用同一张 512×384 自制图实测独立入口与本机 ComfyUI 节点。",
+  "group": "动作与修图"
+ },
+ {
+  "name": "WanGP · 分离多色蒙版与帧数校正",
+  "state": "实测",
+  "version": "2f8de1aa48df",
+  "license": "WanGP Community License 2.0",
+  "url": "https://github.com/deepbeepmeep/WanGP",
+  "use": "独立调用原生 object_masks 和 frame_scheduler。自制红蓝两区已拆为两张互不重叠的蒙版，合并后与原区域一致。",
+  "group": "动作与修图"
+ },
+ {
+  "name": "WanGP · 离线模型选择器",
+  "state": "实测",
+  "version": "WanGP 24.11 / Gradio 5.29.0",
+  "license": "WanGP Community License 2.0，Gradio Apache-2.0",
+  "url": "https://github.com/deepbeepmeep/WanGP",
+  "use": "通过 WanGP 原生层级函数在 Gradio 界面切换 5B、14B 和 FastWan，保存短镜头参数。已验证四次模型选择和保存事件。",
+  "group": "动作与修图"
+ },
+ {
+  "name": "WanGP · 原生离线界面",
+  "state": "实测",
+  "version": "WanGP 24.11 / Gradio 5.29.0 / 2f8de1aa48df",
+  "license": "WanGP Community License 2.0，Gradio Apache-2.0",
+  "url": "https://github.com/deepbeepmeep/WanGP",
+  "use": "本机低显存配置 4。已构建 3187 个界面组件、1127 个事件，并验证原生 5B、14B 和 FastWan 下拉选项。首页与配置接口均已通过本机测试。",
+  "group": "动作与修图"
+ },
+ {
+  "name": "MOSS-TTS-Nano · 三种普通话试声",
+  "state": "实测",
+  "version": "dc75ef90 · ONNX 100M 0badeaff · Codec 82a89703",
+  "license": "Apache-2.0",
+  "url": "https://github.com/OpenMOSS/MOSS-TTS-Nano",
+  "use": "用 CPU 离线比较提问和回应。Xiaoyu 读短问题、Yuewen 快速回答、Lingyu 留较长停顿。",
+  "group": "声音与配乐"
+ },
+ {
+  "name": "P51 Qwen3-TTS · 普通话双角色",
+  "state": "实测",
+  "version": "P51 022e286b · 12 Hz 0.6B CustomVoice 3b07e184",
+  "license": "Apache-2.0",
+  "url": "https://github.com/QwenLM/Qwen3-TTS",
+  "use": "复用 P51 源码。Vivian 的提问咬字清楚，Serena 适合短促回应，可分别替换其中一句。",
+  "group": "声音与配乐"
+ },
+ {
+  "name": "Qwen3-ForcedAligner · 中文对白对时",
+  "state": "实测",
+  "version": "7c6daf77 · 0.6B 6f4d7c96",
+  "license": "Apache-2.0",
+  "url": "https://github.com/QwenLM/Qwen3-ASR",
+  "use": "对齐已定稿对白，定位句首句尾、调整剪辑点和剪映字幕。",
+  "group": "声音与配乐"
+ },
+ {
+  "name": "K025 Kokoro · 离线慢读对照",
+  "state": "实测",
+  "version": "sherpa-onnx 2.0.4 · Kokoro v1.1 中文 int8 sid 25",
+  "license": "Apache-2.0",
+  "url": "https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models",
+  "use": "用现有 K025 试一个节奏较慢的回答，适合预估镜头长度。",
+  "group": "声音与配乐"
+ },
+ {
+  "name": "V11 晓晓 · 既有音色复听",
+  "state": "实测",
+  "version": "edge-tts 7.4.3",
+  "license": "客户端 LGPL-3.0-only AND MIT，服务与音色条款另计",
+  "url": "https://github.com/rany2/edge-tts",
+  "use": "复听平缓讲述的原有普通话试音，与本轮离线版本对照。",
+  "group": "声音与配乐"
+ },
+ {
+  "name": "V12 晓伊 · 既有音色复听",
+  "state": "实测",
+  "version": "edge-tts 7.4.3",
+  "license": "客户端 LGPL-3.0-only AND MIT，服务与音色条款另计",
+  "url": "https://github.com/rany2/edge-tts",
+  "use": "复听轻快提问的原有普通话试音，与本轮离线版本对照。",
+  "group": "声音与配乐"
+ },
+ {
+  "name": "母女问答 · 剪映分轨",
+  "state": "实测",
+  "version": "soundstage 1.0",
+  "license": "自编示例与脚本，未附第三方音频。发布按仓库授权说明。",
+  "url": "https://github.com/han12221221-art/SPBZ",
+  "use": "试配一句提问和一句温柔回答，保留独立对白、背景音乐、脚步和树叶声。",
+  "group": "声音与配乐"
+ },
+ {
+  "name": "轻琴与林间脚步 · 原创拟音",
+  "state": "实测",
+  "version": "soundstage 1.0",
+  "license": "自编示例与脚本，未附第三方音频。发布按仓库授权说明。",
+  "url": "https://github.com/han12221221-art/SPBZ",
+  "use": "给停步聆听、轻声问答铺柔和琴音和树叶细响。对白进入时自动降低配乐。",
+  "group": "声音与配乐"
+ },
+ {
+  "name": "剪映 SRT · 按中文停顿切句",
+  "state": "实测",
+  "version": "soundstage 1.0",
+  "license": "自编示例与脚本，未附第三方音频。发布按仓库授权说明。",
+  "url": "https://github.com/han12221221-art/SPBZ",
+  "use": "将完整问答拆成易读的短行，按干声字词起止时间输出字幕。",
+  "group": "声音与配乐"
+ },
+ {
+  "name": "慢答版 · Vivian 和 Lingyu",
+  "state": "实测",
+  "version": "soundstage 1.0 · P51 + MOSS Nano",
+  "license": "自编示例与脚本，未附第三方音频。发布按仓库授权说明。",
+  "url": "https://github.com/han12221221-art/SPBZ",
+  "use": "比较较长留白与轻柔尾音，适合孩子问完、妈妈等一等再回答的场景。",
+  "group": "声音与配乐"
+ },
+ {
+  "name": "MOSS-VoiceGenerator · 妈妈音色设计",
+  "state": "实测",
+  "version": "6d24d68d · VoiceGenerator 1bdb2cdb · Codec 1b3b8424",
+  "license": "Apache-2.0",
+  "url": "https://github.com/OpenMOSS/MOSS-TTS",
+  "use": "用文字描述成年女性的语气、音高、语速和情绪，生成新的试声音色。",
+  "group": "声音与配乐"
+ },
+ {
+  "name": "NASA · 月球正面与背面月相",
+  "state": "实测",
+  "version": "SVS 14992 · V2 · 2026-03",
+  "license": "NASA SVS 通常属美国公有领域。本片署 NASA/Goddard/Dan Gallagher，改剪需注明。",
+  "url": "https://science.nasa.gov/svs/lunar-near-and-far-side-phases/",
+  "use": "并排比较正面和背面的明暗变化，回答“月背永远是黑的吗”。",
+  "group": "从阳台到宇宙"
+ },
+ {
+  "name": "NASA · 月表色彩与实测高程",
+  "state": "实测",
+  "version": "CGI Moon Kit · LROC / LOLA",
+  "license": "NASA/Ernie Wright，LRO/LROC、LOLA。保留任务和制作者来源，勿暗示背书。",
+  "url": "https://science.nasa.gov/svs/cgi-moon-kit/",
+  "use": "做球形月面掠飞、环形山地形和光影。",
+  "group": "从阳台到宇宙"
+ },
+ {
+  "name": "NASA · 银河坐标全天恒星图",
+  "state": "实测",
+  "version": "Deep Star Maps 2020 · 4096 × 2048",
+  "license": "NASA/Goddard/Ernie Wright。沿用 SVS 署名和原资料来源。",
+  "url": "https://science.nasa.gov/svs/deep-star-maps-2020/",
+  "use": "为地月飞行添加方向连续的真实恒星分布背景。",
+  "group": "从阳台到宇宙"
+ },
+ {
+  "name": "Solar System Scope · 地月 8K 纹理",
+  "state": "实测",
+  "version": "8192 × 4096 · 四张本机已有贴图",
+  "license": "CC BY 4.0 可商用，标 Solar System Scope、来源和许可链接，说明投影、调色等改动。",
+  "url": "https://www.solarsystemscope.com/textures/",
+  "use": "把地球自转、城市夜光、云层与月表分层制作。",
+  "group": "从阳台到宇宙"
+ },
+ {
+  "name": "本机复用 · 地月三段竖屏镜头",
+  "state": "实测",
+  "version": "3 段 · 1080 × 1920 · 30 fps",
+  "license": "本机渲染。NASA/Ernie Wright、LRO/LROC、LOLA。地球贴图改编自 Solar System Scope，CC BY 4.0，已球面投影及调色。",
+  "url": "https://science.nasa.gov/svs/cgi-moon-kit/",
+  "use": "成片需直接插入地球拉远、掠过月面或月面看地球。",
+  "group": "从阳台到宇宙"
+ },
+ {
+  "name": "Poly Haven · 月夜环境光",
+  "state": "实测",
+  "version": "Moonlit Golf · 4096 × 2048 HDR",
+  "license": "CC0 1.0，可商用。建议标 Greg Zaal / Poly Haven，许可限资产本身。",
+  "url": "https://polyhaven.com/a/moonlit_golf",
+  "use": "给户外月夜、望远镜和露营前景添加夜色反射。",
+  "group": "从阳台到宇宙"
+ },
+ {
+  "name": "Stellarium · 本地星空模拟",
+  "state": "实测",
+  "version": "26.4 · Windows x64 / Qt6",
+  "license": "程序 GPL v2 或后续版。图像和星空文化许可各异，带 NC/ND 的图层不要直接商用或改编。",
+  "url": "https://github.com/Stellarium/stellarium/releases/tag/v26.4",
+  "use": "按城市、时间核对月亮、行星和星座的观测方向。",
+  "group": "从阳台到宇宙"
+ },
+ {
+  "name": "Smithsonian · 三角龙骨架模型",
+  "state": "实测",
+  "version": "USNM PAL500000 · GLB · 150000 三角面",
+  "license": "Smithsonian Open Access，CC0。建议署 Smithsonian NMNH，USNM PAL500000。",
+  "url": "https://3d.si.edu/object/3d/triceratops-horridus-marsh-1889:d8c623be-4ebc-11ea-b77f-2e728ce88125",
+  "use": "环绕观察头盾、三只角和肩带，用实物模型校准轮廓。",
+  "group": "地球的旧相册"
+ },
+ {
+  "name": "PhyloPic · 霸王龙剪影",
+  "state": "实测",
+  "version": "Richard Rich · Tyrannosaurus rex / SVG",
+  "license": "Richard Rich / PhyloPic，CC0 1.0，可商用。",
+  "url": "https://www.phylopic.org/images/ccb9b896-20b5-4e0b-8979-001742a884c5/tyrannosaurus-rex",
+  "use": "突出双足、头部和长尾的平衡轮廓。",
+  "group": "地球的旧相册"
+ },
+ {
+  "name": "PhyloPic · 三角龙剪影",
+  "state": "实测",
+  "version": "Richard Rich · Triceratops / SVG",
+  "license": "Richard Rich / PhyloPic，CC0 1.0，可商用。",
+  "url": "https://www.phylopic.org/images/57d2507a-be74-453b-8522-f6993b2fc401/triceratops",
+  "use": "突出头盾、角和四足支撑的侧面轮廓。",
+  "group": "地球的旧相册"
+ },
+ {
+  "name": "GPlates · 古大陆位置重建",
+  "state": "实测",
+  "version": "2.5.0 · Windows x64 · GeoData",
+  "license": "软件 GPL v2。EarthByte 数据 CC BY 3.0，引用对应论文。第三方岸线等图层须另核。",
+  "url": "https://www.gplates.org/download/",
+  "use": "模拟不同年代陆块的相对位置，配合恐龙分布和大陆漂移主题。",
+  "group": "地球的旧相册"
+ },
+ {
+  "name": "pyGPlates · 批量生成古大陆时间帧",
+  "state": "实测",
+  "version": "1.1.0 · CPython 3.12 x64",
+  "license": "pyGPlates GPL-2.0-only。EarthByte 数据 CC BY 3.0，其他图层遵从各自的条件。",
+  "url": "https://pypi.org/project/pygplates/1.1.0/",
+  "use": "需要相同投影、不同地质年代的一组可连续剪辑的轮廓图。",
+  "group": "地球的旧相册"
+ },
+ {
+  "name": "NOAA · 座头鲸水下与海面实拍",
+  "state": "实测",
+  "version": "B-roll 3911325489001 · 5 分 01 秒",
+  "license": "NOAA Fisheries 公有领域 B-roll。标 NOAA Fisheries / NOAA。夏威夷段另标 NOAA taken under NMFS MMPA Permit #14682。",
+  "url": "https://videos.fisheries.noaa.gov/detail/video/3911325489001/b-roll:-humpback-whales-and-behavior",
+  "use": "水下母幼鲸、海面喷气、尾鳍、拍水与跃出水面。",
+  "group": "万物生存图鉴"
+ },
+ {
+  "name": "NOAA · 座头鲸声音与声谱",
+  "state": "实测",
+  "version": "Morro Bay · 2019 · 60.23 秒",
+  "license": "NOAA Ocean Exploration，按来源标 Surveying Deep-sea Corals, Sponges, and Fish Habitat。WAV 由原片解码。",
+  "url": "https://oceanexplorer.noaa.gov/multimedia/explorations-19express-logs-oct3-media-video-morro-bay-humpback/",
+  "use": "让孩子听到真实水下声音，再对应滚动声谱观察变化。",
+  "group": "万物生存图鉴"
+ },
+ {
+  "name": "NOAA · 1030 米深海鱿鱼",
+  "state": "实测",
+  "version": "Deep Connections 2019 · 60.39 秒",
+  "license": "按来源页署 NOAA Ocean Exploration, Deep Connections 2019。另配音时说明改动，音乐和第三方素材独立核权。",
+  "url": "https://oceanexplorer.noaa.gov/multimedia/video-shorts-ex1905-whiplash-squid/",
+  "use": "深海生物、长腕游动、探测灯照明与深度标注。",
+  "group": "万物生存图鉴"
+ },
+ {
+  "name": "NPS · 黄石狼群合声",
+  "state": "实测",
+  "version": "2016-01-11 · Yellowstone",
+  "license": "黄石原声库列为公有领域。按园方建议署 National Park Service & MSU Acoustic Atlas / Jennifer Jerrett。",
+  "url": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-wolves.htm",
+  "use": "狼群交流、远近回声或野生动物辨声。",
+  "group": "万物生存图鉴"
+ },
+ {
+  "name": "NPS · 黄石湖冬季冰鸣",
+  "state": "实测",
+  "version": "2013-12-17 · Yellowstone",
+  "license": "黄石原声库列为公有领域。按园方建议署 National Park Service / Jennifer Jerrett。",
+  "url": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-singinglake.htm",
+  "use": "以冰层随温度变化发出的长鸣做悬念。",
+  "group": "万物生存图鉴"
+ },
+ {
+  "name": "NPS · 黄石夏雷与鸟鸣",
+  "state": "实测",
+  "version": "2014-07-04 · Yellowstone",
+  "license": "黄石原声库列为公有领域。按园方建议署 National Park Service / Jennifer Jerrett。",
+  "url": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-thunder.htm",
+  "use": "晴转雷雨、鸟声与雷声对照。",
+  "group": "万物生存图鉴"
+ },
+ {
+  "name": "CIL · 白细胞绕过障碍的显微延时",
+  "state": "实测",
+  "version": "CIL 39519 · 179 时点 · 2012",
+  "license": "Daniel Irimia (2012)，The Cell Image Library，CIL:39519，CC BY 3.0。预览选取相同通道之一、拉伸灰度、补一行像素并加速。",
+  "url": "https://www.cellimagelibrary.org/images/39519",
+  "use": "展示中性粒细胞在微流道中变形、试探通路和绕行。",
+  "group": "身体在忙什么"
+ },
+ {
+  "name": "Servier · 红细胞透明插画",
+  "state": "实测",
+  "version": "Erythrocyte · Coag_07",
+  "license": "Servier Medical Art，CC BY 4.0，可商用。保留来源、许可链接，标明更改。",
+  "url": "https://smart.servier.com/smart_image/erythrocyte-12/",
+  "use": "做血液成分图例、红细胞与白细胞的画面区分。",
+  "group": "身体在忙什么"
+ },
+ {
+  "name": "Ray Optics · 中文离线光学实验",
+  "state": "实测",
+  "version": "v5.4.0 · 官方网站离线包",
+  "license": "Apache-2.0，保留官方 LICENSE。铅笔示例署 Stas Fainer / Ray Optics Simulation，分发改作时标改动。",
+  "url": "https://github.com/ricktu288/ray-optics/releases/tag/v5.4.0",
+  "use": "演示水中铅笔错位、折射路径、棱镜分光与彩虹。",
+  "group": "藏在日常里的科学"
+ },
+ {
+  "name": "微距慢动作 · 水滴落入水杯",
+  "state": "参考",
+  "version": "Timothy A Gonsalves · 2019 · 152.56 秒",
+  "license": "Timothy A Gonsalves，MakingASplash.webm，CC BY-SA 4.0。可商用，须署名、附来源与许可、注明改动，改编部分按相同或兼容许可发布。",
+  "url": "https://commons.wikimedia.org/wiki/File:MakingASplash.webm",
+  "use": "观察水面凹陷、回弹、水柱与涟漪，适合分段慢放。",
+  "group": "藏在日常里的科学"
+ },
+ {
+  "name": "亲子实验 · 铅笔错位和水滴成珠",
+  "state": "参考",
+  "version": "两组拍摄方案",
+  "license": "自写观察方案。原站说明作科学参考，插图与视频需另核许可。",
+  "url": "https://www.usgs.gov/water-science-school/science/surface-tension-and-water",
+  "use": "用家中常见材料拍折射和水的表面张力。",
+  "group": "藏在日常里的科学"
+ },
+ {
+  "name": "五栏目选题与科学核对",
+  "state": "参考",
+  "version": "5 组 · 10 个开场问题",
+  "license": "自写提纲，各站资料归原权利方，链接不构成转载授权。",
+  "url": "https://www.jpl.nasa.gov/edu/resources/lesson-plan/moon-phases/",
+  "use": "撰稿时找可观察现象、核对权威资料和镜头边界。",
+  "group": "五大素材库"
+ },
+ {
+  "name": "Allen Cell · 细胞器三维参考",
+  "state": "参考",
+  "version": "Allen Integrated Cell",
+  "license": "Allen Institute 采用专门条款和引文规范。一般限非商业用途，另有例外需逐项核实。",
+  "url": "https://www.allencell.org/allen-integrated-cell.html",
+  "use": "查看细胞核与细胞器的空间关系，规划原创微观镜头。",
+  "group": "身体在忙什么"
+ },
+ {
+  "name": "NEI · 眼睛如何看见",
+  "state": "参考",
+  "version": "National Eye Institute",
+  "license": "NEI 一般信息通常属美国公有领域，建议标 National Eye Institute。插图、照片和第三方内容另核权。",
+  "url": "https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work",
+  "use": "查眼球结构、光路和神经信号的先后关系。",
+  "group": "身体在忙什么"
+ },
+ {
+  "name": "探索馆 · 光学实验选题",
+  "state": "参考",
+  "version": "Exploratorium Teacher Institute · Science Snacks",
+  "license": "Science Snacks 为 CC BY-NC-SA 4.0，须署名、非商业、改编相同方式共享。商业转载需另获许可。",
+  "url": "https://www.exploratorium.edu/snacks/disappearing-glass-rods",
+  "use": "用日常可见的界面提出“透明物体为何也能看见”的疑问。",
+  "group": "藏在日常里的科学"
+ },
+ {
+  "name": "Pexels · 叶面水滴微距检索",
+  "state": "参考",
+  "version": "Water Droplets on a Leaf · 7235029",
+  "license": "Pexels License 通常允许商用剪辑且不强制署名。人物、品牌及其他权利另核。",
+  "url": "https://www.pexels.com/video/water-droplets-on-a-leaf-7235029/",
+  "use": "需要自然叶面水珠的生活场景或开场特写。",
+  "group": "藏在日常里的科学"
+ },
+ {
+  "name": "Krita · 修复与图像回传",
+  "state": "本机实测",
+  "version": "Krita 5.3.5 + AI Diffusion 1.53.0 + ETN 3.3.0 ca01116495ca",
+  "license": "GPL-3.0，插件和后端各依原许可",
+  "url": "https://github.com/Acly/comfyui-tooling-nodes/tree/ca01116495cad1f2d8440641f26ced8fbdbbe8de",
+  "use": "用插件后端把透明区域送去修补，并将放大后的图像传回本机。",
+  "group": "动作与修图"
+ },
+ {
+  "name": "Krita · 水彩构图试样",
+  "state": "本机实测",
+  "version": "SD 1.5 / 7391748796de / SHA-256 e9476a13728cd75d8279f6ec8bad753a66a1957ca375a1464dc63b37db6e3916",
+  "license": "CreativeML Open RAIL-M。核对上游使用限制，不随收藏库转发模型。",
+  "url": "https://huggingface.co/Comfy-Org/stable-diffusion-1.5/blob/7391748796deddff48781d84ad4bdbcac1d16db4/v1-5-pruned-emaonly-fp16.safetensors",
+  "use": "离线试配冷暖色、构图和背景风格，建议先用作色彩参考。",
+  "group": "动作与修图"
+ },
+ {
+  "name": "Fannovel16/comfyui_controlnet_aux",
+  "state": "仅核对节点注册",
+  "version": "e8b689a513c3e6b63edc44066560ca5919c0576e",
+  "license": "Apache-2.0",
+  "url": "https://github.com/Fannovel16/comfyui_controlnet_aux/tree/e8b689a513c3e6b63edc44066560ca5919c0576e",
+  "use": "核对插件所需节点是否可发现。功能依赖的附加模型须另验。",
+  "group": "动作与修图"
+ },
+ {
+  "name": "cubiq/ComfyUI_IPAdapter_plus",
+  "state": "仅核对节点注册",
+  "version": "b188a6cb39b512a9c6da7235b880af42c78ccd0d",
+  "license": "GPL-3.0",
+  "url": "https://github.com/cubiq/ComfyUI_IPAdapter_plus/tree/b188a6cb39b512a9c6da7235b880af42c78ccd0d",
+  "use": "核对插件所需节点是否可发现。功能依赖的附加模型须另验。",
+  "group": "动作与修图"
+ },
+ {
+  "name": "Acly/comfyui-inpaint-nodes",
+  "state": "仅核对节点注册",
+  "version": "12937559e1aea4bb073e9e82f915d1dab92f248b",
+  "license": "GPL-3.0",
+  "url": "https://github.com/Acly/comfyui-inpaint-nodes/tree/12937559e1aea4bb073e9e82f915d1dab92f248b",
+  "use": "核对插件所需节点是否可发现。功能依赖的附加模型须另验。",
+  "group": "动作与修图"
+ }
+]
